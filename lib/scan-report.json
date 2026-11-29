@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-11-28T13:40:23.285Z",
-  "scanTimestampNY": "November 28, 2026 at 8:40 AM ET",
+  "scanTimestamp": "2026-11-29T13:41:09.996Z",
+  "scanTimestampNY": "November 29, 2026 at 8:41 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 17
+        "count": 41
       },
       "ARTY": {
         "ok": true,
@@ -69,7 +69,7 @@
       },
       "IQM": {
         "ok": true,
-        "count": 22
+        "count": 21
       },
       "AGIQ": {
         "ok": true,
@@ -157,7 +157,7 @@
       },
       "FCUS": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "CNEQ": {
         "ok": true,
@@ -249,11 +249,11 @@
       },
       "LUMA": {
         "ok": true,
-        "count": 15
+        "count": 16
       },
       "EUV": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "XSW": {
         "ok": true,
@@ -297,7 +297,7 @@
       },
       "POW": {
         "ok": true,
-        "count": 15
+        "count": 42
       },
       "VOLT": {
         "ok": true,
@@ -357,7 +357,7 @@
       },
       "WGMI": {
         "ok": true,
-        "count": 23
+        "count": 22
       },
       "DECO": {
         "ok": true,
@@ -389,7 +389,7 @@
       },
       "MEME": {
         "ok": true,
-        "count": 19
+        "count": 18
       },
       "RKNG": {
         "ok": false,
@@ -453,8 +453,8 @@
     ]
   },
   "yfScan": {
-    "total": 163,
-    "succeeded": 162,
+    "total": 165,
+    "succeeded": 164,
     "failed": [
       "AVIO"
     ]
