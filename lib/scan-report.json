@@ -1,6 +1,6 @@
 {
-  "scanTimestamp": "2026-11-29T13:41:09.996Z",
-  "scanTimestampNY": "November 29, 2026 at 8:41 AM ET",
+  "scanTimestamp": "2026-11-30T13:40:34.877Z",
+  "scanTimestampNY": "November 30, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
@@ -16,8 +16,8 @@
         "count": 41
       },
       "IGPT": {
-        "ok": true,
-        "count": 8
+        "ok": false,
+        "count": 0
       },
       "IVES": {
         "ok": true,
@@ -92,8 +92,8 @@
         "count": 30
       },
       "PSI": {
-        "ok": true,
-        "count": 10
+        "ok": false,
+        "count": 0
       },
       "XSD": {
         "ok": true,
@@ -116,8 +116,8 @@
         "count": 6
       },
       "PTF": {
-        "ok": true,
-        "count": 10
+        "ok": false,
+        "count": 0
       },
       "WCLD": {
         "ok": true,
@@ -304,12 +304,12 @@
         "count": 25
       },
       "PBD": {
-        "ok": true,
-        "count": 9
+        "ok": false,
+        "count": 0
       },
       "PBW": {
-        "ok": true,
-        "count": 9
+        "ok": false,
+        "count": 0
       },
       "IVEP": {
         "ok": true,
@@ -328,8 +328,8 @@
         "count": 55
       },
       "PRN": {
-        "ok": true,
-        "count": 10
+        "ok": false,
+        "count": 0
       },
       "RSHO": {
         "ok": true,
@@ -353,7 +353,7 @@
       },
       "IBAT": {
         "ok": true,
-        "count": 7
+        "count": 6
       },
       "WGMI": {
         "ok": true,
@@ -397,8 +397,14 @@
       }
     },
     "total": 98,
-    "ok": 97,
+    "ok": 91,
     "failed": [
+      "IGPT",
+      "PSI",
+      "PTF",
+      "PBD",
+      "PBW",
+      "PRN",
       "RKNG"
     ],
     "fetchErrors": [
@@ -453,8 +459,8 @@
     ]
   },
   "yfScan": {
-    "total": 165,
-    "succeeded": 164,
+    "total": 163,
+    "succeeded": 162,
     "failed": [
       "AVIO"
     ]
