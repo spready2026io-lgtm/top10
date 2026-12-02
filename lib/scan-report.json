@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-01T13:40:22.189Z",
-  "scanTimestampNY": "December 1, 2026 at 8:40 AM ET",
+  "scanTimestamp": "2026-12-02T12:08:56.440Z",
+  "scanTimestampNY": "December 2, 2026 at 7:08 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 43
+        "count": 41
       },
       "ARTY": {
         "ok": true,
@@ -25,7 +25,7 @@
       },
       "ALAI": {
         "ok": true,
-        "count": 60
+        "count": 57
       },
       "CHAT": {
         "ok": true,
@@ -45,11 +45,11 @@
       },
       "AIVC": {
         "ok": true,
-        "count": 19
+        "count": 20
       },
       "TCAI": {
         "ok": true,
-        "count": 23
+        "count": 25
       },
       "WTAI": {
         "ok": true,
@@ -197,7 +197,7 @@
       },
       "IDGT": {
         "ok": true,
-        "count": 24
+        "count": 22
       },
       "WLDR": {
         "ok": true,
@@ -213,7 +213,7 @@
       },
       "LOUP": {
         "ok": true,
-        "count": 21
+        "count": 20
       },
       "MNVT": {
         "ok": true,
@@ -249,7 +249,7 @@
       },
       "LUMA": {
         "ok": true,
-        "count": 16
+        "count": 15
       },
       "EUV": {
         "ok": true,
@@ -265,7 +265,7 @@
       },
       "CLOU": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "FCLD": {
         "ok": true,
@@ -289,7 +289,7 @@
       },
       "IHAK": {
         "ok": true,
-        "count": 22
+        "count": 21
       },
       "WCBR": {
         "ok": true,
@@ -304,8 +304,8 @@
         "count": 25
       },
       "PBD": {
-        "ok": true,
-        "count": 8
+        "ok": false,
+        "count": 0
       },
       "PBW": {
         "ok": true,
@@ -321,7 +321,7 @@
       },
       "AIPO": {
         "ok": true,
-        "count": 25
+        "count": 23
       },
       "AIRR": {
         "ok": true,
@@ -377,15 +377,15 @@
       },
       "UFO": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "WAR": {
         "ok": true,
-        "count": 20
+        "count": 18
       },
       "BUZZ": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "MEME": {
         "ok": true,
@@ -397,8 +397,9 @@
       }
     },
     "total": 98,
-    "ok": 97,
+    "ok": 96,
     "failed": [
+      "PBD",
       "RKNG"
     ],
     "fetchErrors": [
@@ -453,8 +454,8 @@
     ]
   },
   "yfScan": {
-    "total": 164,
-    "succeeded": 163,
+    "total": 163,
+    "succeeded": 162,
     "failed": [
       "AVIO"
     ]

@@ -1,150 +1,428 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "status": "ok",
-  "generatedAt": "2026-12-01T04:25:08.834Z",
-  "baselineFrom": "2026-11-30",
+  "generatedAt": "2026-12-02T12:10:29.454Z",
+  "baselineFrom": "2026-12-01",
   "fundsTracked": 52,
   "fundsWithShares": 51,
-  "fundsCompared": 51,
+  "fundsCompared": 49,
   "fundsStale": 0,
   "coverageFloor": 42,
   "maxDailyFlowPct": 10,
-  "fundsExcluded": [],
+  "fundsExcluded": [
+    {
+      "etf": "ANTW",
+      "flow": -11.33,
+      "moves": 0
+    },
+    {
+      "etf": "FFF",
+      "flow": 55.13,
+      "moves": 0
+    }
+  ],
   "minMoveValue": 1000000,
-  "movesConsidered": 7,
-  "movesBelowFloor": 0,
-  "notListed": [],
+  "movesConsidered": 21,
+  "movesBelowFloor": 25,
+  "notListed": [
+    {
+      "etf": "AIS",
+      "ticker": "KRW",
+      "name": "SOUTH KOREA WON",
+      "reason": "not an equity (ECNQUOTE)"
+    },
+    {
+      "etf": "BILT",
+      "ticker": "PPC",
+      "name": "PUBLIC POWER CORPORATION SA",
+      "reason": "the US listing is Pilgrim's Pride Corporation"
+    }
+  ],
   "top": [
     {
       "rank": 1,
-      "etf": "AIS",
+      "etf": "CLSE",
       "themes": [
-        "AI & ML"
+        "Broad Tech"
       ],
-      "ticker": "COHR",
-      "name": "Coherent Corp",
-      "kind": "added",
-      "netShares": 34247,
-      "sharesBefore": 27239,
-      "sharesAfter": 61486,
-      "positionChangePct": 125.7,
-      "weightMoved": 1.23,
-      "weightAfter": 2.21,
-      "price": 242.64,
-      "value": 8309692
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "kind": "trimmed",
+      "netShares": -39602,
+      "sharesBefore": 91280,
+      "sharesAfter": 51491,
+      "positionChangePct": -43.5,
+      "weightMoved": -1.22,
+      "weightAfter": 1.58,
+      "price": 299.98,
+      "value": -11879808
     },
     {
       "rank": 2,
-      "etf": "AIS",
+      "etf": "DRAM",
       "themes": [
-        "AI & ML"
+        "Semiconductors"
       ],
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc",
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
       "kind": "trimmed",
-      "netShares": -12200,
-      "sharesBefore": 94184,
-      "sharesAfter": 81984,
-      "positionChangePct": -13,
-      "weightMoved": -0.77,
-      "weightAfter": 5.19,
-      "price": 427.78,
-      "value": -5218916
+      "netShares": -13092,
+      "sharesBefore": 428992,
+      "sharesAfter": 414647,
+      "positionChangePct": -3.1,
+      "weightMoved": -0.07,
+      "weightAfter": 2.26,
+      "price": 731.58,
+      "value": -9577845
     },
     {
       "rank": 3,
-      "etf": "AIS",
+      "etf": "FWD",
       "themes": [
-        "AI & ML"
+        "Broad Tech"
       ],
-      "ticker": "GEV",
-      "name": "GE Vernova Inc",
-      "kind": "trimmed",
-      "netShares": -6354,
-      "sharesBefore": 26436,
-      "sharesAfter": 20082,
-      "positionChangePct": -24,
-      "weightMoved": -0.73,
-      "weightAfter": 2.3,
-      "price": 776.26,
-      "value": -4932356
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "kind": "added",
+      "netShares": 58361,
+      "sharesBefore": 693754,
+      "sharesAfter": 754576,
+      "positionChangePct": 8.4,
+      "weightMoved": 0.29,
+      "weightAfter": 3.71,
+      "price": 156.67,
+      "value": 9143418
     },
     {
       "rank": 4,
-      "etf": "AIS",
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "kind": "trimmed",
+      "netShares": -17577,
+      "sharesBefore": 112602,
+      "sharesAfter": 95424,
+      "positionChangePct": -15.6,
+      "weightMoved": -0.24,
+      "weightAfter": 1.32,
+      "price": 463.7,
+      "value": -8150455
+    },
+    {
+      "rank": 5,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ILMN",
+      "name": "ILLUMINA INC",
+      "kind": "trimmed",
+      "netShares": -37324,
+      "sharesBefore": 41042,
+      "sharesAfter": 2310,
+      "positionChangePct": -94.2,
+      "weightMoved": -0.16,
+      "weightAfter": 0.01,
+      "price": 208.35,
+      "value": -7776455
+    },
+    {
+      "rank": 6,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "kind": "added",
+      "netShares": 41729,
+      "sharesBefore": 291856,
+      "sharesAfter": 334620,
+      "positionChangePct": 14.2,
+      "weightMoved": 0.19,
+      "weightAfter": 1.54,
+      "price": 152.66,
+      "value": 6370349
+    },
+    {
+      "rank": 7,
+      "etf": "ALAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC USD 0.1",
+      "kind": "new",
+      "netShares": 5963,
+      "sharesBefore": 0,
+      "sharesAfter": 5963,
+      "positionChangePct": null,
+      "weightMoved": 0.76,
+      "weightAfter": 0.76,
+      "price": 731.58,
+      "value": 4362412
+    },
+    {
+      "rank": 8,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "kind": "added",
+      "netShares": 6608,
+      "sharesBefore": 38814,
+      "sharesAfter": 45342,
+      "positionChangePct": 17.1,
+      "weightMoved": 0.46,
+      "weightAfter": 3.19,
+      "price": 647.97,
+      "value": 4281786
+    },
+    {
+      "rank": 9,
+      "etf": "ALAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "FTAI",
+      "name": "FTAI AVIATION LTD USD 1.0",
+      "kind": "exited",
+      "netShares": -21379,
+      "sharesBefore": 21379,
+      "sharesAfter": 0,
+      "positionChangePct": null,
+      "weightMoved": -0.65,
+      "weightAfter": 0,
+      "price": 175.71,
+      "value": -3756504
+    },
+    {
+      "rank": 10,
+      "etf": "ALAI",
       "themes": [
         "AI & ML"
       ],
       "ticker": "ANT",
-      "name": "Anthropic PBC",
-      "kind": "new",
-      "netShares": 33216,
-      "sharesBefore": 0,
-      "sharesAfter": 33216,
-      "positionChangePct": null,
-      "weightMoved": 0.52,
-      "weightAfter": 0.52,
-      "price": 106.45,
-      "value": 3535843
-    },
-    {
-      "rank": 5,
-      "etf": "AIS",
-      "themes": [
-        "AI & ML"
-      ],
-      "ticker": "CBRS",
-      "name": "Cerebras Systems Inc",
+      "name": "ANTHROPIC PBC USD 0.00001",
       "kind": "added",
-      "netShares": 34784,
-      "sharesBefore": 12023,
-      "sharesAfter": 46807,
-      "positionChangePct": 289.3,
-      "weightMoved": 0.51,
-      "weightAfter": 0.69,
-      "price": 99.56,
-      "value": 3463095
+      "netShares": 21198,
+      "sharesBefore": 58382,
+      "sharesAfter": 79580,
+      "positionChangePct": 36.3,
+      "weightMoved": 0.41,
+      "weightAfter": 1.53,
+      "price": 110.76,
+      "value": 2347890
     },
     {
-      "rank": 6,
-      "etf": "AIS",
+      "rank": 11,
+      "etf": "ALAI",
       "themes": [
         "AI & ML"
       ],
-      "ticker": "ASML",
-      "name": "ASML Holding NV",
-      "kind": "added",
-      "netShares": 1905,
-      "sharesBefore": 10715,
-      "sharesAfter": 12620,
-      "positionChangePct": 17.8,
-      "weightMoved": 0.37,
-      "weightAfter": 2.46,
-      "price": 1316.13,
-      "value": 2507228
-    },
-    {
-      "rank": 7,
-      "etf": "AIS",
-      "themes": [
-        "AI & ML"
-      ],
-      "ticker": "NTNX",
-      "name": "Nutanix Inc",
+      "ticker": "MSFT",
+      "name": "MICROSOFT COM USD0.00000625",
       "kind": "trimmed",
-      "netShares": -46000,
-      "sharesBefore": 86995,
-      "sharesAfter": 40995,
-      "positionChangePct": -52.9,
-      "weightMoved": -0.31,
-      "weightAfter": 0.28,
-      "price": 46.82,
-      "value": -2153720
+      "netShares": -4344,
+      "sharesBefore": 101426,
+      "sharesAfter": 97082,
+      "positionChangePct": -4.3,
+      "weightMoved": -0.36,
+      "weightAfter": 8.04,
+      "price": 475.46,
+      "value": -2065398
+    },
+    {
+      "rank": 12,
+      "etf": "BCTK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "kind": "added",
+      "netShares": 15944,
+      "sharesBefore": 38954,
+      "sharesAfter": 54898,
+      "positionChangePct": 40.9,
+      "weightMoved": 0.67,
+      "weightAfter": 2.32,
+      "price": 110.76,
+      "value": 1765957
+    },
+    {
+      "rank": 13,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Company",
+      "kind": "added",
+      "netShares": 37409,
+      "sharesBefore": 272446,
+      "sharesAfter": 309297,
+      "positionChangePct": 13.8,
+      "weightMoved": 0.18,
+      "weightAfter": 1.48,
+      "price": 46.67,
+      "value": 1745878
+    },
+    {
+      "rank": 14,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "TGT",
+      "name": "Target Corporation",
+      "kind": "trimmed",
+      "netShares": -9845,
+      "sharesBefore": 86817,
+      "sharesAfter": 76794,
+      "positionChangePct": -11.4,
+      "weightMoved": -0.19,
+      "weightAfter": 1.48,
+      "price": 171.28,
+      "value": -1686252
+    },
+    {
+      "rank": 15,
+      "etf": "ALAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "MDB",
+      "name": "MONGODB INC USD 0.001",
+      "kind": "exited",
+      "netShares": -4680,
+      "sharesBefore": 4680,
+      "sharesAfter": 0,
+      "positionChangePct": null,
+      "weightMoved": -0.28,
+      "weightAfter": 0,
+      "price": 336,
+      "value": -1572480
+    },
+    {
+      "rank": 16,
+      "etf": "BCTK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "kind": "trimmed",
+      "netShares": -2146,
+      "sharesBefore": 10029,
+      "sharesAfter": 7883,
+      "positionChangePct": -21.4,
+      "weightMoved": -0.64,
+      "weightAfter": 2.34,
+      "price": 731.58,
+      "value": -1569971
+    },
+    {
+      "rank": 17,
+      "etf": "NCLD",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "kind": "added",
+      "netShares": 29228,
+      "sharesBefore": 70393,
+      "sharesAfter": 105643,
+      "positionChangePct": 38.2,
+      "weightMoved": 1.85,
+      "weightAfter": 6.69,
+      "price": 51.03,
+      "value": 1491505
+    },
+    {
+      "rank": 18,
+      "etf": "NCLD",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "kind": "added",
+      "netShares": 14060,
+      "sharesBefore": 33784,
+      "sharesAfter": 50734,
+      "positionChangePct": 38.3,
+      "weightMoved": 1.77,
+      "weightAfter": 6.38,
+      "price": 103.64,
+      "value": 1457178
+    },
+    {
+      "rank": 19,
+      "etf": "ALAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "BE",
+      "name": "BLOOM ENERGY CORP USD 0.0001",
+      "kind": "added",
+      "netShares": 5690,
+      "sharesBefore": 1699,
+      "sharesAfter": 7389,
+      "positionChangePct": 334.9,
+      "weightMoved": 0.22,
+      "weightAfter": 0.29,
+      "price": 227.22,
+      "value": 1292882
+    },
+    {
+      "rank": 20,
+      "etf": "ALAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "GOOG",
+      "name": "ALPHABET INC CLASS C",
+      "kind": "added",
+      "netShares": 3973,
+      "sharesBefore": 90164,
+      "sharesAfter": 94137,
+      "positionChangePct": 4.4,
+      "weightMoved": 0.21,
+      "weightAfter": 4.86,
+      "price": 296.6,
+      "value": 1178392
     }
   ],
   "consensus": {
-    "buys": [],
-    "sells": []
+    "buys": [
+      {
+        "ticker": "ANT",
+        "name": "ANTHROPIC PBC USD 0.00001",
+        "funds": [
+          "ALAI",
+          "BCTK"
+        ],
+        "value": 4113847
+      }
+    ],
+    "sells": [
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "funds": [
+          "DRAM",
+          "BCTK"
+        ],
+        "value": -11147816
+      }
+    ]
   },
   "flows": {
     "AIS": 0,
@@ -157,45 +435,45 @@
     "LRNZ": 0,
     "EPAI": 0,
     "IQM": 0,
-    "ANTW": 0,
-    "AIHY": 0,
-    "NCLD": 0,
-    "DISK": 0,
+    "ANTW": -11.33,
+    "AIHY": 2.85,
+    "NCLD": 8.55,
+    "DISK": 8.27,
     "GTEK": 0,
-    "ARKK": 0,
+    "ARKK": -3.43,
     "FRWD": 0,
     "BCTK": 0,
-    "FWD": 0,
+    "FWD": 0.35,
     "CBSE": 0,
     "FCUS": 0,
-    "CNEQ": 0,
+    "CNEQ": 1.14,
     "SGRT": 0,
     "TEK": 0,
-    "AIUP": 0,
+    "AIUP": -0.94,
     "TCV": 0,
     "LOUP": 0,
     "MNVT": 0,
-    "FFF": 0,
-    "GRNY": 0,
+    "FFF": 55.13,
+    "GRNY": -0.2,
     "GARY": 0,
-    "CLSE": 0,
+    "CLSE": -0.2,
     "NXTE": 0,
     "LUMA": 0,
-    "EUV": 0,
+    "EUV": -0.64,
     "XDAT": 0,
     "POW": 0,
     "VOLT": 0,
-    "AIPO": 0,
+    "AIPO": -3.47,
     "RSHO": 0,
-    "IDEF": 0,
+    "IDEF": -1.85,
     "BILT": 0,
-    "WGMI": 0,
+    "WGMI": 5.1,
     "DECO": 0,
     "TEKX": 0,
     "WAR": 0,
     "MEME": 0,
     "CHAT": 0,
-    "DRAM": 0,
+    "DRAM": -0.29,
     "FDTX": 0,
     "MARS": 0
   },
