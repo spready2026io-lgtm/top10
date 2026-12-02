@@ -1,6 +1,6 @@
 {
-  "scanTimestamp": "2026-12-02T12:08:56.440Z",
-  "scanTimestampNY": "December 2, 2026 at 7:08 AM ET",
+  "scanTimestamp": "2026-12-02T13:40:05.405Z",
+  "scanTimestampNY": "December 2, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
@@ -304,8 +304,8 @@
         "count": 25
       },
       "PBD": {
-        "ok": false,
-        "count": 0
+        "ok": true,
+        "count": 4
       },
       "PBW": {
         "ok": true,
@@ -341,7 +341,7 @@
       },
       "BILT": {
         "ok": true,
-        "count": 48
+        "count": 47
       },
       "CRAK": {
         "ok": true,
@@ -397,9 +397,8 @@
       }
     },
     "total": 98,
-    "ok": 96,
+    "ok": 97,
     "failed": [
-      "PBD",
       "RKNG"
     ],
     "fetchErrors": [

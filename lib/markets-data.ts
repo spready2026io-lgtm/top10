@@ -4835,33 +4835,29 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Brazil",
-        "w": 53.76
+        "w": 53.53
       },
       {
         "c": "Mexico",
-        "w": 27.58
+        "w": 27.78
       },
       {
         "c": "Chile",
-        "w": 7.66
+        "w": 7.75
       },
       {
         "c": "Peru",
-        "w": 6.46
+        "w": 6.51
       },
       {
         "c": "Colombia",
-        "w": 2.69
-      },
-      {
-        "c": "Sweden",
-        "w": 1.26
+        "w": 4.09
       }
     ]
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 2, 2026, 7:10 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 2, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
