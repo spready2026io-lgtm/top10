@@ -1,18 +1,34 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "status": "ok",
-  "generatedAt": "2026-12-03T13:41:57.168Z",
-  "baselineFrom": "2026-12-02",
+  "generatedAt": "2026-12-04T21:50:53.842Z",
+  "baselineFrom": "2026-12-03",
   "fundsTracked": 52,
   "fundsWithShares": 50,
-  "fundsCompared": 50,
+  "fundsCompared": 47,
   "fundsStale": 0,
   "coverageFloor": 42,
   "maxDailyFlowPct": 10,
-  "fundsExcluded": [],
+  "fundsExcluded": [
+    {
+      "etf": "ALAI",
+      "flow": 16.85,
+      "moves": 7
+    },
+    {
+      "etf": "WAR",
+      "flow": -22.28,
+      "moves": 6
+    },
+    {
+      "etf": "MEME",
+      "flow": -18.7,
+      "moves": 0
+    }
+  ],
   "minMoveValue": 1000000,
-  "movesConsidered": 7,
-  "movesBelowFloor": 20,
+  "movesConsidered": 26,
+  "movesBelowFloor": 59,
   "notListed": [
     {
       "etf": "AIS",
@@ -28,21 +44,9 @@
     },
     {
       "etf": "BILT",
-      "ticker": "ELI",
-      "name": "ELIA GROUP SA",
-      "reason": "no US listing"
-    },
-    {
-      "etf": "BILT",
-      "ticker": "DBI",
-      "name": "DALRYMPLE BAY INFRASTRUCTURE STAPL",
-      "reason": "the US listing is Designer Brands Inc."
-    },
-    {
-      "etf": "BILT",
-      "ticker": "RENE",
-      "name": "REN REDES ENERGETICAS NACIONAIS SA",
-      "reason": "no US listing"
+      "ticker": "KEY",
+      "name": "KEYERA",
+      "reason": "the US listing is KeyCorp"
     },
     {
       "etf": "BILT",
@@ -52,192 +56,437 @@
     },
     {
       "etf": "BILT",
-      "ticker": "EOAN",
-      "name": "E.ON N",
+      "ticker": "ENAV",
+      "name": "ENAV SPA",
       "reason": "no US listing"
     }
   ],
   "top": [
     {
       "rank": 1,
-      "etf": "BAI",
+      "etf": "FWD",
       "themes": [
-        "AI & ML"
+        "Broad Tech"
       ],
-      "ticker": "GOOGL",
-      "name": "ALPHABET CLASS A",
-      "kind": "new",
-      "netShares": 218387,
-      "sharesBefore": 0,
-      "sharesAfter": 218387,
-      "positionChangePct": null,
-      "weightMoved": 0.54,
-      "weightAfter": 0.54,
-      "price": 291.63,
-      "value": 63688201
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "kind": "trimmed",
+      "netShares": -54253,
+      "sharesBefore": 186103,
+      "sharesAfter": 130074,
+      "positionChangePct": -29.4,
+      "weightMoved": -0.78,
+      "weightAfter": 1.86,
+      "price": 450,
+      "value": -24413850
     },
     {
       "rank": 2,
-      "etf": "BAI",
+      "etf": "ARKK",
       "themes": [
-        "AI & ML"
+        "Broad Tech"
       ],
-      "ticker": "WDAY",
-      "name": "WORKDAY CLASS A",
-      "kind": "exited",
-      "netShares": -342652,
-      "sharesBefore": 343582,
-      "sharesAfter": 0,
-      "positionChangePct": null,
-      "weightMoved": -0.53,
-      "weightAfter": 0,
-      "price": 176.15,
-      "value": -60358150
+      "ticker": "NET",
+      "name": "CLOUDFLARE INC - CLASS A",
+      "kind": "trimmed",
+      "netShares": -46159,
+      "sharesBefore": 241691,
+      "sharesAfter": 194912,
+      "positionChangePct": -19.1,
+      "weightMoved": -0.3,
+      "weightAfter": 1.25,
+      "price": 384.01,
+      "value": -17725518
     },
     {
       "rank": 3,
-      "etf": "BAI",
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "CRCL",
+      "name": "CIRCLE INTERNET GROUP INC",
+      "kind": "added",
+      "netShares": 254686,
+      "sharesBefore": 4045618,
+      "sharesAfter": 4289926,
+      "positionChangePct": 6.3,
+      "weightMoved": 0.2,
+      "weightAfter": 3.37,
+      "price": 44.7,
+      "value": 11384464
+    },
+    {
+      "rank": 4,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "COIN",
+      "name": "COINBASE GLOBAL INC -CLASS A",
+      "kind": "added",
+      "netShares": 119805,
+      "sharesBefore": 1708040,
+      "sharesAfter": 1823464,
+      "positionChangePct": 7,
+      "weightMoved": 0.2,
+      "weightAfter": 3.06,
+      "price": 91.32,
+      "value": 10940593
+    },
+    {
+      "rank": 5,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "kind": "added",
+      "netShares": 23893,
+      "sharesBefore": 210658,
+      "sharesAfter": 232541,
+      "positionChangePct": 11.5,
+      "weightMoved": 0.2,
+      "weightAfter": 1.93,
+      "price": 267.31,
+      "value": 6386838
+    },
+    {
+      "rank": 6,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "PLTR",
+      "name": "PALANTIR TECHNOLOGIES INC-A",
+      "kind": "trimmed",
+      "netShares": -31918,
+      "sharesBefore": 880979,
+      "sharesAfter": 846801,
+      "positionChangePct": -3.6,
+      "weightMoved": -0.1,
+      "weightAfter": 2.65,
+      "price": 177.92,
+      "value": -5678851
+    },
+    {
+      "rank": 7,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "kind": "trimmed",
+      "netShares": -7728,
+      "sharesBefore": 45342,
+      "sharesAfter": 38018,
+      "positionChangePct": -16.9,
+      "weightMoved": -0.55,
+      "weightAfter": 2.7,
+      "price": 625.7,
+      "value": -4835410
+    },
+    {
+      "rank": 8,
+      "etf": "SGRT",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ABNB",
+      "name": "Airbnb, Inc.",
+      "kind": "added",
+      "netShares": 25903,
+      "sharesBefore": 8323,
+      "sharesAfter": 34061,
+      "positionChangePct": 317.5,
+      "weightMoved": 9.09,
+      "weightAfter": 11.95,
+      "price": 180.46,
+      "value": 4674455
+    },
+    {
+      "rank": 9,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "kind": "added",
+      "netShares": 16508,
+      "sharesBefore": 73912,
+      "sharesAfter": 91079,
+      "positionChangePct": 22.1,
+      "weightMoved": 0.54,
+      "weightAfter": 2.97,
+      "price": 281.75,
+      "value": 4651129
+    },
+    {
+      "rank": 10,
+      "etf": "SGRT",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "kind": "added",
+      "netShares": 15466,
+      "sharesBefore": 5861,
+      "sharesAfter": 21211,
+      "positionChangePct": 269.2,
+      "weightMoved": 8.39,
+      "weightAfter": 11.5,
+      "price": 282.19,
+      "value": 4364351
+    },
+    {
+      "rank": 11,
+      "etf": "VOLT",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "SO",
+      "name": "SOUTHERN CO/THE",
+      "kind": "added",
+      "netShares": 42596,
+      "sharesBefore": 80916,
+      "sharesAfter": 123807,
+      "positionChangePct": 52.5,
+      "weightMoved": 0.61,
+      "weightAfter": 1.77,
+      "price": 95.82,
+      "value": 4081549
+    },
+    {
+      "rank": 12,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "kind": "added",
+      "netShares": 18535,
+      "sharesBefore": 247676,
+      "sharesAfter": 263848,
+      "positionChangePct": 7.6,
+      "weightMoved": 0.1,
+      "weightAfter": 1.47,
+      "price": 177.92,
+      "value": 3297747
+    },
+    {
+      "rank": 13,
+      "etf": "SGRT",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "kind": "added",
+      "netShares": 18283,
+      "sharesBefore": 16841,
+      "sharesAfter": 34791,
+      "positionChangePct": 110.8,
+      "weightMoved": 6.4,
+      "weightAfter": 12.17,
+      "price": 177.92,
+      "value": 3252911
+    },
+    {
+      "rank": 14,
+      "etf": "BCTK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "kind": "added",
+      "netShares": 25477,
+      "sharesBefore": 54898,
+      "sharesAfter": 80375,
+      "positionChangePct": 46.4,
+      "weightMoved": 1.22,
+      "weightAfter": 3.85,
+      "price": 126,
+      "value": 3210102
+    },
+    {
+      "rank": 15,
+      "etf": "SGRT",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "kind": "trimmed",
+      "netShares": -2184,
+      "sharesBefore": 3764,
+      "sharesAfter": 1506,
+      "positionChangePct": -59.2,
+      "weightMoved": -4.15,
+      "weightAfter": 2.86,
+      "price": 1018.84,
+      "value": -2225147
+    },
+    {
+      "rank": 16,
+      "etf": "SPRX",
       "themes": [
         "AI & ML"
       ],
       "ticker": "CRDO",
-      "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+      "name": "Credo Technology Group Holding Ltd",
       "kind": "trimmed",
-      "netShares": -97271,
-      "sharesBefore": 1226594,
-      "sharesAfter": 1126003,
-      "positionChangePct": -8,
-      "weightMoved": -0.09,
-      "weightAfter": 1.08,
-      "price": 113.02,
-      "value": -10993568
+      "netShares": -20312,
+      "sharesBefore": 53346,
+      "sharesAfter": 33865,
+      "positionChangePct": -37.5,
+      "weightMoved": -1.31,
+      "weightAfter": 2.19,
+      "price": 102.25,
+      "value": -2076902
     },
     {
-      "rank": 4,
-      "etf": "ALAI",
+      "rank": 17,
+      "etf": "SGRT",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "kind": "trimmed",
+      "netShares": -2938,
+      "sharesBefore": 4649,
+      "sharesAfter": 1619,
+      "positionChangePct": -64.5,
+      "weightMoved": -3.76,
+      "weightAfter": 2.07,
+      "price": 668.06,
+      "value": -1962760
+    },
+    {
+      "rank": 18,
+      "etf": "SGRT",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "kind": "trimmed",
+      "netShares": -9096,
+      "sharesBefore": 13040,
+      "sharesAfter": 3686,
+      "positionChangePct": -71.2,
+      "weightMoved": -3.73,
+      "weightAfter": 1.51,
+      "price": 212.31,
+      "value": -1931172
+    },
+    {
+      "rank": 19,
+      "etf": "SPRX",
       "themes": [
         "AI & ML"
       ],
-      "ticker": "SNOW",
-      "name": "SNOWFLAKE INC USD 1.0",
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
       "kind": "trimmed",
-      "netShares": -15375,
-      "sharesBefore": 49399,
-      "sharesAfter": 34024,
-      "positionChangePct": -31.1,
-      "weightMoved": -0.8,
-      "weightAfter": 1.77,
-      "price": 298.75,
-      "value": -4593281
+      "netShares": -8430,
+      "sharesBefore": 45133,
+      "sharesAfter": 37406,
+      "positionChangePct": -18.4,
+      "weightMoved": -1.01,
+      "weightAfter": 4.5,
+      "price": 196.5,
+      "value": -1656495
     },
     {
-      "rank": 5,
-      "etf": "ALAI",
+      "rank": 20,
+      "etf": "SGRT",
       "themes": [
-        "AI & ML"
+        "Broad Tech"
       ],
-      "ticker": "ALAB",
-      "name": "ASTERA LABS INC USD 0.0001",
-      "kind": "trimmed",
-      "netShares": -11502,
-      "sharesBefore": 39550,
-      "sharesAfter": 28048,
-      "positionChangePct": -29.1,
-      "weightMoved": -0.42,
-      "weightAfter": 1.02,
-      "price": 207.54,
-      "value": -2387125
-    },
-    {
-      "rank": 6,
-      "etf": "ALAI",
-      "themes": [
-        "AI & ML"
-      ],
-      "ticker": "LITE",
-      "name": "LUMENTUM HLDGS INC USD 0.001",
+      "ticker": "NUE",
+      "name": "Nucor Corporation",
       "kind": "added",
-      "netShares": 2080,
-      "sharesBefore": 12816,
-      "sharesAfter": 14896,
-      "positionChangePct": 16.2,
-      "weightMoved": 0.21,
-      "weightAfter": 1.53,
-      "price": 587.32,
-      "value": 1221626
-    },
-    {
-      "rank": 7,
-      "etf": "ALAI",
-      "themes": [
-        "AI & ML"
-      ],
-      "ticker": "INTC",
-      "name": "INTEL CORP USD 0.001",
-      "kind": "exited",
-      "netShares": -20083,
-      "sharesBefore": 20083,
-      "sharesAfter": 0,
-      "positionChangePct": null,
-      "weightMoved": -0.22,
-      "weightAfter": 0,
-      "price": 60.5,
-      "value": -1215021
+      "netShares": 5617,
+      "sharesBefore": 4835,
+      "sharesAfter": 10356,
+      "positionChangePct": 118.5,
+      "weightMoved": 2.77,
+      "weightAfter": 5.1,
+      "price": 274.16,
+      "value": 1539957
     }
   ],
   "consensus": {
-    "buys": [],
+    "buys": [
+      {
+        "ticker": "PLTR",
+        "name": "Palantir Technologies Inc.",
+        "funds": [
+          "FWD",
+          "SGRT",
+          "BCTK"
+        ],
+        "value": 7704113
+      }
+    ],
     "sells": []
   },
   "flows": {
-    "AIS": 0,
-    "BAI": -0.27,
-    "ALAI": 0,
+    "AIS": 0.38,
+    "BAI": 0,
+    "ALAI": 16.85,
     "AIFD": 0,
-    "SPRX": 0,
-    "AOTG": 0,
+    "SPRX": 1.56,
+    "AOTG": 0.9,
     "TCAI": 0,
     "LRNZ": 0,
     "EPAI": 0,
     "IQM": 0,
-    "ANTW": 0,
+    "ANTW": 3.38,
     "AIHY": 0,
-    "NCLD": 3.94,
-    "DISK": 0,
-    "GTEK": 0,
-    "ARKK": -1.08,
-    "FRWD": 0,
+    "NCLD": 3.18,
+    "DISK": 7.64,
+    "GTEK": 2.31,
+    "ARKK": -0.26,
+    "FRWD": 9.28,
     "BCTK": 0,
-    "FWD": 0,
-    "CBSE": 0,
-    "FCUS": 0,
-    "CNEQ": 0,
-    "SGRT": 0,
+    "FWD": -0.95,
+    "CBSE": 3.05,
+    "FCUS": -2.85,
+    "CNEQ": 0.51,
+    "SGRT": -1.98,
     "TEK": 0,
-    "AIUP": 0,
-    "TCV": 0,
-    "LOUP": 0,
+    "AIUP": -1.54,
+    "TCV": 0.32,
+    "LOUP": 6.25,
     "MNVT": 0,
-    "GRNY": 0,
+    "GRNY": -0.32,
     "GARY": 0,
-    "CLSE": 0,
+    "CLSE": 0.89,
     "NXTE": 0,
     "LUMA": 0,
     "EUV": 0,
     "XDAT": 0,
     "POW": 0,
-    "VOLT": 0,
-    "AIPO": 0,
+    "VOLT": 0.36,
+    "AIPO": -3.64,
     "RSHO": 0,
-    "IDEF": -2.28,
+    "IDEF": -1.87,
     "BILT": 0,
-    "WGMI": 0,
+    "WGMI": -0.37,
     "DECO": 0,
     "TEKX": 0,
-    "WAR": 0,
-    "MEME": 0,
-    "CHAT": 0,
-    "DRAM": 0.04,
+    "WAR": -22.28,
+    "MEME": -18.7,
+    "CHAT": -0.95,
+    "DRAM": 0,
     "FDTX": 0,
     "MARS": 0
   },
