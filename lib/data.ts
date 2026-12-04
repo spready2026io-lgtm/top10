@@ -636,8 +636,8 @@ export const THEMES: Theme[] = ['AI & ML', 'Semiconductors', 'Broad Tech', 'Soft
 
 // Last scan timestamp — patched by build-data-ts.js after each run
 // @@GENERATED:SCAN_TIMESTAMP@@
-export const SCAN_TIMESTAMP    = '2026-12-04T22:26:38.096Z';
-export const SCAN_TIMESTAMP_NY = 'December 4, 2026 at 5:26 PM ET';
+export const SCAN_TIMESTAMP    = '2026-12-04T23:39:20.717Z';
+export const SCAN_TIMESTAMP_NY = 'December 4, 2026 at 6:39 PM ET';
 // @@END_GENERATED:SCAN_TIMESTAMP@@
 
 // Number of ETFs per theme — denominator for Coverage Score display (x/n badge)
@@ -2814,7 +2814,7 @@ export const SAMPLE_DATA: Record<Theme, Equity[]> = {
       price: 55.93, weeklyPrices: [54.27, 58.19, 58.56, 60.13, 55.93], weeklyChange: 3.06, dayChange: -6.98, sortRank: 0, periodReturns: { '1M': 6.8, 'YTD': -19.8, '6M': -53.4, '1Y': 14 },
       priceHistory: { '1D': [60.13, 58.31, 57.02, 56.93, 56.7, 57.33, 57.34, 57.69, 57.83, 58.44, 58.13, 57.61, 57.73, 57.47, 57.27, 57.71, 57.24, 57.54, 57.55, 57.13, 56.6, 56.11, 56.38, 55.93], '1W': [54.27, 58.19, 58.56, 60.13, 55.93], '1M': [52.37, 45.99, 53.07, 58.86, 62.71, 66.15, 64.07, 61.53, 57.37, 55.05, 50.99, 45.42, 49.63, 45.98, 47.02, 50.88, 54.27, 58.19, 58.56, 60.13, 55.93], 'YTD': [69.76, 91.8, 85.68, 69.62, 70.2, 71.96, 66.07, 66.32, 86.64, 80.31, 124.77, 122.39, 102.39, 84.54, 81.04, 63.91, 75.67, 75.84, 63.1, 63.7, 69.7, 64.22, 53.82, 53.07, 45.42, 55.93], '6M': [110.08, 102.39, 100.29, 98.01, 83.41, 78.81, 69.12, 63.89, 74.48, 80.01, 79.16, 66.91, 62.54, 61.96, 67.82, 73.61, 70.46, 68.4, 55.25, 51.22, 59.1, 45.99, 64.07, 50.99, 50.88, 55.93], '1Y': [49.06, 61.49, 70.52, 70.12, 86.03, 86.58, 89.16, 87, 81.27, 72.03, 74.42, 70.2, 71.91, 71.96, 69.48, 72.88, 64.22, 69.08, 73.6, 90.04, 77.02, 84.65, 124.15, 134.28, 148.03, 119.95, 105.05, 107.98, 80.69, 100.46, 81.04, 67.62, 63.91, 64.95, 82.83, 80.25, 72.95, 67.53, 63.81, 62.95, 64.57, 73.95, 73.92, 68.21, 50.84, 52.6, 59.1, 45.99, 64.07, 50.99, 50.88, 55.93] },
       velocityScore: { '1D': 4.6, '1W': 13.3, '1M': 9.4, '6M': null }, isNew: false,
-      marketCap: '$38B', pe: null, revenueGrowth: 73, eps: -0.4, grossMargin: 36, dividendYield: 0,
+      marketCap: '$38B', pe: null, revenueGrowth: 73, eps: -0.37, grossMargin: 36, dividendYield: 0,
       etfPresence: { MARS: 9.82, UFO: 4.88, WAR: false, IDEF: 0.61 },
       tonyNote: 'Rocket Lab is the small-launch and space systems name that Electrification and AI infrastructure ETFs hold for satellite connectivity exposure — relevant to both GPS-dependent grids and low-orbit broadband that supports remote AI compute. Small market cap, no earnings, but consistent revenue growth and a rapidly expanding backlog.',
     },
@@ -3043,7 +3043,7 @@ export const SAMPLE_DATA: Record<Theme, Equity[]> = {
       price: 55.93, weeklyPrices: [54.27, 58.19, 58.56, 60.13, 55.93], weeklyChange: 3.06, dayChange: -6.98, sortRank: 0, periodReturns: { '1M': 6.8, 'YTD': -19.8, '6M': -53.4, '1Y': 14 },
       priceHistory: { '1D': [60.13, 58.31, 57.02, 56.93, 56.7, 57.33, 57.34, 57.69, 57.83, 58.44, 58.13, 57.61, 57.73, 57.47, 57.27, 57.71, 57.24, 57.54, 57.55, 57.13, 56.6, 56.11, 56.38, 55.93], '1W': [54.27, 58.19, 58.56, 60.13, 55.93], '1M': [52.37, 45.99, 53.07, 58.86, 62.71, 66.15, 64.07, 61.53, 57.37, 55.05, 50.99, 45.42, 49.63, 45.98, 47.02, 50.88, 54.27, 58.19, 58.56, 60.13, 55.93], 'YTD': [69.76, 91.8, 85.68, 69.62, 70.2, 71.96, 66.07, 66.32, 86.64, 80.31, 124.77, 122.39, 102.39, 84.54, 81.04, 63.91, 75.67, 75.84, 63.1, 63.7, 69.7, 64.22, 53.82, 53.07, 45.42, 55.93], '6M': [110.08, 102.39, 100.29, 98.01, 83.41, 78.81, 69.12, 63.89, 74.48, 80.01, 79.16, 66.91, 62.54, 61.96, 67.82, 73.61, 70.46, 68.4, 55.25, 51.22, 59.1, 45.99, 64.07, 50.99, 50.88, 55.93], '1Y': [49.06, 61.49, 70.52, 70.12, 86.03, 86.58, 89.16, 87, 81.27, 72.03, 74.42, 70.2, 71.91, 71.96, 69.48, 72.88, 64.22, 69.08, 73.6, 90.04, 77.02, 84.65, 124.15, 134.28, 148.03, 119.95, 105.05, 107.98, 80.69, 100.46, 81.04, 67.62, 63.91, 64.95, 82.83, 80.25, 72.95, 67.53, 63.81, 62.95, 64.57, 73.95, 73.92, 68.21, 50.84, 52.6, 59.1, 45.99, 64.07, 50.99, 50.88, 55.93] },
       velocityScore: { '1D': 3.2, '1W': 60.2, '1M': 30.1, '6M': 5.4 }, isNew: false,
-      marketCap: '$38B', pe: null, revenueGrowth: 73, eps: -0.4, grossMargin: 36, dividendYield: 0,
+      marketCap: '$38B', pe: null, revenueGrowth: 73, eps: -0.37, grossMargin: 36, dividendYield: 0,
       etfPresence: { BUZZ: 1.84, MEME: 5.25, RKNG: false },
       tonyNote: 'Rocket Lab is the small-launch and space systems name that Electrification and AI infrastructure ETFs hold for satellite connectivity exposure — relevant to both GPS-dependent grids and low-orbit broadband that supports remote AI compute. Small market cap, no earnings, but consistent revenue growth and a rapidly expanding backlog.',
     },
