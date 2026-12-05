@@ -198,12 +198,12 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": 138985000,
-      "pct": 1.36
+      "usd": 51205000,
+      "pct": 0.5
     },
     "flow1M": {
-      "usd": 943635000,
-      "pct": 9.98
+      "usd": 936320000,
+      "pct": 9.9
     },
     "note": "One tile for the whole continent. IEUR spans developed Europe end to end, from UK banks to French luxury to German industrials. Watch it against the single-market tiles below: when Europe rises but a member market lags, that divergence is the story."
   },
@@ -536,12 +536,12 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -54456000,
-      "pct": -0.23
+      "usd": -272280000,
+      "pct": -1.16
     },
     "flow1M": {
-      "usd": 367578000,
-      "pct": 1.59
+      "usd": 149754000,
+      "pct": 0.65
     },
     "note": "The largest developed market outside the US. Governance reform, real wage growth and the end of the negative-rate era pulled global allocators back after decades of neglect. The yen is the swing factor: this fund is unhedged, so currency moves show up in the return."
   },
@@ -1212,12 +1212,12 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -359360000,
-      "pct": -4.12
+      "usd": -134760000,
+      "pct": -1.58
     },
     "flow1M": {
-      "usd": -1131984000,
-      "pct": -11.91
+      "usd": -1105032000,
+      "pct": -11.66
     },
     "note": "Taiwan is the semiconductor supply chain wearing a flag. TSMC dominates this fund outright, so the tile doubles as a read on global chip demand, with geopolitical risk permanently in the price."
   },
@@ -1381,8 +1381,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -7404000,
-      "pct": -0.03
+      "usd": 0,
+      "pct": 0
     },
     "flow1M": {
       "usd": -96252000,
@@ -1550,12 +1550,12 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": 92032500,
-      "pct": 1.24
+      "usd": 99921000,
+      "pct": 1.35
     },
     "flow1M": {
-      "usd": 1030764000,
-      "pct": 15.97
+      "usd": 986062500,
+      "pct": 15.15
     },
     "note": "The structural growth story of the decade: demographics, infrastructure build-out and a deep domestic investor base. India trades at a premium multiple, so flows here tell you how much growth investors are willing to pay for."
   },
@@ -2061,8 +2061,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 4.44
     },
     "flow1M": {
-      "usd": 51860250,
-      "pct": 23.68
+      "usd": 30732000,
+      "pct": 12.8
     },
     "note": "Malaysia is one of the quieter ASEAN markets: banks, utilities and a data-center construction wave. Low drama, moderate beta, occasionally rediscovered by regional flows."
   },
@@ -2568,8 +2568,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -3.63
     },
     "flow1M": {
-      "usd": -987455000,
-      "pct": -10.71
+      "usd": -853510000,
+      "pct": -9.39
     },
     "note": "Brazil is the heavyweight of Latin America: commodities exporters and high-yielding banks, with politics and the real always part of the trade. When global money rotates into LatAm, it lands here first."
   },
@@ -2902,12 +2902,12 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -111090642,
-      "pct": -17.44
+      "usd": -90549569,
+      "pct": -14.72
     },
     "flow1M": {
-      "usd": -108821597,
-      "pct": -17.14
+      "usd": -22225164,
+      "pct": -4.06
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -3093,8 +3093,8 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": 2.18
     },
     "flow1M": {
-      "usd": 1856884000,
-      "pct": 3.32
+      "usd": 1541394000,
+      "pct": 2.74
     },
     "returns": {
       "1W": 0.59,
@@ -3593,8 +3593,8 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares MSCI Emerging Markets ETF",
     "aum": 27821395968,
     "flow1W": {
-      "usd": 26608500,
-      "pct": 0.1
+      "usd": 0,
+      "pct": 0
     },
     "flow1M": {
       "usd": 53217000,
@@ -4049,12 +4049,12 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares Core MSCI Europe ETF",
     "aum": 10233275392,
     "flow1W": {
-      "usd": 138985000,
-      "pct": 1.36
+      "usd": 51205000,
+      "pct": 0.5
     },
     "flow1M": {
-      "usd": 943635000,
-      "pct": 9.98
+      "usd": 936320000,
+      "pct": 9.9
     },
     "returns": {
       "1W": 0.81,
@@ -4853,7 +4853,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 4, 2026, 4:50 PM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 5, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
