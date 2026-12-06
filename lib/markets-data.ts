@@ -1047,8 +1047,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": 94920000,
-      "pct": 7.59
+      "usd": 81360000,
+      "pct": 6.43
     },
     "note": "Hong Kong is not a China duplicate: property, insurance and the exchange itself, priced in a USD-pegged currency. It is the rate-sensitive, capital-markets face of the region."
   },
@@ -1216,8 +1216,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -1.58
     },
     "flow1M": {
-      "usd": -1105032000,
-      "pct": -11.66
+      "usd": -1069096000,
+      "pct": -11.32
     },
     "note": "Taiwan is the semiconductor supply chain wearing a flag. TSMC dominates this fund outright, so the tile doubles as a read on global chip demand, with geopolitical risk permanently in the price."
   },
@@ -1723,8 +1723,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": -151619000,
-      "pct": -15.16
+      "usd": -121862000,
+      "pct": -12.55
     },
     "note": "Singapore is the safe harbor of Asia: banks and REITs in a AAA-run city state. It rarely leads a rally, but money parks here when the region gets rough."
   },
@@ -2568,8 +2568,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -3.63
     },
     "flow1M": {
-      "usd": -853510000,
-      "pct": -9.39
+      "usd": -770962500,
+      "pct": -8.56
     },
     "note": "Brazil is the heavyweight of Latin America: commodities exporters and high-yielding banks, with politics and the real always part of the trade. When global money rotates into LatAm, it lands here first."
   },
@@ -2737,8 +2737,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 2.43
     },
     "flow1M": {
-      "usd": -14526000,
-      "pct": -0.94
+      "usd": -43578000,
+      "pct": -2.76
     },
     "note": "Mexico is the nearshoring trade: industrials, banks and consumer names tied tightly to the US cycle and to trade policy headlines. It is grouped with Latin America but its economic engine is its northern border."
   },
@@ -2906,8 +2906,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -14.72
     },
     "flow1M": {
-      "usd": -22225164,
-      "pct": -4.06
+      "usd": -54535137,
+      "pct": -9.42
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -3249,71 +3249,71 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Japan",
-        "w": 15.34
+        "w": 15.16
       },
       {
         "c": "United Kingdom",
-        "w": 8.7
+        "w": 8.78
       },
       {
         "c": "Canada",
-        "w": 8.43
+        "w": 8.55
       },
       {
         "c": "Taiwan",
-        "w": 8.17
-      },
-      {
-        "c": "Korea (South)",
-        "w": 5.65
+        "w": 7.98
       },
       {
         "c": "Switzerland",
-        "w": 5.54
+        "w": 5.61
+      },
+      {
+        "c": "Korea (South)",
+        "w": 5.39
       },
       {
         "c": "France",
-        "w": 5.28
+        "w": 5.35
       },
       {
         "c": "China",
-        "w": 5.02
+        "w": 4.98
       },
       {
         "c": "Germany",
-        "w": 4.74
+        "w": 4.8
       },
       {
         "c": "India",
-        "w": 4.38
+        "w": 4.42
       },
       {
         "c": "Australia",
-        "w": 4.3
+        "w": 4.32
       },
       {
         "c": "Netherlands",
-        "w": 2.82
+        "w": 2.81
       },
       {
         "c": "Sweden",
-        "w": 2.21
+        "w": 2.23
       },
       {
         "c": "Spain",
-        "w": 2.09
+        "w": 2.11
       },
       {
         "c": "Italy",
-        "w": 1.81
+        "w": 1.84
       },
       {
         "c": "Denmark",
-        "w": 1.16
+        "w": 1.18
       },
       {
         "c": "Brazil",
-        "w": 1.14
+        "w": 1.12
       },
       {
         "c": "Hong Kong",
@@ -3321,7 +3321,7 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Singapore",
-        "w": 0.98
+        "w": 1
       },
       {
         "c": "Israel",
@@ -3329,19 +3329,19 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "South Africa",
-        "w": 0.91
+        "w": 0.92
       },
       {
         "c": "Belgium",
-        "w": 0.77
+        "w": 0.79
       },
       {
         "c": "Saudi Arabia",
-        "w": 0.73
+        "w": 0.74
       },
       {
         "c": "Finland",
-        "w": 0.64
+        "w": 0.66
       },
       {
         "c": "Mexico",
@@ -3519,59 +3519,59 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Japan",
-        "w": 24.05
+        "w": 23.66
       },
       {
         "c": "United Kingdom",
-        "w": 14.77
+        "w": 14.97
       },
       {
         "c": "Switzerland",
-        "w": 9.96
+        "w": 10
       },
       {
         "c": "France",
-        "w": 9.61
+        "w": 9.7
       },
       {
         "c": "Germany",
-        "w": 8.57
+        "w": 8.68
       },
       {
         "c": "Australia",
-        "w": 6.56
+        "w": 6.58
       },
       {
         "c": "Netherlands",
-        "w": 5.16
+        "w": 5.12
       },
       {
         "c": "Spain",
-        "w": 3.86
+        "w": 3.84
       },
       {
         "c": "Sweden",
-        "w": 3.57
+        "w": 3.59
       },
       {
         "c": "Italy",
-        "w": 3.14
+        "w": 3.18
       },
       {
         "c": "Hong Kong",
-        "w": 1.87
+        "w": 1.85
       },
       {
         "c": "Denmark",
-        "w": 1.76
+        "w": 1.78
       },
       {
         "c": "Singapore",
-        "w": 1.6
+        "w": 1.59
       },
       {
         "c": "Belgium",
-        "w": 1.25
+        "w": 1.29
       },
       {
         "c": "Israel",
@@ -3753,43 +3753,43 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Taiwan",
-        "w": 27.51
-      },
-      {
-        "c": "Korea (South)",
-        "w": 19.45
+        "w": 27.33
       },
       {
         "c": "China",
-        "w": 19.31
+        "w": 19.43
+      },
+      {
+        "c": "Korea (South)",
+        "w": 18.67
       },
       {
         "c": "India",
-        "w": 13.59
+        "w": 13.89
       },
       {
         "c": "Brazil",
-        "w": 3.83
+        "w": 3.86
       },
       {
         "c": "South Africa",
-        "w": 3.02
+        "w": 3.1
       },
       {
         "c": "Saudi Arabia",
-        "w": 2.48
+        "w": 2.54
       },
       {
         "c": "Mexico",
-        "w": 1.75
+        "w": 1.77
       },
       {
         "c": "United Arab Emirates",
-        "w": 1.55
+        "w": 1.6
       },
       {
         "c": "Poland",
-        "w": 1.21
+        "w": 1.23
       },
       {
         "c": "Thailand",
@@ -3801,11 +3801,11 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Greece",
-        "w": 0.63
+        "w": 0.64
       },
       {
         "c": "Kuwait",
-        "w": 0.57
+        "w": 0.58
       },
       {
         "c": "Qatar",
@@ -3979,67 +3979,67 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Taiwan",
-        "w": 34.2
+        "w": 34.03
       },
       {
         "c": "Korea (South)",
-        "w": 24.19
+        "w": 23.45
       },
       {
         "c": "India",
-        "w": 16.97
+        "w": 17.38
       },
       {
         "c": "Brazil",
-        "w": 4.76
+        "w": 4.84
       },
       {
         "c": "South Africa",
-        "w": 3.73
+        "w": 3.85
       },
       {
         "c": "Saudi Arabia",
-        "w": 3.13
+        "w": 3.18
       },
       {
         "c": "Mexico",
-        "w": 2.16
+        "w": 2.2
       },
       {
         "c": "United Arab Emirates",
-        "w": 1.91
+        "w": 1.99
       },
       {
         "c": "Poland",
-        "w": 1.5
+        "w": 1.54
       },
       {
         "c": "Thailand",
-        "w": 1.18
+        "w": 1.19
       },
       {
         "c": "Malaysia",
-        "w": 1.16
+        "w": 1.17
       },
       {
         "c": "Greece",
-        "w": 0.76
+        "w": 0.77
       },
       {
         "c": "Kuwait",
-        "w": 0.7
+        "w": 0.74
       },
       {
         "c": "Qatar",
-        "w": 0.65
+        "w": 0.66
+      },
+      {
+        "c": "Indonesia",
+        "w": 0.57
       },
       {
         "c": "Chile",
         "w": 0.55
-      },
-      {
-        "c": "Indonesia",
-        "w": 0.54
       }
     ]
   },
@@ -4209,7 +4209,7 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "United Kingdom",
-        "w": 23.5
+        "w": 23.63
       },
       {
         "c": "Switzerland",
@@ -4217,43 +4217,43 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "France",
-        "w": 14.25
+        "w": 14.21
       },
       {
         "c": "Germany",
-        "w": 12.84
+        "w": 12.91
       },
       {
         "c": "Netherlands",
-        "w": 7.55
+        "w": 7.43
       },
       {
         "c": "Sweden",
-        "w": 6.04
+        "w": 6.03
       },
       {
         "c": "Spain",
-        "w": 5.69
+        "w": 5.64
       },
       {
         "c": "Italy",
-        "w": 4.97
+        "w": 4.94
       },
       {
         "c": "Denmark",
-        "w": 2.94
+        "w": 2.95
       },
       {
         "c": "Belgium",
-        "w": 2.09
+        "w": 2.12
       },
       {
         "c": "Finland",
-        "w": 1.75
+        "w": 1.76
       },
       {
         "c": "Norway",
-        "w": 1.5
+        "w": 1.49
       },
       {
         "c": "Austria",
@@ -4261,7 +4261,7 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Ireland",
-        "w": 0.62
+        "w": 0.61
       }
     ]
   },
@@ -4431,31 +4431,31 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "France",
-        "w": 28.53
+        "w": 28.55
       },
       {
         "c": "Germany",
-        "w": 25.35
+        "w": 25.51
       },
       {
         "c": "Netherlands",
-        "w": 15.24
+        "w": 15.08
       },
       {
         "c": "Spain",
-        "w": 11.45
+        "w": 11.38
       },
       {
         "c": "Italy",
-        "w": 9.32
+        "w": 9.34
       },
       {
         "c": "Belgium",
-        "w": 3.73
+        "w": 3.81
       },
       {
         "c": "Finland",
-        "w": 3.22
+        "w": 3.19
       },
       {
         "c": "Ireland",
@@ -4463,11 +4463,11 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Austria",
-        "w": 1.05
+        "w": 1.03
       },
       {
         "c": "Portugal",
-        "w": 0.64
+        "w": 0.63
       }
     ]
   },
@@ -4637,23 +4637,23 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Taiwan",
-        "w": 31.54
+        "w": 31.35
       },
       {
         "c": "China",
-        "w": 27.75
+        "w": 27.97
       },
       {
         "c": "Korea (South)",
-        "w": 19.86
+        "w": 18.95
       },
       {
         "c": "India",
-        "w": 17.46
+        "w": 17.89
       },
       {
         "c": "Thailand",
-        "w": 1.32
+        "w": 1.36
       },
       {
         "c": "Malaysia",
@@ -4661,7 +4661,7 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Indonesia",
-        "w": 0.59
+        "w": 0.64
       }
     ]
   },
@@ -4831,29 +4831,29 @@ export const LENS_FUNDS: LensFund[] = [
     "countries": [
       {
         "c": "Brazil",
-        "w": 52.66
+        "w": 52.82
       },
       {
         "c": "Mexico",
-        "w": 28.48
+        "w": 28.45
       },
       {
         "c": "Chile",
-        "w": 7.8
+        "w": 7.86
       },
       {
         "c": "Peru",
-        "w": 6.65
+        "w": 6.73
       },
       {
         "c": "Colombia",
-        "w": 3.92
+        "w": 3.96
       }
     ]
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 5, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 6, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
