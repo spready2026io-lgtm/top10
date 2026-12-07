@@ -540,8 +540,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -1.16
     },
     "flow1M": {
-      "usd": 149754000,
-      "pct": 0.65
+      "usd": -13614000,
+      "pct": -0.06
     },
     "note": "The largest developed market outside the US. Governance reform, real wage growth and the end of the negative-rate era pulled global allocators back after decades of neglect. The yen is the swing factor: this fund is unhedged, so currency moves show up in the return."
   },
@@ -1216,8 +1216,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -1.58
     },
     "flow1M": {
-      "usd": -1069096000,
-      "pct": -11.32
+      "usd": -1006208000,
+      "pct": -10.73
     },
     "note": "Taiwan is the semiconductor supply chain wearing a flag. TSMC dominates this fund outright, so the tile doubles as a read on global chip demand, with geopolitical risk permanently in the price."
   },
@@ -1385,8 +1385,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": -96252000,
-      "pct": -0.44
+      "usd": -59232000,
+      "pct": -0.27
     },
     "note": "South Korea is memory chips, batteries and autos, with Samsung towering over the index. Cheap on paper for years (the Korea discount), it re-rates in bursts whenever governance reform or a chip upcycle gets credible."
   },
@@ -1554,8 +1554,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 1.35
     },
     "flow1M": {
-      "usd": 986062500,
-      "pct": 15.15
+      "usd": 949249500,
+      "pct": 14.5
     },
     "note": "The structural growth story of the decade: demographics, infrastructure build-out and a deep domestic investor base. India trades at a premium multiple, so flows here tell you how much growth investors are willing to pay for."
   },
@@ -1892,8 +1892,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 1.1
     },
     "flow1M": {
-      "usd": 81776000,
-      "pct": 19.92
+      "usd": 79086000,
+      "pct": 19.14
     },
     "note": "Indonesia is a domestic-demand and commodities story: banks, nickel and a young consumer base. A classic risk-on emerging market, it moves with commodity prices and the dollar."
   },
@@ -2568,8 +2568,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -3.63
     },
     "flow1M": {
-      "usd": -770962500,
-      "pct": -8.56
+      "usd": -630787500,
+      "pct": -7.11
     },
     "note": "Brazil is the heavyweight of Latin America: commodities exporters and high-yielding banks, with politics and the real always part of the trade. When global money rotates into LatAm, it lands here first."
   },
@@ -2906,8 +2906,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -14.72
     },
     "flow1M": {
-      "usd": -54535137,
-      "pct": -9.42
+      "usd": -56180378,
+      "pct": -9.67
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -3075,8 +3075,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": -92352500,
-      "pct": -11.67
+      "usd": -80155000,
+      "pct": -10.29
     },
     "note": "Chile is effectively a copper call with a banking system attached: the lithium story adds a second commodity leg. Small market, big sensitivity to Chinese demand."
   }
@@ -4853,7 +4853,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 6, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 7, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
