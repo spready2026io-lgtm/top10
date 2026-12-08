@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-08T03:20:49.849Z",
-  "scanTimestampNY": "December 7, 2026 at 10:20 PM ET",
+  "scanTimestamp": "2026-12-08T13:40:30.324Z",
+  "scanTimestampNY": "December 8, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 40
+        "count": 18
       },
       "ARTY": {
         "ok": true,
@@ -13,7 +13,7 @@
       },
       "BAI": {
         "ok": true,
-        "count": 41
+        "count": 42
       },
       "IGPT": {
         "ok": true,
@@ -53,7 +53,7 @@
       },
       "WTAI": {
         "ok": true,
-        "count": 21
+        "count": 19
       },
       "LRNZ": {
         "ok": true,
@@ -185,11 +185,11 @@
       },
       "XNTK": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "TEK": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "FTEC": {
         "ok": true,
@@ -293,11 +293,11 @@
       },
       "WCBR": {
         "ok": true,
-        "count": 23
+        "count": 21
       },
       "POW": {
         "ok": true,
-        "count": 43
+        "count": 16
       },
       "VOLT": {
         "ok": true,
@@ -453,8 +453,8 @@
     ]
   },
   "yfScan": {
-    "total": 159,
-    "succeeded": 158,
+    "total": 158,
+    "succeeded": 157,
     "failed": [
       "AVIO"
     ]

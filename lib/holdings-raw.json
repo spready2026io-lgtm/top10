@@ -17,8 +17,6 @@
     "RSHO",
     "DISK",
     "AIRR",
-    "AIS",
-    "POW",
     "QQQA",
     "FDTX",
     "AIFD",
@@ -92,6 +90,8 @@
     "SPY",
     "WCLD",
     "GTEK",
+    "AIS",
+    "POW",
     "SPMO",
     "XMMO",
     "IGPT",
@@ -106,20 +106,26 @@
       {
         "ticker": "AMD",
         "name": "ADVANCED MICRO DEVICES",
-        "weight": 5.24,
-        "shares": 389046
+        "weight": 5.15,
+        "shares": 388760
       },
       {
         "ticker": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 4.95,
-        "shares": 522816
+        "weight": 5,
+        "shares": 522409
       },
       {
         "ticker": "MU",
         "name": "MICRON TECHNOLOGY",
-        "weight": 3.97,
+        "weight": 3.84,
         "shares": 183169
+      },
+      {
+        "ticker": "IBM",
+        "name": "INTERNATIONAL BUSINESS MACHINES CO",
+        "weight": 3.75,
+        "shares": 453501
       },
       {
         "ticker": "MRVL",
@@ -128,34 +134,34 @@
         "shares": 827468
       },
       {
-        "ticker": "IBM",
-        "name": "INTERNATIONAL BUSINESS MACHINES CO",
-        "weight": 3.66,
-        "shares": 453501
-      },
-      {
         "ticker": "ORCL",
         "name": "ORACLE",
-        "weight": 3.56,
+        "weight": 3.59,
         "shares": 1224776
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
-        "weight": 3.45,
+        "weight": 3.36,
         "shares": 832542
       },
       {
         "ticker": "PLTR",
         "name": "PALANTIR TECHNOLOGIES CLASS A",
-        "weight": 3.25,
-        "shares": 612769
+        "weight": 3.35,
+        "shares": 611843
       },
       {
         "ticker": "ANET",
         "name": "ARISTA NETWORKS",
-        "weight": 3.21,
+        "weight": 3.24,
         "shares": 549488
+      },
+      {
+        "ticker": "MSFT",
+        "name": "MICROSOFT",
+        "weight": 3.11,
+        "shares": 219858
       },
       {
         "ticker": "ACN",
@@ -166,38 +172,32 @@
       {
         "ticker": "CRWV",
         "name": "COREWEAVE CLASS A",
-        "weight": 2.96,
+        "weight": 2.89,
         "shares": 2067128
-      },
-      {
-        "ticker": "MSFT",
-        "name": "MICROSOFT",
-        "weight": 2.95,
-        "shares": 219858
       },
       {
         "ticker": "SPCX",
         "name": "SPACE EXPLORATION TECHNOLOGIES COR",
-        "weight": 2.84,
+        "weight": 2.85,
         "shares": 720246
       },
       {
         "ticker": "SMCI",
         "name": "SUPER MICRO COMPUTER INC",
-        "weight": 2.66,
-        "shares": 3630548
+        "weight": 2.58,
+        "shares": 3625002
       },
       {
         "ticker": "SU",
         "name": "SCHNEIDER ELECTRIC",
-        "weight": 2.16,
+        "weight": 2.21,
         "shares": 288499
       },
       {
         "ticker": "STX",
         "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-        "weight": 1.91,
-        "shares": 118026
+        "weight": 1.85,
+        "shares": 117676
       },
       {
         "ticker": "SNOW",
@@ -208,109 +208,109 @@
       {
         "ticker": "WDC",
         "name": "WESTERN DIGITAL CORP",
-        "weight": 1.82,
+        "weight": 1.78,
         "shares": 193033
       },
       {
         "ticker": "CEG",
         "name": "CONSTELLATION ENERGY CORP",
-        "weight": 1.58,
+        "weight": 1.6,
         "shares": 213247
-      },
-      {
-        "ticker": "BE",
-        "name": "BLOOM ENERGY CLASS A",
-        "weight": 1.29,
-        "shares": 200640
       },
       {
         "ticker": "ENTG",
         "name": "ENTEGRIS INC",
-        "weight": 1.23,
+        "weight": 1.22,
         "shares": 258247
+      },
+      {
+        "ticker": "BE",
+        "name": "BLOOM ENERGY CLASS A",
+        "weight": 1.21,
+        "shares": 200640
       },
       {
         "ticker": "WDAY",
         "name": "WORKDAY CLASS A",
-        "weight": 1.13,
+        "weight": 1.15,
         "shares": 218473
       },
       {
         "ticker": "LR",
         "name": "LEGRAND SA",
-        "weight": 1.12,
+        "weight": 1.15,
         "shares": 261677
       },
       {
         "ticker": "CSGP",
         "name": "COSTAR GROUP",
-        "weight": 1.06,
-        "shares": 1062212
+        "weight": 1.09,
+        "shares": 1057918
       },
       {
         "ticker": "TEM",
         "name": "TEMPUS AI CLASS A",
-        "weight": 0.97,
+        "weight": 0.98,
         "shares": 515591
-      },
-      {
-        "ticker": "ALAB",
-        "name": "ASTERA LABS",
-        "weight": 0.88,
-        "shares": 147133
       },
       {
         "ticker": "MDB",
         "name": "MONGODB CLASS A",
-        "weight": 0.87,
+        "weight": 0.89,
         "shares": 112468
       },
       {
         "ticker": "RMBS",
         "name": "RAMBUS",
-        "weight": 0.86,
-        "shares": 370089
+        "weight": 0.89,
+        "shares": 368426
+      },
+      {
+        "ticker": "ALAB",
+        "name": "ASTERA LABS",
+        "weight": 0.85,
+        "shares": 147133
       },
       {
         "ticker": "CLS",
         "name": "CELESTICA",
-        "weight": 0.83,
+        "weight": 0.79,
         "shares": 135872
-      },
-      {
-        "ticker": "CRDO",
-        "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
-        "weight": 0.76,
-        "shares": 250322
-      },
-      {
-        "ticker": "DGT",
-        "name": "DIGICO INFRASTRUCTURE REIT STAPLED",
-        "weight": 0.76,
-        "shares": 14442448
       },
       {
         "ticker": "MAQ",
         "name": "MACQUARIE TECHNOLOGY GROUP",
         "weight": 0.74,
-        "shares": 710245
+        "shares": 706236
+      },
+      {
+        "ticker": "CRDO",
+        "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+        "weight": 0.73,
+        "shares": 250322
+      },
+      {
+        "ticker": "DGT",
+        "name": "DIGICO INFRASTRUCTURE REIT STAPLED",
+        "weight": 0.73,
+        "shares": 14442448
       },
       {
         "ticker": "ONTO",
         "name": "ONTO INNOVATION",
-        "weight": 0.7,
-        "shares": 123745
+        "weight": 0.68,
+        "shares": 123056
       },
       {
         "ticker": "AMKR",
         "name": "AMKOR TECHNOLOGY",
-        "weight": 0.63,
+        "weight": 0.62,
         "shares": 634142
       },
       {
         "ticker": "CAMT",
         "name": "CAMTEK",
-        "weight": 0.6,
+        "weight": 0.59,
         "shares": 198542
       }
     ],
@@ -318,744 +318,756 @@
       {
         "ticker": "ANT",
         "name": "ANTHROPIC CLASS A",
-        "weight": 6.31,
-        "shares": 5884953
+        "weight": 6.1,
+        "shares": 5868959
       },
       {
         "ticker": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 5.67,
-        "shares": 2097932
+        "weight": 5.93,
+        "shares": 2129263
       },
       {
         "ticker": "AMD",
         "name": "ADVANCED MICRO DEVICES",
-        "weight": 5.61,
-        "shares": 1460969
-      },
-      {
-        "ticker": "MU",
-        "name": "MICRON TECHNOLOGY",
-        "weight": 5.09,
-        "shares": 821899
+        "weight": 5.51,
+        "shares": 1430975
       },
       {
         "ticker": "TSM",
         "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
         "weight": 5.06,
-        "shares": 1659405
+        "shares": 1654895
+      },
+      {
+        "ticker": "MU",
+        "name": "MICRON TECHNOLOGY",
+        "weight": 4.91,
+        "shares": 806732
       },
       {
         "ticker": "SPCX",
         "name": "SPACE EXPLORATION TECHNOLOGIES COR",
-        "weight": 3.88,
-        "shares": 3450146
+        "weight": 3.96,
+        "shares": 3440774
       },
       {
         "ticker": "SNOW",
         "name": "SNOWFLAKE",
-        "weight": 3.28,
-        "shares": 1312355
-      },
-      {
-        "ticker": "CRWD",
-        "name": "CROWDSTRIKE HOLDINGS CLASS A",
-        "weight": 2.84,
-        "shares": 1246480
+        "weight": 3.32,
+        "shares": 1308791
       },
       {
         "ticker": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 2.84,
-        "shares": 1308968
+        "weight": 3.05,
+        "shares": 1332100
       },
       {
         "ticker": "ANET",
         "name": "ARISTA NETWORKS",
-        "weight": 2.82,
-        "shares": 1688392
+        "weight": 2.93,
+        "shares": 1707757
       },
       {
         "ticker": "MSFT",
         "name": "MICROSOFT",
-        "weight": 2.71,
-        "shares": 707550
+        "weight": 2.91,
+        "shares": 705636
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CROWDSTRIKE HOLDINGS CLASS A",
+        "weight": 2.74,
+        "shares": 1243092
       },
       {
         "ticker": "PANW",
         "name": "PALO ALTO NETWORKS",
-        "weight": 2.67,
-        "shares": 672049
+        "weight": 2.74,
+        "shares": 670223
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
-        "weight": 2.53,
-        "shares": 2143147
+        "weight": 2.48,
+        "shares": 2111934
       },
       {
         "ticker": "LRCX",
         "name": "LAM RESEARCH",
-        "weight": 2.38,
-        "shares": 1420371
+        "weight": 2.27,
+        "shares": 1327068
       },
       {
         "ticker": "WDC",
         "name": "WESTERN DIGITAL CORP",
-        "weight": 2.2,
-        "shares": 820357
+        "weight": 2.25,
+        "shares": 836740
       },
       {
         "ticker": "MRVL",
         "name": "MARVELL TECHNOLOGY",
-        "weight": 2.18,
-        "shares": 1682485
+        "weight": 2.17,
+        "shares": 1646983
       },
       {
         "ticker": "OKTA",
         "name": "OKTA CLASS A",
-        "weight": 1.69,
-        "shares": 871205
+        "weight": 1.63,
+        "shares": 868829
       },
       {
         "ticker": "LITE",
         "name": "LUMENTUM HOLDINGS",
         "weight": 1.59,
-        "shares": 322426
-      },
-      {
-        "ticker": "TSLA",
-        "name": "TESLA INC",
-        "weight": 1.5,
-        "shares": 428062
+        "shares": 321546
       },
       {
         "ticker": "MTSI",
         "name": "MACOM TECHNOLOGY SOLUTIONS",
-        "weight": 1.44,
-        "shares": 745626
+        "weight": 1.49,
+        "shares": 753980
+      },
+      {
+        "ticker": "TSLA",
+        "name": "TESLA INC",
+        "weight": 1.41,
+        "shares": 426896
       },
       {
         "ticker": "BE",
         "name": "BLOOM ENERGY CLASS A",
-        "weight": 1.39,
-        "shares": 755334
-      },
-      {
-        "ticker": "CRWV",
-        "name": "COREWEAVE CLASS A",
-        "weight": 1.27,
-        "shares": 3110139
+        "weight": 1.34,
+        "shares": 764188
       },
       {
         "ticker": "AKAM",
         "name": "AKAMAI TECHNOLOGIES",
-        "weight": 1.22,
-        "shares": 1317529
-      },
-      {
-        "ticker": "FLEX",
-        "name": "FLEX LTD",
-        "weight": 1.17,
-        "shares": 1860157
+        "weight": 1.27,
+        "shares": 1313943
       },
       {
         "ticker": "ENTG",
         "name": "ENTEGRIS INC",
+        "weight": 1.19,
+        "shares": 868276
+      },
+      {
+        "ticker": "CRWV",
+        "name": "COREWEAVE CLASS A",
+        "weight": 1.19,
+        "shares": 2930197
+      },
+      {
+        "ticker": "FLEX",
+        "name": "FLEX LTD",
         "weight": 1.16,
-        "shares": 855867
-      },
-      {
-        "ticker": "INTC",
-        "name": "INTEL CORPORATION",
-        "weight": 1.07,
-        "shares": 2150013
-      },
-      {
-        "ticker": "TSEM",
-        "name": "TOWER SEMICONDUCTOR",
-        "weight": 1.02,
-        "shares": 896906
+        "shares": 1855097
       },
       {
         "ticker": "CRDO",
         "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+        "weight": 1.03,
+        "shares": 1202377
+      },
+      {
+        "ticker": "TSEM",
+        "name": "TOWER SEMICONDUCTOR",
+        "weight": 0.99,
+        "shares": 894464
+      },
+      {
+        "ticker": "ESTC",
+        "name": "ELASTIC",
         "weight": 0.98,
-        "shares": 1125030
+        "shares": 1367166
+      },
+      {
+        "ticker": "CLS",
+        "name": "CELESTICA",
+        "weight": 0.96,
+        "shares": 563596
       },
       {
         "ticker": "NET",
         "name": "CLOUDFLARE CLASS A",
         "weight": 0.95,
-        "shares": 290484
+        "shares": 292731
       },
       {
-        "ticker": "CLS",
-        "name": "CELESTICA",
+        "ticker": "INTC",
+        "name": "INTEL CORPORATION",
         "weight": 0.95,
-        "shares": 542164
-      },
-      {
-        "ticker": "ESTC",
-        "name": "ELASTIC",
-        "weight": 0.92,
-        "shares": 1356933
+        "shares": 1902887
       },
       {
         "ticker": "SMCI",
         "name": "SUPER MICRO COMPUTER INC",
-        "weight": 0.9,
-        "shares": 4316676
+        "weight": 0.89,
+        "shares": 4304950
       },
       {
         "ticker": "ONTO",
         "name": "ONTO INNOVATION",
-        "weight": 0.86,
-        "shares": 534930
-      },
-      {
-        "ticker": "IQV",
-        "name": "IQVIA HOLDINGS INC",
-        "weight": 0.65,
-        "shares": 288025
-      },
-      {
-        "ticker": "SNDK",
-        "name": "SANDISK",
-        "weight": 0.61,
-        "shares": 697104
-      },
-      {
-        "ticker": "MPWR",
-        "name": "MONOLITHIC POWER SYSTEMS",
-        "weight": 0.6,
-        "shares": 52326
-      },
-      {
-        "ticker": "OPNAI",
-        "name": "OPENAI SERIES C PREF EQ Prvt",
-        "weight": 0.58,
-        "shares": 68345
+        "weight": 0.85,
+        "shares": 533478
       },
       {
         "ticker": "GOOGL",
         "name": "ALPHABET CLASS A",
-        "weight": 0.55,
-        "shares": 226249
+        "weight": 0.7,
+        "shares": 269426
       },
       {
-        "ticker": "TWLO",
-        "name": "TWILIO CLASS A",
-        "weight": 0.51,
-        "shares": 315360
+        "ticker": "IQV",
+        "name": "IQVIA HOLDINGS INC",
+        "weight": 0.69,
+        "shares": 291662
+      },
+      {
+        "ticker": "MPWR",
+        "name": "MONOLITHIC POWER SYSTEMS",
+        "weight": 0.61,
+        "shares": 52194
+      },
+      {
+        "ticker": "OPNAI",
+        "name": "OPENAI SERIES C PREF EQ Prvt",
+        "weight": 0.61,
+        "shares": 68345
+      },
+      {
+        "ticker": "SNDK",
+        "name": "SANDISK",
+        "weight": 0.57,
+        "shares": 695212
       },
       {
         "ticker": "TWST",
         "name": "TWIST BIOSCIENCE",
-        "weight": 0.48,
-        "shares": 512833
+        "weight": 0.51,
+        "shares": 522116
       },
       {
         "ticker": "TEM",
         "name": "TEMPUS AI CLASS A",
-        "weight": 0.36,
-        "shares": 678779
+        "weight": 0.39,
+        "shares": 714163
+      },
+      {
+        "ticker": "TWLO",
+        "name": "TWILIO CLASS A",
+        "weight": 0.24,
+        "shares": 145159
+      },
+      {
+        "ticker": "GTLB",
+        "name": "GITLAB CLASS A",
+        "weight": 0.17,
+        "shares": 352172
       }
     ],
     "SOXX": [
       {
         "ticker": "AMD",
         "name": "ADVANCED MICRO DEVICES",
-        "weight": 9.39,
-        "shares": 7762787
+        "weight": 9.32,
+        "shares": 7956242
       },
       {
         "ticker": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 8.39,
-        "shares": 9866681
+        "weight": 8.57,
+        "shares": 10112516
       },
       {
         "ticker": "MU",
         "name": "MICRON TECHNOLOGY",
-        "weight": 7.43,
-        "shares": 3811330
+        "weight": 7.24,
+        "shares": 3906370
       },
       {
         "ticker": "INTC",
         "name": "INTEL CORPORATION",
-        "weight": 6.41,
-        "shares": 40823092
+        "weight": 6.36,
+        "shares": 41840452
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA",
-        "weight": 6.16,
-        "shares": 16550571
+        "weight": 6.06,
+        "shares": 16962996
       },
       {
         "ticker": "TXN",
         "name": "TEXAS INSTRUMENT",
-        "weight": 5.3,
-        "shares": 7002505
+        "weight": 5.38,
+        "shares": 7177060
       },
       {
         "ticker": "ADI",
         "name": "ANALOG DEVICES",
-        "weight": 4.74,
-        "shares": 5045008
+        "weight": 4.79,
+        "shares": 5170693
       },
       {
         "ticker": "QCOM",
         "name": "QUALCOMM",
-        "weight": 4.66,
-        "shares": 10716945
+        "weight": 4.68,
+        "shares": 10983975
       },
       {
         "ticker": "NXPI",
         "name": "NXP SEMICONDUCTORS NV",
-        "weight": 4.45,
-        "shares": 6175942
+        "weight": 4.48,
+        "shares": 6354189
       },
       {
         "ticker": "MPWR",
         "name": "MONOLITHIC POWER SYSTEMS",
-        "weight": 4.3,
-        "shares": 1197506
+        "weight": 4.38,
+        "shares": 1227341
       },
       {
         "ticker": "KLAC",
         "name": "KLA",
-        "weight": 4.07,
-        "shares": 10413334
+        "weight": 4.09,
+        "shares": 10672804
       },
       {
         "ticker": "MRVL",
         "name": "MARVELL TECHNOLOGY",
-        "weight": 3.52,
-        "shares": 8632121
+        "weight": 3.55,
+        "shares": 8847311
       },
       {
         "ticker": "AMAT",
         "name": "APPLIED MATERIAL",
-        "weight": 3.44,
-        "shares": 3985772
-      },
-      {
-        "ticker": "TSM",
-        "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
-        "weight": 3.24,
-        "shares": 3366264
+        "weight": 3.48,
+        "shares": 4085132
       },
       {
         "ticker": "LRCX",
         "name": "LAM RESEARCH",
-        "weight": 3.19,
-        "shares": 6060037
+        "weight": 3.23,
+        "shares": 6211102
+      },
+      {
+        "ticker": "TSM",
+        "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+        "weight": 3.21,
+        "shares": 3450099
       },
       {
         "ticker": "SKHY",
         "name": "SK HYNIX AMERICAN DEPOSITARY SHARE",
-        "weight": 3.01,
-        "shares": 8495030
+        "weight": 2.97,
+        "shares": 8706710
       },
       {
         "ticker": "TER",
         "name": "TERADYNE",
-        "weight": 2.48,
-        "shares": 3920554
+        "weight": 2.43,
+        "shares": 4018294
       },
       {
         "ticker": "MCHP",
         "name": "MICROCHIP TECHNOLOGY INC",
-        "weight": 2.26,
-        "shares": 13474688
+        "weight": 2.28,
+        "shares": 13810433
       },
       {
         "ticker": "ALAB",
         "name": "ASTERA LABS",
-        "weight": 1.94,
-        "shares": 3591785
+        "weight": 1.88,
+        "shares": 3681290
       },
       {
         "ticker": "ON",
         "name": "ON SEMICONDUCTOR CORP",
-        "weight": 1.74,
-        "shares": 9768530
+        "weight": 1.75,
+        "shares": 10011935
       },
       {
         "ticker": "ENTG",
         "name": "ENTEGRIS INC",
         "weight": 1.64,
-        "shares": 3837064
+        "shares": 3932644
       },
       {
         "ticker": "ASML",
         "name": "ASML HOLDING ADR REPRESENTING",
-        "weight": 1.46,
-        "shares": 412220
+        "weight": 1.54,
+        "shares": 422480
       },
       {
         "ticker": "CRDO",
         "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
-        "weight": 1.17,
-        "shares": 4267469
+        "weight": 1.13,
+        "shares": 4373849
       },
       {
         "ticker": "MTSI",
         "name": "MACOM TECHNOLOGY SOLUTIONS",
-        "weight": 1.09,
-        "shares": 1796982
+        "weight": 1.11,
+        "shares": 1841802
       },
       {
         "ticker": "CBRS",
         "name": "CEREBRAS SYSTEMS INC CLASS A",
-        "weight": 1.01,
-        "shares": 3571714
-      },
-      {
-        "ticker": "TSEM",
-        "name": "TOWER SEMICONDUCTOR",
-        "weight": 0.95,
-        "shares": 2652259
+        "weight": 0.98,
+        "shares": 3660679
       },
       {
         "ticker": "ASX",
         "name": "ASE TECHNOLOGY HOLDING ADR REPRESE",
-        "weight": 0.94,
-        "shares": 10253283
+        "weight": 0.92,
+        "shares": 10508838
+      },
+      {
+        "ticker": "TSEM",
+        "name": "TOWER SEMICONDUCTOR",
+        "weight": 0.92,
+        "shares": 2718409
       },
       {
         "ticker": "UMC",
         "name": "UNITED MICRO ELECTRONICS ADR REP",
-        "weight": 0.52,
-        "shares": 14141813
+        "weight": 0.53,
+        "shares": 14494298
       },
       {
         "ticker": "STM",
         "name": "STMICROELECTRONICS ADR",
         "weight": 0.46,
-        "shares": 3991547
+        "shares": 4091042
       },
       {
         "ticker": "ARM",
         "name": "ARM HOLDINGS AMERICAN DEPOSITARY S",
         "weight": 0.38,
-        "shares": 877138
+        "shares": 899008
       }
     ],
     "IGV": [
       {
         "ticker": "PANW",
         "name": "PALO ALTO NETWORKS",
-        "weight": 11.87,
-        "shares": 3046420
-      },
-      {
-        "ticker": "CRWD",
-        "name": "CROWDSTRIKE HOLDINGS CLASS A",
-        "weight": 9.36,
-        "shares": 4194898
+        "weight": 11.82,
+        "shares": 3060533
       },
       {
         "ticker": "PLTR",
         "name": "PALANTIR TECHNOLOGIES CLASS A",
-        "weight": 8.94,
-        "shares": 6021610
+        "weight": 9.12,
+        "shares": 6049506
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CROWDSTRIKE HOLDINGS CLASS A",
+        "weight": 8.78,
+        "shares": 4214335
       },
       {
         "ticker": "MSFT",
         "name": "MICROSOFT",
-        "weight": 7.8,
-        "shares": 2076316
+        "weight": 8.12,
+        "shares": 2085941
       },
       {
         "ticker": "ORCL",
         "name": "ORACLE",
-        "weight": 5.84,
-        "shares": 7177869
-      },
-      {
-        "ticker": "FTNT",
-        "name": "FORTINET",
-        "weight": 3.98,
-        "shares": 2673735
+        "weight": 5.8,
+        "shares": 7211133
       },
       {
         "ticker": "APP",
         "name": "APPLOVIN CLASS A",
-        "weight": 3.8,
-        "shares": 1175465
+        "weight": 3.9,
+        "shares": 1180910
+      },
+      {
+        "ticker": "FTNT",
+        "name": "FORTINET",
+        "weight": 3.84,
+        "shares": 2686121
       },
       {
         "ticker": "CRM",
         "name": "SALESFORCE",
-        "weight": 3.33,
-        "shares": 2213549
+        "weight": 3.4,
+        "shares": 2223801
       },
       {
         "ticker": "ADBE",
         "name": "ADOBE INC",
-        "weight": 3.15,
-        "shares": 1724475
+        "weight": 3.16,
+        "shares": 1732461
       },
       {
         "ticker": "CDNS",
         "name": "CADENCE DESIGN SYSTEMS",
-        "weight": 2.92,
-        "shares": 1194735
+        "weight": 2.96,
+        "shares": 1200268
       },
       {
         "ticker": "NOW",
         "name": "SERVICENOW",
-        "weight": 2.91,
-        "shares": 4122138
+        "weight": 2.93,
+        "shares": 4141234
       },
       {
         "ticker": "SNPS",
         "name": "SYNOPSYS",
-        "weight": 2.82,
-        "shares": 830656
+        "weight": 2.83,
+        "shares": 834506
       },
       {
         "ticker": "INTU",
         "name": "INTUIT",
-        "weight": 2.74,
-        "shares": 1186632
+        "weight": 2.77,
+        "shares": 1192132
       },
       {
         "ticker": "DDOG",
         "name": "DATADOG INC CLASS A",
-        "weight": 2.26,
-        "shares": 1452876
+        "weight": 2.16,
+        "shares": 1459608
       },
       {
         "ticker": "ADSK",
         "name": "AUTODESK",
-        "weight": 1.85,
-        "shares": 915298
+        "weight": 1.86,
+        "shares": 919544
       },
       {
         "ticker": "ROP",
         "name": "ROPER TECHNOLOGIES",
-        "weight": 1.76,
-        "shares": 429014
+        "weight": 1.79,
+        "shares": 431005
       },
       {
         "ticker": "TTWO",
         "name": "TAKE TWO INTERACTIVE SOFTWARE",
-        "weight": 1.48,
-        "shares": 762507
+        "weight": 1.51,
+        "shares": 766038
       },
       {
         "ticker": "WDAY",
         "name": "WORKDAY CLASS A",
-        "weight": 1.26,
-        "shares": 872013
+        "weight": 1.27,
+        "shares": 876050
       },
       {
         "ticker": "ZS",
         "name": "ZSCALER",
-        "weight": 1.13,
-        "shares": 456002
-      },
-      {
-        "ticker": "ZM",
-        "name": "ZOOM COMMUNICATIONS CLASS A",
-        "weight": 0.86,
-        "shares": 1148028
+        "weight": 1.06,
+        "shares": 458114
       },
       {
         "ticker": "MSTR",
         "name": "STRATEGY INC CLASS A",
-        "weight": 0.85,
-        "shares": 1581669
+        "weight": 0.88,
+        "shares": 1588995
+      },
+      {
+        "ticker": "ZM",
+        "name": "ZOOM COMMUNICATIONS CLASS A",
+        "weight": 0.87,
+        "shares": 1153352
       },
       {
         "ticker": "TEAM",
         "name": "ATLASSIAN CORP CLASS A",
         "weight": 0.79,
-        "shares": 692482
+        "shares": 695694
       },
       {
         "ticker": "PTC",
         "name": "PTC",
-        "weight": 0.77,
-        "shares": 470755
-      },
-      {
-        "ticker": "RBRK",
-        "name": "RUBRIK CLASS A",
-        "weight": 0.71,
-        "shares": 698277
+        "weight": 0.79,
+        "shares": 472933
       },
       {
         "ticker": "U",
         "name": "UNITY SOFTWARE",
-        "weight": 0.65,
-        "shares": 1565589
+        "weight": 0.67,
+        "shares": 1572838
+      },
+      {
+        "ticker": "RBRK",
+        "name": "RUBRIK CLASS A",
+        "weight": 0.66,
+        "shares": 701511
       },
       {
         "ticker": "GEN",
         "name": "GEN DIGITAL",
         "weight": 0.63,
-        "shares": 2337158
+        "shares": 2347982
       },
       {
         "ticker": "DOCU",
         "name": "DOCUSIGN",
-        "weight": 0.61,
-        "shares": 828343
+        "weight": 0.62,
+        "shares": 832182
       },
       {
         "ticker": "TYL",
         "name": "TYLER TECHNOLOGIES",
-        "weight": 0.59,
-        "shares": 165167
+        "weight": 0.6,
+        "shares": 165937
       },
       {
         "ticker": "IOT",
         "name": "SAMSARA CLASS A",
         "weight": 0.58,
-        "shares": 1617230
+        "shares": 1624721
       },
       {
         "ticker": "MANH",
         "name": "MANHATTAN ASSOCIATES",
-        "weight": 0.54,
-        "shares": 252877
+        "weight": 0.55,
+        "shares": 254054
+      },
+      {
+        "ticker": "FICO",
+        "name": "FAIR ISAAC",
+        "weight": 0.52,
+        "shares": 94237
       },
       {
         "ticker": "DT",
         "name": "DYNATRACE INC",
         "weight": 0.52,
-        "shares": 1253756
-      },
-      {
-        "ticker": "FICO",
-        "name": "FAIR ISAAC",
-        "weight": 0.51,
-        "shares": 93797
-      },
-      {
-        "ticker": "NTNX",
-        "name": "NUTANIX CLASS A",
-        "weight": 0.47,
-        "shares": 1172696
+        "shares": 1259564
       },
       {
         "ticker": "TRMB",
         "name": "TRIMBLE INC",
+        "weight": 0.47,
+        "shares": 1016276
+      },
+      {
+        "ticker": "NTNX",
+        "name": "NUTANIX CLASS A",
         "weight": 0.46,
-        "shares": 1011590
+        "shares": 1178130
       },
       {
         "ticker": "GWRE",
         "name": "GUIDEWIRE SOFTWARE",
-        "weight": 0.42,
-        "shares": 361198
+        "weight": 0.43,
+        "shares": 362870
       },
       {
         "ticker": "S",
         "name": "SENTINELONE INC CLASS A",
-        "weight": 0.39,
-        "shares": 1460906
+        "weight": 0.4,
+        "shares": 1467671
       },
       {
         "ticker": "PCOR",
         "name": "PROCORE TECHNOLOGIES",
         "weight": 0.36,
-        "shares": 533947
+        "shares": 536422
       },
       {
         "ticker": "HUBS",
         "name": "HUBSPOT",
         "weight": 0.34,
-        "shares": 216344
+        "shares": 217345
       },
       {
         "ticker": "CRCL",
         "name": "CIRCLE INTERNET GROUP INC CLASS A",
-        "weight": 0.33,
-        "shares": 875545
-      },
-      {
-        "ticker": "QLYS",
-        "name": "QUALYS",
-        "weight": 0.31,
-        "shares": 150108
+        "weight": 0.34,
+        "shares": 879604
       },
       {
         "ticker": "GTLB",
         "name": "GITLAB CLASS A",
-        "weight": 0.29,
-        "shares": 655147
+        "weight": 0.3,
+        "shares": 658183
       },
       {
-        "ticker": "ZETA",
-        "name": "ZETA GLOBAL HOLDINGS CLASS A",
-        "weight": 0.29,
-        "shares": 986445
+        "ticker": "QLYS",
+        "name": "QUALYS",
+        "weight": 0.3,
+        "shares": 150801
       },
       {
         "ticker": "DSGX",
         "name": "DESCARTES SYSTEMS GROUP",
-        "weight": 0.27,
-        "shares": 371577
+        "weight": 0.28,
+        "shares": 373304
       },
       {
-        "ticker": "CVLT",
-        "name": "COMMVAULT SYSTEMS",
-        "weight": 0.27,
-        "shares": 179760
-      },
-      {
-        "ticker": "BMNR",
-        "name": "BITMINE IMMERSION TECHNOLOGIES",
-        "weight": 0.27,
-        "shares": 2616942
+        "ticker": "ZETA",
+        "name": "ZETA GLOBAL HOLDINGS CLASS A",
+        "weight": 0.28,
+        "shares": 991021
       },
       {
         "ticker": "ESTC",
         "name": "ELASTIC",
         "weight": 0.27,
-        "shares": 396868
+        "shares": 398705
+      },
+      {
+        "ticker": "CVLT",
+        "name": "COMMVAULT SYSTEMS",
+        "weight": 0.27,
+        "shares": 180596
+      },
+      {
+        "ticker": "BMNR",
+        "name": "BITMINE IMMERSION TECHNOLOGIES",
+        "weight": 0.26,
+        "shares": 2629064
       },
       {
         "ticker": "BOX",
         "name": "BOX INC CLASS A",
         "weight": 0.25,
-        "shares": 601001
-      },
-      {
-        "ticker": "IDCC",
-        "name": "INTERDIGITAL INC",
-        "weight": 0.25,
-        "shares": 111972
+        "shares": 603784
       },
       {
         "ticker": "BSY",
         "name": "BENTLEY SYSTEMS CLASS B",
         "weight": 0.25,
-        "shares": 693324
+        "shares": 696536
+      },
+      {
+        "ticker": "IDCC",
+        "name": "INTERDIGITAL INC",
+        "weight": 0.24,
+        "shares": 112489
       },
       {
         "ticker": "HUT",
         "name": "HUT  CORP",
-        "weight": 0.24,
-        "shares": 486590
+        "weight": 0.23,
+        "shares": 488845
       },
       {
         "ticker": "RIOT",
         "name": "RIOT PLATFORMS",
-        "weight": 0.23,
-        "shares": 1496619
+        "weight": 0.22,
+        "shares": 1503549
       },
       {
         "ticker": "BB",
         "name": "BLACKBERRY",
-        "weight": 0.23,
-        "shares": 2546610
+        "weight": 0.22,
+        "shares": 2558413
+      },
+      {
+        "ticker": "SNAP",
+        "name": "SNAP INC CLASS A",
+        "weight": 0.22,
+        "shares": 4885212
       },
       {
         "ticker": "TENB",
@@ -1064,256 +1076,256 @@
         "shares": 470044
       },
       {
-        "ticker": "SNAP",
-        "name": "SNAP INC CLASS A",
-        "weight": 0.22,
-        "shares": 4862684
-      },
-      {
-        "ticker": "AUR",
-        "name": "AURORA INNOVATION CLASS A",
-        "weight": 0.21,
-        "shares": 6224596
-      },
-      {
         "ticker": "VRNS",
         "name": "VARONIS SYSTEMS",
         "weight": 0.21,
-        "shares": 498268
+        "shares": 500578
       },
       {
         "ticker": "RNG",
         "name": "RINGCENTRAL CLASS A",
         "weight": 0.2,
-        "shares": 319850
-      },
-      {
-        "ticker": "OTEX",
-        "name": "OPEN TEXT",
-        "weight": 0.2,
-        "shares": 1050445
+        "shares": 321335
       },
       {
         "ticker": "YOU",
         "name": "CLEAR SECURE CLASS A",
         "weight": 0.2,
-        "shares": 415180
+        "shares": 417105
       },
       {
         "ticker": "DBX",
         "name": "DROPBOX INC CLASS A",
         "weight": 0.2,
-        "shares": 617304
+        "shares": 620164
+      },
+      {
+        "ticker": "OTEX",
+        "name": "OPEN TEXT",
+        "weight": 0.2,
+        "shares": 1055307
+      },
+      {
+        "ticker": "AUR",
+        "name": "AURORA INNOVATION CLASS A",
+        "weight": 0.2,
+        "shares": 6253438
       },
       {
         "ticker": "APPF",
         "name": "APPFOLIO CLASS A",
         "weight": 0.19,
-        "shares": 104496
+        "shares": 104980
       },
       {
         "ticker": "BILL",
         "name": "BILL HOLDINGS",
         "weight": 0.18,
-        "shares": 350032
-      },
-      {
-        "ticker": "WULF",
-        "name": "TERAWULF",
-        "weight": 0.18,
-        "shares": 1904912
+        "shares": 351649
       },
       {
         "ticker": "ACIW",
         "name": "ACI WORLDWIDE",
         "weight": 0.18,
-        "shares": 438048
+        "shares": 440083
+      },
+      {
+        "ticker": "WULF",
+        "name": "TERAWULF",
+        "weight": 0.17,
+        "shares": 1913734
       },
       {
         "ticker": "TTAN",
         "name": "SERVICETITAN CLASS A",
         "weight": 0.17,
-        "shares": 258439
+        "shares": 259638
       },
       {
         "ticker": "BRZE",
         "name": "BRAZE CLASS A",
         "weight": 0.16,
-        "shares": 405479
+        "shares": 407360
       },
       {
         "ticker": "PATH",
         "name": "UIPATH INC CLASS A",
         "weight": 0.16,
-        "shares": 1790025
+        "shares": 1798319
       },
       {
         "ticker": "CCC",
         "name": "CCC INTELLIGENT SOLUTIONS HOLDINGS",
-        "weight": 0.15,
-        "shares": 2376297
+        "weight": 0.16,
+        "shares": 2387308
       },
       {
         "ticker": "QTWO",
         "name": "Q2 HOLDINGS INC",
         "weight": 0.15,
-        "shares": 270500
-      },
-      {
-        "ticker": "CORZ",
-        "name": "CORE SCIENTIFIC INC",
-        "weight": 0.14,
-        "shares": 1393540
-      },
-      {
-        "ticker": "WK",
-        "name": "WORKIVA CLASS A",
-        "weight": 0.13,
-        "shares": 220572
+        "shares": 271754
       },
       {
         "ticker": "QBTS",
         "name": "D WAVE QUANTUM",
         "weight": 0.13,
-        "shares": 1600088
+        "shares": 1607502
+      },
+      {
+        "ticker": "CORZ",
+        "name": "CORE SCIENTIFIC INC",
+        "weight": 0.13,
+        "shares": 1399997
+      },
+      {
+        "ticker": "WK",
+        "name": "WORKIVA CLASS A",
+        "weight": 0.13,
+        "shares": 221595
       },
       {
         "ticker": "ALRM",
         "name": "ALARM.COM HOLDINGS",
         "weight": 0.12,
-        "shares": 212922
+        "shares": 213912
       },
       {
         "ticker": "TDC",
         "name": "TERADATA",
         "weight": 0.12,
-        "shares": 403443
+        "shares": 405313
       },
       {
         "ticker": "DLB",
         "name": "DOLBY LABORATORIES CLASS A",
         "weight": 0.12,
-        "shares": 257705
+        "shares": 258904
       },
       {
         "ticker": "LIF",
         "name": "LIFE360",
         "weight": 0.12,
-        "shares": 353460
+        "shares": 355099
       },
       {
         "ticker": "AGYS",
         "name": "AGILYSYS INC",
         "weight": 0.11,
-        "shares": 111041
+        "shares": 111558
       },
       {
         "ticker": "KVYO",
         "name": "KLAVIYO SERIES A",
         "weight": 0.11,
-        "shares": 550674
+        "shares": 553226
+      },
+      {
+        "ticker": "SPSC",
+        "name": "SPS COMMERCE",
+        "weight": 0.11,
+        "shares": 156872
       },
       {
         "ticker": "AVPT",
         "name": "AVEPOINT CLASS A",
         "weight": 0.1,
-        "shares": 669932
-      },
-      {
-        "ticker": "SPSC",
-        "name": "SPS COMMERCE",
-        "weight": 0.1,
-        "shares": 156146
+        "shares": 673034
       },
       {
         "ticker": "FRSH",
         "name": "FRESHWORKS CLASS A",
         "weight": 0.1,
-        "shares": 955972
+        "shares": 960405
+      },
+      {
+        "ticker": "ATEN",
+        "name": "A10 NETWORKS",
+        "weight": 0.1,
+        "shares": 314823
       },
       {
         "ticker": "PEGA",
         "name": "PEGASYSTEMS",
         "weight": 0.09,
-        "shares": 378036
-      },
-      {
-        "ticker": "ATEN",
-        "name": "A10 NETWORKS",
-        "weight": 0.09,
-        "shares": 313371
+        "shares": 379785
       },
       {
         "ticker": "INTA",
         "name": "INTAPP",
         "weight": 0.09,
-        "shares": 221923
+        "shares": 222946
       },
       {
         "ticker": "CIFR",
         "name": "CIPHER DIGITAL INC",
         "weight": 0.09,
-        "shares": 1488977
+        "shares": 1495874
       },
       {
         "ticker": "NCNO",
         "name": "NCINO",
         "weight": 0.08,
-        "shares": 475105
-      },
-      {
-        "ticker": "APPN",
-        "name": "APPIAN CORP CLASS A",
-        "weight": 0.07,
-        "shares": 153845
-      },
-      {
-        "ticker": "MARA",
-        "name": "MARA HOLDINGS",
-        "weight": 0.07,
-        "shares": 1675821
+        "shares": 477305
       },
       {
         "ticker": "FIVN",
         "name": "FIVE9",
         "weight": 0.07,
-        "shares": 324106
+        "shares": 325613
+      },
+      {
+        "ticker": "APPN",
+        "name": "APPIAN CORP CLASS A",
+        "weight": 0.07,
+        "shares": 154560
+      },
+      {
+        "ticker": "MARA",
+        "name": "MARA HOLDINGS",
+        "weight": 0.07,
+        "shares": 1683587
       },
       {
         "ticker": "BLKB",
         "name": "BLACKBAUD",
-        "weight": 0.06,
-        "shares": 146693
+        "weight": 0.07,
+        "shares": 147375
       },
       {
         "ticker": "ADEA",
         "name": "ADEIA",
         "weight": 0.06,
-        "shares": 476623
+        "shares": 478834
       },
       {
         "ticker": "PRGS",
         "name": "PROGRESS SOFTWARE CORP",
         "weight": 0.06,
-        "shares": 176953
-      },
-      {
-        "ticker": "NN",
-        "name": "NEXTNAV",
-        "weight": 0.05,
-        "shares": 585122
+        "shares": 177778
       },
       {
         "ticker": "VERX",
         "name": "VERTEX CLASS A",
         "weight": 0.05,
-        "shares": 326385
+        "shares": 327892
+      },
+      {
+        "ticker": "NN",
+        "name": "NEXTNAV",
+        "weight": 0.05,
+        "shares": 587828
       },
       {
         "ticker": "VYX",
         "name": "NCR VOYIX",
         "weight": 0.05,
-        "shares": 605385
+        "shares": 608190
+      },
+      {
+        "ticker": "PD",
+        "name": "PAGERDUTY",
+        "weight": 0.05,
+        "shares": 339899
       },
       {
         "ticker": "CLSK",
@@ -1325,75 +1337,75 @@
         "ticker": "BL",
         "name": "BLACKLINE",
         "weight": 0.05,
-        "shares": 208981
+        "shares": 209949
       },
       {
         "ticker": "SOUN",
         "name": "SOUNDHOUND AI CLASS A",
         "weight": 0.04,
-        "shares": 1800038
-      },
-      {
-        "ticker": "PD",
-        "name": "PAGERDUTY",
-        "weight": 0.04,
-        "shares": 338326
+        "shares": 1808376
       },
       {
         "ticker": "LSPD",
         "name": "LIGHTSPEED COMMERCE",
         "weight": 0.04,
-        "shares": 522530
-      },
-      {
-        "ticker": "AI",
-        "name": "C3 AI CLASS A",
-        "weight": 0.03,
-        "shares": 602447
+        "shares": 524950
       },
       {
         "ticker": "ASAN",
         "name": "ASANA CLASS A",
         "weight": 0.03,
-        "shares": 423578
+        "shares": 425536
       },
       {
         "ticker": "ALKT",
         "name": "ALKAMI TECHNOLOGY",
         "weight": 0.03,
-        "shares": 295449
+        "shares": 296813
+      },
+      {
+        "ticker": "AI",
+        "name": "C3 AI CLASS A",
+        "weight": 0.03,
+        "shares": 605241
       },
       {
         "ticker": "CXM",
         "name": "SPRINKLR CLASS A",
         "weight": 0.03,
-        "shares": 519343
+        "shares": 521752
       },
       {
         "ticker": "AIP",
         "name": "ARTERIS INC",
         "weight": 0.03,
-        "shares": 172328
+        "shares": 173131
       }
     ],
     "IDEF": [
       {
         "ticker": "RTX",
         "name": "RTX",
-        "weight": 7.28,
+        "weight": 7.3,
         "shares": 678358
       },
       {
         "ticker": "LMT",
         "name": "LOCKHEED MARTIN",
-        "weight": 5.24,
+        "weight": 5.26,
         "shares": 160677
       },
       {
         "ticker": "GD",
         "name": "GENERAL DYNAMICS CORP",
-        "weight": 4.31,
+        "weight": 4.34,
         "shares": 219842
+      },
+      {
+        "ticker": "HO",
+        "name": "THALES SA",
+        "weight": 4.12,
+        "shares": 275171
       },
       {
         "ticker": "NOC",
@@ -1402,81 +1414,69 @@
         "shares": 135106
       },
       {
-        "ticker": "HO",
-        "name": "THALES SA",
-        "weight": 4.04,
-        "shares": 275171
-      },
-      {
         "ticker": "PANW",
         "name": "PALO ALTO NETWORKS",
-        "weight": 3.18,
+        "weight": 3.16,
         "shares": 131085
       },
       {
         "ticker": "PLTR",
         "name": "PALANTIR TECHNOLOGIES CLASS A",
-        "weight": 2.69,
+        "weight": 2.73,
         "shares": 290424
       },
       {
         "ticker": "SPCX",
         "name": "SPACE EXPLORATION TECHNOLOGIES COR",
-        "weight": 2.53,
+        "weight": 2.5,
         "shares": 368731
       },
       {
         "ticker": "CRWD",
         "name": "CROWDSTRIKE HOLDINGS CLASS A",
-        "weight": 2.43,
+        "weight": 2.27,
         "shares": 174925
       },
       {
         "ticker": "RHM",
         "name": "RHEINMETALL AG",
-        "weight": 1.85,
+        "weight": 1.83,
         "shares": 40910
       },
       {
         "ticker": "LDO",
         "name": "LEONARDO FINMECCANICA SPA",
-        "weight": 1.79,
+        "weight": 1.82,
         "shares": 569370
       },
       {
         "ticker": "KOG",
         "name": "KONGSBERG GRUPPEN",
-        "weight": 1.6,
+        "weight": 1.65,
         "shares": 787070
-      },
-      {
-        "ticker": "FTNT",
-        "name": "FORTINET",
-        "weight": 1.53,
-        "shares": 165067
       },
       {
         "ticker": "AIR",
         "name": "AIRBUS GROUP",
-        "weight": 1.52,
+        "weight": 1.53,
         "shares": 134042
+      },
+      {
+        "ticker": "FTNT",
+        "name": "FORTINET",
+        "weight": 1.47,
+        "shares": 165067
       },
       {
         "ticker": "MSFT",
         "name": "MICROSOFT",
-        "weight": 1.34,
+        "weight": 1.4,
         "shares": 57421
-      },
-      {
-        "ticker": "ZS",
-        "name": "ZSCALER",
-        "weight": 1.13,
-        "shares": 72909
       },
       {
         "ticker": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 1.12,
+        "weight": 1.14,
         "shares": 84296
       },
       {
@@ -1494,32 +1494,38 @@
       {
         "ticker": "BA",
         "name": "BOEING",
-        "weight": 1.09,
+        "weight": 1.08,
         "shares": 123353
+      },
+      {
+        "ticker": "ZS",
+        "name": "ZSCALER",
+        "weight": 1.06,
+        "shares": 72909
       },
       {
         "ticker": "APH",
         "name": "AMPHENOL CORP CLASS A",
-        "weight": 1.05,
+        "weight": 1.03,
         "shares": 254797
       },
       {
         "ticker": "HWM",
         "name": "HOWMET AEROSPACE",
-        "weight": 0.88,
+        "weight": 0.9,
         "shares": 74322
-      },
-      {
-        "ticker": "TKMS",
-        "name": "TKMS AG",
-        "weight": 0.87,
-        "shares": 180357
       },
       {
         "ticker": "BAB",
         "name": "BABCOCK INTERNATIONAL GROUP PLC",
-        "weight": 0.83,
+        "weight": 0.84,
         "shares": 1047486
+      },
+      {
+        "ticker": "TKMS",
+        "name": "TKMS AG",
+        "weight": 0.84,
+        "shares": 180357
       },
       {
         "ticker": "TDG",
@@ -1530,7 +1536,7 @@
       {
         "ticker": "CAE",
         "name": "CAE",
-        "weight": 0.75,
+        "weight": 0.77,
         "shares": 502679
       },
       {
@@ -1540,16 +1546,16 @@
         "shares": 52187
       },
       {
-        "ticker": "PSN",
-        "name": "PARSONS CORP",
-        "weight": 0.66,
-        "shares": 217320
-      },
-      {
         "ticker": "ITT",
         "name": "ITT INC",
-        "weight": 0.65,
+        "weight": 0.66,
         "shares": 54148
+      },
+      {
+        "ticker": "PSN",
+        "name": "PARSONS CORP",
+        "weight": 0.65,
+        "shares": 217320
       },
       {
         "ticker": "GE",
@@ -1564,16 +1570,22 @@
         "shares": 72183
       },
       {
+        "ticker": "MTX",
+        "name": "MTU AERO ENGINES HOLDING AG",
+        "weight": 0.62,
+        "shares": 31563
+      },
+      {
+        "ticker": "AM",
+        "name": "DASSAULT AVIATION SA",
+        "weight": 0.62,
+        "shares": 33020
+      },
+      {
         "ticker": "SAIC",
         "name": "SCIENCE APPLICATIONS INTERNATIONAL",
         "weight": 0.62,
         "shares": 69940
-      },
-      {
-        "ticker": "MTX",
-        "name": "MTU AERO ENGINES HOLDING AG",
-        "weight": 0.61,
-        "shares": 31563
       },
       {
         "ticker": "AVGO",
@@ -1582,15 +1594,9 @@
         "shares": 37213
       },
       {
-        "ticker": "AM",
-        "name": "DASSAULT AVIATION SA",
-        "weight": 0.61,
-        "shares": 33020
-      },
-      {
         "ticker": "RKLB",
         "name": "ROCKET LAB CORP",
-        "weight": 0.58,
+        "weight": 0.57,
         "shares": 198371
       },
       {
@@ -1602,13 +1608,13 @@
       {
         "ticker": "WWD",
         "name": "WOODWARD",
-        "weight": 0.56,
+        "weight": 0.55,
         "shares": 29267
       },
       {
         "ticker": "HEI",
         "name": "HEICO",
-        "weight": 0.56,
+        "weight": 0.55,
         "shares": 29127
       },
       {
@@ -1620,7 +1626,7 @@
       {
         "ticker": "TDY",
         "name": "TELEDYNE TECHNOLOGIES",
-        "weight": 0.5,
+        "weight": 0.49,
         "shares": 14242
       },
       {
@@ -1650,7 +1656,7 @@
       {
         "ticker": "VSAT",
         "name": "VIASAT INC",
-        "weight": 0.4,
+        "weight": 0.41,
         "shares": 108718
       },
       {
@@ -1660,28 +1666,28 @@
         "shares": 33553
       },
       {
-        "ticker": "CSG",
-        "name": "CSG CLASS A NV",
-        "weight": 0.39,
-        "shares": 778739
-      },
-      {
         "ticker": "EMBJ",
         "name": "EMBRAER ADS",
         "weight": 0.39,
         "shares": 382928
       },
       {
-        "ticker": "AVAV",
-        "name": "AEROVIRONMENT",
-        "weight": 0.39,
-        "shares": 71294
-      },
-      {
         "ticker": "HII",
         "name": "HUNTINGTON INGALLS INDUSTRIES",
         "weight": 0.38,
         "shares": 23463
+      },
+      {
+        "ticker": "CSG",
+        "name": "CSG CLASS A NV",
+        "weight": 0.38,
+        "shares": 778739
+      },
+      {
+        "ticker": "AVAV",
+        "name": "AEROVIRONMENT",
+        "weight": 0.38,
+        "shares": 71294
       },
       {
         "ticker": "KTOS",
@@ -1692,14 +1698,8 @@
       {
         "ticker": "KRMN",
         "name": "KARMAN HOLDINGS INC",
-        "weight": 0.38,
+        "weight": 0.37,
         "shares": 232976
-      },
-      {
-        "ticker": "AIR",
-        "name": "AAR",
-        "weight": 0.36,
-        "shares": 62395
       },
       {
         "ticker": "HXL",
@@ -1710,8 +1710,14 @@
       {
         "ticker": "SAF",
         "name": "SAFRAN SA",
-        "weight": 0.35,
+        "weight": 0.36,
         "shares": 20216
+      },
+      {
+        "ticker": "AIR",
+        "name": "AAR",
+        "weight": 0.36,
+        "shares": 62395
       },
       {
         "ticker": "MTSI",
@@ -1726,22 +1732,16 @@
         "shares": 33321
       },
       {
-        "ticker": "AMD",
-        "name": "ADVANCED MICRO DEVICES",
-        "weight": 0.32,
-        "shares": 13690
-      },
-      {
         "ticker": "VVX",
         "name": "V2X",
         "weight": 0.32,
         "shares": 75102
       },
       {
-        "ticker": "RAL",
-        "name": "RALLIANT",
-        "weight": 0.3,
-        "shares": 76507
+        "ticker": "AMD",
+        "name": "ADVANCED MICRO DEVICES",
+        "weight": 0.31,
+        "shares": 13690
       },
       {
         "ticker": "CDA",
@@ -1752,8 +1752,14 @@
       {
         "ticker": "KBR",
         "name": "KBR INC",
-        "weight": 0.29,
+        "weight": 0.3,
         "shares": 148115
+      },
+      {
+        "ticker": "RAL",
+        "name": "RALLIANT",
+        "weight": 0.3,
+        "shares": 76507
       },
       {
         "ticker": "NPK",
@@ -1764,7 +1770,7 @@
       {
         "ticker": "KEYS",
         "name": "KEYSIGHT TECHNOLOGIES",
-        "weight": 0.28,
+        "weight": 0.29,
         "shares": 18539
       },
       {
@@ -1772,12 +1778,6 @@
         "name": "TUTOR PERINI",
         "weight": 0.28,
         "shares": 54014
-      },
-      {
-        "ticker": "HAWK",
-        "name": "HAWKEYE  INC",
-        "weight": 0.27,
-        "shares": 264686
       },
       {
         "ticker": "KIT",
@@ -1788,26 +1788,32 @@
       {
         "ticker": "EOS",
         "name": "ELECTRO OPTIC SYSTEMS HOLDINGS",
-        "weight": 0.27,
+        "weight": 0.26,
         "shares": 1028774
+      },
+      {
+        "ticker": "HAWK",
+        "name": "HAWKEYE  INC",
+        "weight": 0.25,
+        "shares": 264686
       },
       {
         "ticker": "CBRS",
         "name": "CEREBRAS SYSTEMS INC CLASS A",
-        "weight": 0.27,
+        "weight": 0.25,
         "shares": 48462
-      },
-      {
-        "ticker": "AVEX",
-        "name": "AEVEX CORP CLASS A",
-        "weight": 0.26,
-        "shares": 308015
       },
       {
         "ticker": "EFOR",
         "name": "EVERFORTH",
-        "weight": 0.26,
+        "weight": 0.25,
         "shares": 126933
+      },
+      {
+        "ticker": "AVEX",
+        "name": "AEVEX CORP CLASS A",
+        "weight": 0.25,
+        "shares": 308015
       },
       {
         "ticker": "OSIS",
@@ -1818,14 +1824,8 @@
       {
         "ticker": "IRDM",
         "name": "IRIDIUM COMMUNICATIONS",
-        "weight": 0.24,
+        "weight": 0.25,
         "shares": 102831
-      },
-      {
-        "ticker": "LASR",
-        "name": "NLIGHT",
-        "weight": 0.24,
-        "shares": 114820
       },
       {
         "ticker": "SANM",
@@ -1834,22 +1834,22 @@
         "shares": 29671
       },
       {
-        "ticker": "CHG",
-        "name": "CHEMRING GROUP PLC",
-        "weight": 0.23,
-        "shares": 583979
-      },
-      {
         "ticker": "ATI",
         "name": "ATI",
         "weight": 0.23,
         "shares": 22210
       },
       {
-        "ticker": "PL",
-        "name": "PLANET LABS CLASS A",
+        "ticker": "CHG",
+        "name": "CHEMRING GROUP PLC",
         "weight": 0.23,
-        "shares": 392430
+        "shares": 583979
+      },
+      {
+        "ticker": "LASR",
+        "name": "NLIGHT",
+        "weight": 0.23,
+        "shares": 114820
       },
       {
         "ticker": "DCO",
@@ -1864,22 +1864,10 @@
         "shares": 124245
       },
       {
-        "ticker": "DRO",
-        "name": "DRONESHIELD",
+        "ticker": "PL",
+        "name": "PLANET LABS CLASS A",
         "weight": 0.22,
-        "shares": 4508061
-      },
-      {
-        "ticker": "TTMI",
-        "name": "TTM TECHNOLOGIES INC",
-        "weight": 0.22,
-        "shares": 64092
-      },
-      {
-        "ticker": "VOYG",
-        "name": "VOYAGER TECHNOLOGIES CLASS A",
-        "weight": 0.21,
-        "shares": 189037
+        "shares": 392430
       },
       {
         "ticker": "NXSN",
@@ -1888,16 +1876,22 @@
         "shares": 69927
       },
       {
-        "ticker": "ONDS",
-        "name": "ONDAS INC",
-        "weight": 0.2,
-        "shares": 899059
+        "ticker": "VOYG",
+        "name": "VOYAGER TECHNOLOGIES CLASS A",
+        "weight": 0.21,
+        "shares": 189037
       },
       {
-        "ticker": "RDW",
-        "name": "REDWIRE",
+        "ticker": "TTMI",
+        "name": "TTM TECHNOLOGIES INC",
         "weight": 0.2,
-        "shares": 559099
+        "shares": 64092
+      },
+      {
+        "ticker": "DRO",
+        "name": "DRONESHIELD",
+        "weight": 0.2,
+        "shares": 4508061
       },
       {
         "ticker": "KMAR",
@@ -1906,22 +1900,34 @@
         "shares": 626968
       },
       {
-        "ticker": "RBC",
-        "name": "RBC BEARINGS",
-        "weight": 0.19,
-        "shares": 6983
+        "ticker": "RDW",
+        "name": "REDWIRE",
+        "weight": 0.2,
+        "shares": 559099
       },
       {
-        "ticker": "BSEN",
-        "name": "BET SHEMESH ENGINES HOLDINGS LTD",
+        "ticker": "ONDS",
+        "name": "ONDAS INC",
+        "weight": 0.19,
+        "shares": 899059
+      },
+      {
+        "ticker": "RBC",
+        "name": "RBC BEARINGS",
         "weight": 0.18,
-        "shares": 14061
+        "shares": 6983
       },
       {
         "ticker": "IBM",
         "name": "INTERNATIONAL BUSINESS MACHINES CO",
         "weight": 0.18,
         "shares": 12645
+      },
+      {
+        "ticker": "BSEN",
+        "name": "BET SHEMESH ENGINES HOLDINGS LTD",
+        "weight": 0.17,
+        "shares": 14061
       },
       {
         "ticker": "CRS",
@@ -1932,7 +1938,7 @@
       {
         "ticker": "LECO",
         "name": "LINCOLN ELECTRIC HOLDINGS",
-        "weight": 0.15,
+        "weight": 0.14,
         "shares": 10385
       },
       {
@@ -1942,22 +1948,22 @@
         "shares": 76510
       },
       {
-        "ticker": "BKSY",
-        "name": "BLACKSKY TECHNOLOGY CLASS A",
-        "weight": 0.14,
-        "shares": 162132
-      },
-      {
-        "ticker": "INTC",
-        "name": "INTEL CORPORATION",
-        "weight": 0.14,
-        "shares": 44540
-      },
-      {
         "ticker": "LYC",
         "name": "LYNAS RARE EARTHS",
         "weight": 0.13,
         "shares": 267796
+      },
+      {
+        "ticker": "INTC",
+        "name": "INTEL CORPORATION",
+        "weight": 0.13,
+        "shares": 44540
+      },
+      {
+        "ticker": "BKSY",
+        "name": "BLACKSKY TECHNOLOGY CLASS A",
+        "weight": 0.13,
+        "shares": 162132
       },
       {
         "ticker": "AIN",
@@ -1968,32 +1974,32 @@
       {
         "ticker": "KOPN",
         "name": "KOPIN CORP",
-        "weight": 0.11,
+        "weight": 0.1,
         "shares": 698977
       },
       {
         "ticker": "MP",
         "name": "MP MATERIALS CLASS A",
-        "weight": 0.11,
+        "weight": 0.1,
         "shares": 51599
       },
       {
         "ticker": "RCAT",
         "name": "RED CAT HOLDINGS INC",
-        "weight": 0.1,
+        "weight": 0.09,
         "shares": 821453
-      },
-      {
-        "ticker": "LPTH",
-        "name": "LIGHTPATH TECHNOLOGIES INC CLASS A",
-        "weight": 0.1,
-        "shares": 278002
       },
       {
         "ticker": "MTRN",
         "name": "MATERION",
         "weight": 0.09,
         "shares": 8502
+      },
+      {
+        "ticker": "LPTH",
+        "name": "LIGHTPATH TECHNOLOGIES INC CLASS A",
+        "weight": 0.09,
+        "shares": 278002
       },
       {
         "ticker": "MRVL",
@@ -2014,12 +2020,6 @@
         "shares": 62095
       },
       {
-        "ticker": "UMAC",
-        "name": "UNUSUAL MACHINES INC",
-        "weight": 0.08,
-        "shares": 129855
-      },
-      {
         "ticker": "ILU",
         "name": "ILUKA RESOURCES",
         "weight": 0.08,
@@ -2028,8 +2028,14 @@
       {
         "ticker": "BWXT",
         "name": "BWX TECHNOLOGIES",
-        "weight": 0.07,
+        "weight": 0.08,
         "shares": 10955
+      },
+      {
+        "ticker": "UMAC",
+        "name": "UNUSUAL MACHINES INC",
+        "weight": 0.07,
+        "shares": 129855
       },
       {
         "ticker": "PNG",
@@ -2046,7 +2052,7 @@
       {
         "ticker": "USAR",
         "name": "USA RARE EARTH CLASS A",
-        "weight": 0.06,
+        "weight": 0.05,
         "shares": 152186
       },
       {
@@ -2062,16 +2068,16 @@
         "shares": 14065
       },
       {
-        "ticker": "ARU",
-        "name": "ARAFURA RARE EARTHS LTD",
-        "weight": 0.05,
-        "shares": 9461820
-      },
-      {
         "ticker": "AVIO",
         "name": "AVIO",
         "weight": 0.05,
         "shares": 20042
+      },
+      {
+        "ticker": "ARU",
+        "name": "ARAFURA RARE EARTHS LTD",
+        "weight": 0.04,
+        "shares": 9461820
       },
       {
         "ticker": "MSI",
@@ -2092,16 +2098,16 @@
         "shares": 10933
       },
       {
-        "ticker": "OKLO",
-        "name": "OKLO CLASS A",
-        "weight": 0.02,
-        "shares": 20413
-      },
-      {
         "ticker": "MIR",
         "name": "MIRION TECHNOLOGIES CLASS A",
         "weight": 0.02,
         "shares": 20434
+      },
+      {
+        "ticker": "OKLO",
+        "name": "OKLO CLASS A",
+        "weight": 0.02,
+        "shares": 20413
       },
       {
         "ticker": "LEU",
@@ -2120,37 +2126,37 @@
       {
         "ticker": "UNP",
         "name": "UNION PACIFIC",
-        "weight": 5.88,
+        "weight": 5.86,
         "shares": 24096
       },
       {
         "ticker": "AENA",
         "name": "AENA SME SA",
-        "weight": 5.44,
+        "weight": 5.5,
         "shares": 216675
-      },
-      {
-        "ticker": "XEL",
-        "name": "XCEL ENERGY INC",
-        "weight": 4.15,
-        "shares": 62849
       },
       {
         "ticker": "AEP",
         "name": "AMERICAN ELECTRIC POWER INC",
-        "weight": 4.13,
+        "weight": 4.11,
         "shares": 39412
+      },
+      {
+        "ticker": "XEL",
+        "name": "XCEL ENERGY INC",
+        "weight": 4.09,
+        "shares": 62150
       },
       {
         "ticker": "ETR",
         "name": "ENTERGY CORP",
-        "weight": 4.05,
-        "shares": 45522
+        "weight": 4.02,
+        "shares": 46082
       },
       {
         "ticker": "TRP",
         "name": "TC ENERGY",
-        "weight": 3.95,
+        "weight": 3.94,
         "shares": 72742
       },
       {
@@ -2168,8 +2174,14 @@
       {
         "ticker": "CP",
         "name": "CANADIAN PACIFIC KANSAS CITY",
-        "weight": 3.05,
+        "weight": 3.02,
         "shares": 39263
+      },
+      {
+        "ticker": "TCL",
+        "name": "TRANSURBAN GROUP STAPLED UNITS",
+        "weight": 2.88,
+        "shares": 351410
       },
       {
         "ticker": "LNT",
@@ -2178,93 +2190,87 @@
         "shares": 48220
       },
       {
-        "ticker": "TCL",
-        "name": "TRANSURBAN GROUP STAPLED UNITS",
-        "weight": 2.86,
-        "shares": 351410
-      },
-      {
         "ticker": "EVRG",
         "name": "EVERGY",
-        "weight": 2.8,
+        "weight": 2.78,
         "shares": 39309
-      },
-      {
-        "ticker": "TRGP",
-        "name": "TARGA RESOURCES",
-        "weight": 2.73,
-        "shares": 10813
       },
       {
         "ticker": "WMB",
         "name": "WILLIAMS",
-        "weight": 2.73,
+        "weight": 2.72,
         "shares": 46162
+      },
+      {
+        "ticker": "TRGP",
+        "name": "TARGA RESOURCES",
+        "weight": 2.72,
+        "shares": 10813
       },
       {
         "ticker": "OGE",
         "name": "OGE ENERGY",
-        "weight": 2.43,
+        "weight": 2.44,
         "shares": 57731
-      },
-      {
-        "ticker": "D",
-        "name": "DOMINION ENERGY",
-        "weight": 2.34,
-        "shares": 41814
       },
       {
         "ticker": "SRE",
         "name": "SEMPRA",
-        "weight": 2.32,
+        "weight": 2.33,
         "shares": 35081
       },
       {
         "ticker": "CCI",
         "name": "CROWN CASTLE",
-        "weight": 2.3,
+        "weight": 2.31,
         "shares": 33113
+      },
+      {
+        "ticker": "D",
+        "name": "DOMINION ENERGY",
+        "weight": 2.09,
+        "shares": 37306
       },
       {
         "ticker": "HZN",
         "name": "BRIGHT HORIZON ENERGY CORP",
-        "weight": 1.97,
-        "shares": 30163
+        "weight": 1.98,
+        "shares": 30629
       },
       {
         "ticker": "ADP",
         "name": "AEROPORTS DE PARIS SA",
-        "weight": 1.91,
+        "weight": 1.93,
         "shares": 18054
       },
       {
         "ticker": "ELI",
         "name": "ELIA GROUP SA",
-        "weight": 1.72,
+        "weight": 1.71,
         "shares": 13671
       },
       {
         "ticker": "PCG",
         "name": "PG&E CORP",
-        "weight": 1.71,
-        "shares": 145446
-      },
-      {
-        "ticker": "LNG",
-        "name": "CHENIERE ENERGY",
         "weight": 1.7,
-        "shares": 6479
+        "shares": 145446
       },
       {
         "ticker": "DTM",
         "name": "DT MIDSTREAM",
-        "weight": 1.64,
-        "shares": 16536
+        "weight": 1.65,
+        "shares": 16729
+      },
+      {
+        "ticker": "DUK",
+        "name": "DUKE ENERGY CORP",
+        "weight": 1.61,
+        "shares": 15029
       },
       {
         "ticker": "SSE",
         "name": "SSE PLC",
-        "weight": 1.51,
+        "weight": 1.52,
         "shares": 51906
       },
       {
@@ -2274,15 +2280,21 @@
         "shares": 366943
       },
       {
-        "ticker": "DUK",
-        "name": "DUKE ENERGY CORP",
-        "weight": 1.36,
-        "shares": 12694
+        "ticker": "LNG",
+        "name": "CHENIERE ENERGY",
+        "weight": 1.18,
+        "shares": 4543
+      },
+      {
+        "ticker": "NI",
+        "name": "NISOURCE",
+        "weight": 1.15,
+        "shares": 31627
       },
       {
         "ticker": "FRA",
         "name": "FRAPORT AG",
-        "weight": 1.13,
+        "weight": 1.15,
         "shares": 19422
       },
       {
@@ -2294,80 +2306,80 @@
       {
         "ticker": "DBI",
         "name": "DALRYMPLE BAY INFRASTRUCTURE STAPL",
-        "weight": 0.99,
+        "weight": 1,
         "shares": 333432
-      },
-      {
-        "ticker": "NSC",
-        "name": "NORFOLK SOUTHERN CORP",
-        "weight": 0.91,
-        "shares": 3323
       },
       {
         "ticker": "SBAC",
         "name": "SBA COMMUNICATIONS REIT CORP CLASS",
-        "weight": 0.9,
+        "weight": 0.91,
         "shares": 6125
+      },
+      {
+        "ticker": "NSC",
+        "name": "NORFOLK SOUTHERN CORP",
+        "weight": 0.9,
+        "shares": 3323
       },
       {
         "ticker": "ALX",
         "name": "ATLAS ARTERIA STAPLED UNITS",
-        "weight": 0.87,
+        "weight": 0.88,
         "shares": 403642
-      },
-      {
-        "ticker": "RENE",
-        "name": "REN REDES ENERGETICAS NACIONAIS SA",
-        "weight": 0.79,
-        "shares": 226030
       },
       {
         "ticker": "ENGI",
         "name": "ENGIE SA",
-        "weight": 0.76,
+        "weight": 0.77,
         "shares": 33061
       },
       {
         "ticker": "NRG",
         "name": "NRG ENERGY INC",
-        "weight": 0.76,
+        "weight": 0.75,
         "shares": 9403
       },
       {
         "ticker": "KEY",
         "name": "KEYERA",
-        "weight": 0.74,
+        "weight": 0.75,
         "shares": 23532
+      },
+      {
+        "ticker": "RENE",
+        "name": "REN REDES ENERGETICAS NACIONAIS SA",
+        "weight": 0.74,
+        "shares": 210274
       },
       {
         "ticker": "SR",
         "name": "SPIRE INC",
-        "weight": 0.74,
-        "shares": 10852
-      },
-      {
-        "ticker": "NI",
-        "name": "NISOURCE",
         "weight": 0.65,
-        "shares": 17923
-      },
-      {
-        "ticker": "AQN",
-        "name": "ALGONQUIN POWER UTILITIES",
-        "weight": 0.63,
-        "shares": 132121
+        "shares": 9434
       },
       {
         "ticker": "HTWS",
         "name": "HELIOS TOWERS PLC",
-        "weight": 0.57,
+        "weight": 0.58,
         "shares": 226961
+      },
+      {
+        "ticker": "AQN",
+        "name": "ALGONQUIN POWER UTILITIES",
+        "weight": 0.58,
+        "shares": 121904
       },
       {
         "ticker": "SEI",
         "name": "SOLARIS ENERGY INFRASTRUCTURE INC",
-        "weight": 0.51,
-        "shares": 8603
+        "weight": 0.5,
+        "shares": 9346
+      },
+      {
+        "ticker": "FGR",
+        "name": "EIFFAGE SA",
+        "weight": 0.49,
+        "shares": 5022
       },
       {
         "ticker": "RWE",
@@ -2378,14 +2390,8 @@
       {
         "ticker": "VSAT",
         "name": "VIASAT INC",
-        "weight": 0.46,
+        "weight": 0.47,
         "shares": 8040
-      },
-      {
-        "ticker": "FGR",
-        "name": "EIFFAGE SA",
-        "weight": 0.46,
-        "shares": 4740
       },
       {
         "ticker": "FGP",
@@ -2396,8 +2402,8 @@
       {
         "ticker": "ENAV",
         "name": "ENAV SPA",
-        "weight": 0.37,
-        "shares": 74640
+        "weight": 0.33,
+        "shares": 65911
       },
       {
         "ticker": "KEP",
@@ -2416,230 +2422,230 @@
       {
         "ticker": "TSLA",
         "name": "TESLA INC",
-        "weight": 13,
-        "shares": 1698590
+        "weight": 11.97,
+        "shares": 1695170
       },
       {
         "ticker": "SPCX",
         "name": "SPACE EXPLORATION TECHN-CL A",
-        "weight": 8.72,
-        "shares": 3543171
+        "weight": 8.85,
+        "shares": 3597058
       },
       {
         "ticker": "TEM",
         "name": "TEMPUS AI INC-CL A",
         "weight": 5.42,
-        "shares": 4612950
+        "shares": 4603656
       },
       {
         "ticker": "CRCL",
         "name": "CIRCLE INTERNET GROUP INC",
-        "weight": 3.42,
-        "shares": 4107898
+        "weight": 3.58,
+        "shares": 4099624
       },
       {
         "ticker": "TWST",
         "name": "TWIST BIOSCIENCE CORP",
-        "weight": 3.3,
-        "shares": 1608461
-      },
-      {
-        "ticker": "SHOP",
-        "name": "SHOPIFY INC - CLASS A",
-        "weight": 3.23,
-        "shares": 1223165
+        "weight": 3.35,
+        "shares": 1605221
       },
       {
         "ticker": "COIN",
         "name": "COINBASE GLOBAL INC -CLASS A",
-        "weight": 2.97,
-        "shares": 1746112
+        "weight": 3.29,
+        "shares": 1742596
+      },
+      {
+        "ticker": "SHOP",
+        "name": "SHOPIFY INC - CLASS A",
+        "weight": 3.18,
+        "shares": 1126823
       },
       {
         "ticker": "XYZ",
         "name": "BLOCK INC",
-        "weight": 2.77,
-        "shares": 1929634
+        "weight": 2.88,
+        "shares": 1925749
       },
       {
         "ticker": "PLTR",
         "name": "PALANTIR TECHNOLOGIES INC-A",
-        "weight": 2.67,
-        "shares": 804997
+        "weight": 2.74,
+        "shares": 803377
       },
       {
         "ticker": "CRSP",
         "name": "CRISPR THERAPEUTICS AG",
-        "weight": 2.61,
-        "shares": 3028548
+        "weight": 2.68,
+        "shares": 3029693
       },
       {
         "ticker": "HOOD",
         "name": "ROBINHOOD MARKETS INC - A",
-        "weight": 2.57,
-        "shares": 1994480
+        "weight": 2.64,
+        "shares": 1990463
       },
       {
         "ticker": "TXG",
         "name": "10X GENOMICS INC-CLASS A",
-        "weight": 2.55,
-        "shares": 2251692
+        "weight": 2.57,
+        "shares": 2247156
       },
       {
         "ticker": "NTLA",
         "name": "INTELLIA THERAPEUTICS INC",
         "weight": 2.55,
-        "shares": 12329518
-      },
-      {
-        "ticker": "CBRS",
-        "name": "CEREBRAS SYSTEMS INC - A",
-        "weight": 2.48,
-        "shares": 1262875
+        "shares": 12288118
       },
       {
         "ticker": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 2.43,
-        "shares": 511843
+        "weight": 2.5,
+        "shares": 510814
+      },
+      {
+        "ticker": "CBRS",
+        "name": "CEREBRAS SYSTEMS INC - A",
+        "weight": 2.45,
+        "shares": 1297592
       },
       {
         "ticker": "CRWV",
         "name": "COREWEAVE INC-CL A",
-        "weight": 2.43,
-        "shares": 2720472
+        "weight": 2.42,
+        "shares": 2794418
       },
       {
         "ticker": "AMD",
         "name": "ADVANCED MICRO DEVICES",
-        "weight": 2.28,
-        "shares": 271276
+        "weight": 2.38,
+        "shares": 289088
       },
       {
         "ticker": "META",
         "name": "META PLATFORMS INC-CLASS A",
-        "weight": 2.24,
-        "shares": 192100
+        "weight": 2.23,
+        "shares": 178942
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA CORP",
-        "weight": 2.23,
-        "shares": 861099
+        "weight": 2.16,
+        "shares": 859365
       },
       {
         "ticker": "BEAM",
         "name": "BEAM THERAPEUTICS INC",
-        "weight": 1.84,
-        "shares": 3554222
+        "weight": 1.87,
+        "shares": 3551438
       },
       {
         "ticker": "RKLB",
         "name": "ROCKET LAB CORP",
         "weight": 1.7,
-        "shares": 1633446
+        "shares": 1630155
       },
       {
         "ticker": "GOOG",
         "name": "ALPHABET INC-CL C",
-        "weight": 1.26,
-        "shares": 239444
-      },
-      {
-        "ticker": "NET",
-        "name": "CLOUDFLARE INC - CLASS A",
-        "weight": 1.26,
-        "shares": 176485
-      },
-      {
-        "ticker": "BWXT",
-        "name": "BWX TECHNOLOGIES INC",
-        "weight": 1.18,
-        "shares": 481222
+        "weight": 1.3,
+        "shares": 238964
       },
       {
         "ticker": "WGS",
         "name": "GENEDX HOLDINGS CORP",
-        "weight": 1.16,
-        "shares": 1038302
-      },
-      {
-        "ticker": "NTRA",
-        "name": "NATERA INC",
-        "weight": 1.16,
-        "shares": 203155
-      },
-      {
-        "ticker": "ARKY",
-        "name": "ARK ACTIVE AUTOCALL INC ETF",
-        "weight": 1.15,
-        "shares": 3416936
-      },
-      {
-        "ticker": "BMNR",
-        "name": "BITMINE IMMERSION TECHNOLOGI",
-        "weight": 1.14,
-        "shares": 4967136
+        "weight": 1.29,
+        "shares": 1036211
       },
       {
         "ticker": "BLSH",
         "name": "BULLISH",
-        "weight": 1.1,
-        "shares": 3359391
+        "weight": 1.28,
+        "shares": 3352623
+      },
+      {
+        "ticker": "NET",
+        "name": "CLOUDFLARE INC - CLASS A",
+        "weight": 1.22,
+        "shares": 176131
+      },
+      {
+        "ticker": "BWXT",
+        "name": "BWX TECHNOLOGIES INC",
+        "weight": 1.19,
+        "shares": 480253
+      },
+      {
+        "ticker": "NTRA",
+        "name": "NATERA INC",
+        "weight": 1.18,
+        "shares": 202747
+      },
+      {
+        "ticker": "BMNR",
+        "name": "BITMINE IMMERSION TECHNOLOGI",
+        "weight": 1.12,
+        "shares": 4957131
       },
       {
         "ticker": "KTOS",
         "name": "KRATOS DEFENSE & SECURITY",
-        "weight": 1.06,
-        "shares": 1833376
-      },
-      {
-        "ticker": "ACHR",
-        "name": "ARCHER AVIATION INC-A",
         "weight": 1.04,
-        "shares": 16581525
+        "shares": 1829683
       },
       {
         "ticker": "RXRX",
         "name": "RECURSION PHARMACEUTICALS-A",
-        "weight": 1.03,
-        "shares": 17176583
+        "weight": 1.04,
+        "shares": 17483506
       },
       {
         "ticker": "VCYT",
         "name": "VERACYTE INC",
         "weight": 1.02,
-        "shares": 1808753
+        "shares": 1805111
+      },
+      {
+        "ticker": "ACHR",
+        "name": "ARCHER AVIATION INC-A",
+        "weight": 1.01,
+        "shares": 16548117
+      },
+      {
+        "ticker": "ARKY",
+        "name": "ARK ACTIVE AUTOCALL INC ETF",
+        "weight": 1,
+        "shares": 2880466
       },
       {
         "ticker": "TSM",
         "name": "TAIWAN SEMICONDUCTOR-SP ADR",
-        "weight": 0.99,
-        "shares": 147723
+        "weight": 0.96,
+        "shares": 147426
       },
       {
         "ticker": "XE",
         "name": "X-ENERGY INC",
-        "weight": 0.74,
-        "shares": 4672703
+        "weight": 0.66,
+        "shares": 4663289
       },
       {
         "ticker": "SOFI",
         "name": "SOFI TECHNOLOGIES INC",
         "weight": 0.6,
-        "shares": 2474489
+        "shares": 2469506
       },
       {
         "ticker": "PACB",
         "name": "PACIFIC BIOSCIENCES OF CALIF",
         "weight": 0.23,
-        "shares": 7315032
+        "shares": 7300296
       },
       {
         "ticker": "CERS",
         "name": "CERUS CORP",
-        "weight": 0.19,
-        "shares": 4462618
+        "weight": 0.2,
+        "shares": 4453627
       }
     ],
     "ALAI": [
@@ -3158,280 +3164,280 @@
     ],
     "XSD": [
       {
-        "ticker": "LSCC",
-        "name": "LATTICE SEMICONDUCTOR CORP",
-        "weight": 3.759074,
-        "shares": 605470
-      },
-      {
         "ticker": "SYNA",
         "name": "SYNAPTICS INC",
-        "weight": 3.6971,
-        "shares": 744192
+        "weight": 3.857078,
+        "shares": 737516
+      },
+      {
+        "ticker": "LSCC",
+        "name": "LATTICE SEMICONDUCTOR CORP",
+        "weight": 3.80646,
+        "shares": 600038
       },
       {
         "ticker": "NXPI",
         "name": "NXP SEMICONDUCTORS NV",
-        "weight": 3.624199,
-        "shares": 313019
-      },
-      {
-        "ticker": "PI",
-        "name": "IMPINJ INC",
-        "weight": 3.371973,
-        "shares": 424447
+        "weight": 3.632001,
+        "shares": 310211
       },
       {
         "ticker": "MPWR",
         "name": "MONOLITHIC POWER SYSTEMS INC",
-        "weight": 3.354034,
-        "shares": 58078
+        "weight": 3.411191,
+        "shares": 57558
+      },
+      {
+        "ticker": "PI",
+        "name": "IMPINJ INC",
+        "weight": 3.383516,
+        "shares": 420639
       },
       {
         "ticker": "TXN",
         "name": "TEXAS INSTRUMENTS INC",
-        "weight": 3.250796,
-        "shares": 267247
+        "weight": 3.293606,
+        "shares": 264849
       },
       {
         "ticker": "SWKS",
         "name": "SKYWORKS SOLUTIONS INC",
-        "weight": 3.216023,
-        "shares": 913303
-      },
-      {
-        "ticker": "CRUS",
-        "name": "CIRRUS LOGIC INC",
-        "weight": 3.047918,
-        "shares": 631377
+        "weight": 3.208775,
+        "shares": 905109
       },
       {
         "ticker": "SLAB",
         "name": "SILICON LABORATORIES INC",
-        "weight": 3.043461,
-        "shares": 317981
+        "weight": 3.175112,
+        "shares": 315127
+      },
+      {
+        "ticker": "CRUS",
+        "name": "CIRRUS LOGIC INC",
+        "weight": 2.990971,
+        "shares": 625713
       },
       {
         "ticker": "OLED",
         "name": "UNIVERSAL DISPLAY CORP",
-        "weight": 3.026705,
-        "shares": 874745
+        "weight": 2.92593,
+        "shares": 866897
       },
       {
         "ticker": "ADI",
         "name": "ANALOG DEVICES INC",
-        "weight": 2.880225,
-        "shares": 191460
+        "weight": 2.918286,
+        "shares": 189742
       },
       {
         "ticker": "ON",
         "name": "ON SEMICONDUCTOR",
-        "weight": 2.818338,
-        "shares": 984816
-      },
-      {
-        "ticker": "DIOD",
-        "name": "DIODES INC",
-        "weight": 2.816295,
-        "shares": 776129
-      },
-      {
-        "ticker": "QCOM",
-        "name": "QUALCOMM INC",
-        "weight": 2.766799,
-        "shares": 396285
+        "weight": 2.82908,
+        "shares": 975980
       },
       {
         "ticker": "RMBS",
         "name": "RAMBUS INC",
-        "weight": 2.668408,
-        "shares": 797523
+        "weight": 2.811669,
+        "shares": 790367
+      },
+      {
+        "ticker": "DIOD",
+        "name": "DIODES INC",
+        "weight": 2.801458,
+        "shares": 769167
+      },
+      {
+        "ticker": "QCOM",
+        "name": "QUALCOMM INC",
+        "weight": 2.776223,
+        "shares": 392729
       },
       {
         "ticker": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 2.622864,
-        "shares": 191838
-      },
-      {
-        "ticker": "AMD",
-        "name": "ADVANCED MICRO DEVICES",
-        "weight": 2.608507,
-        "shares": 134136
-      },
-      {
-        "ticker": "POWI",
-        "name": "POWER INTEGRATIONS INC",
-        "weight": 2.604182,
-        "shares": 1406280
+        "weight": 2.673746,
+        "shares": 190116
       },
       {
         "ticker": "MCHP",
         "name": "MICROCHIP TECHNOLOGY INC",
-        "weight": 2.579492,
-        "shares": 957456
+        "weight": 2.605088,
+        "shares": 948866
       },
       {
-        "ticker": "ALGM",
-        "name": "ALLEGRO MICROSYSTEMS INC",
-        "weight": 2.577729,
-        "shares": 1950427
+        "ticker": "POWI",
+        "name": "POWER INTEGRATIONS INC",
+        "weight": 2.594863,
+        "shares": 1393664
+      },
+      {
+        "ticker": "AMD",
+        "name": "ADVANCED MICRO DEVICES",
+        "weight": 2.583477,
+        "shares": 132932
       },
       {
         "ticker": "IONQ",
         "name": "IONQ INC",
-        "weight": 2.448392,
-        "shares": 1832838
+        "weight": 2.570014,
+        "shares": 1816394
+      },
+      {
+        "ticker": "ALGM",
+        "name": "ALLEGRO MICROSYSTEMS INC",
+        "weight": 2.551755,
+        "shares": 1932929
       },
       {
         "ticker": "MTSI",
         "name": "MACOM TECHNOLOGY SOLUTIONS H",
-        "weight": 2.38334,
-        "shares": 244270
+        "weight": 2.414293,
+        "shares": 242078
       },
       {
         "ticker": "PENG",
         "name": "PENGUIN SOLUTIONS INC",
-        "weight": 2.368331,
-        "shares": 1254391
+        "weight": 2.294308,
+        "shares": 1243137
       },
       {
         "ticker": "FSLR",
         "name": "FIRST SOLAR INC",
-        "weight": 2.220532,
-        "shares": 344204
-      },
-      {
-        "ticker": "SITM",
-        "name": "SITIME CORP",
-        "weight": 2.167335,
-        "shares": 355491
-      },
-      {
-        "ticker": "MU",
-        "name": "MICRON TECHNOLOGY INC",
-        "weight": 2.13143,
-        "shares": 68007
+        "weight": 2.275435,
+        "shares": 341116
       },
       {
         "ticker": "RGTI",
         "name": "RIGETTI COMPUTING INC",
-        "weight": 2.110668,
-        "shares": 4586873
+        "weight": 2.242143,
+        "shares": 4545721
+      },
+      {
+        "ticker": "SITM",
+        "name": "SITIME CORP",
+        "weight": 2.077732,
+        "shares": 352301
+      },
+      {
+        "ticker": "MU",
+        "name": "MICRON TECHNOLOGY INC",
+        "weight": 2.071948,
+        "shares": 67397
       },
       {
         "ticker": "NVTS",
         "name": "NAVITAS SEMICONDUCTOR CORP",
-        "weight": 2.101492,
-        "shares": 6026205
-      },
-      {
-        "ticker": "ALAB",
-        "name": "ASTERA LABS INC",
-        "weight": 2.019557,
-        "shares": 232593
-      },
-      {
-        "ticker": "MXL",
-        "name": "MAXLINEAR INC",
-        "weight": 1.955199,
-        "shares": 977547
+        "weight": 1.995397,
+        "shares": 5972141
       },
       {
         "ticker": "MRVL",
         "name": "MARVELL TECHNOLOGY INC",
-        "weight": 1.947997,
-        "shares": 297486
+        "weight": 1.960855,
+        "shares": 294818
+      },
+      {
+        "ticker": "ALAB",
+        "name": "ASTERA LABS INC",
+        "weight": 1.950072,
+        "shares": 230507
       },
       {
         "ticker": "SMTC",
         "name": "SEMTECH CORP",
-        "weight": 1.936677,
-        "shares": 426388
+        "weight": 1.937898,
+        "shares": 422562
+      },
+      {
+        "ticker": "MXL",
+        "name": "MAXLINEAR INC",
+        "weight": 1.870963,
+        "shares": 968777
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA CORP",
-        "weight": 1.869757,
-        "shares": 312485
+        "weight": 1.837326,
+        "shares": 309681
       },
       {
         "ticker": "CRDO",
         "name": "CREDO TECHNOLOGY GROUP HOLDI",
-        "weight": 1.834812,
-        "shares": 416287
+        "weight": 1.776599,
+        "shares": 412553
       },
       {
         "ticker": "INTC",
         "name": "INTEL CORP",
-        "weight": 1.65938,
-        "shares": 657931
+        "weight": 1.644691,
+        "shares": 652027
       },
       {
         "ticker": "CBRS",
         "name": "CEREBRAS SYSTEMS INC   A",
-        "weight": 1.618353,
-        "shares": 356338
+        "weight": 1.573426,
+        "shares": 353142
       },
       {
         "ticker": "AMBA",
         "name": "AMBARELLA INC",
-        "weight": 1.553432,
-        "shares": 1016005
+        "weight": 1.446557,
+        "shares": 1006889
       },
       {
         "ticker": "AMBQ",
         "name": "AMBIQ MICRO INC",
-        "weight": 0.988197,
-        "shares": 512518
-      },
-      {
-        "ticker": "WOLF",
-        "name": "WOLFSPEED INC",
-        "weight": 0.787104,
-        "shares": 890723
+        "weight": 0.982769,
+        "shares": 507920
       },
       {
         "ticker": "CEVA",
         "name": "CEVA INC",
-        "weight": 0.749417,
-        "shares": 690176
+        "weight": 0.764664,
+        "shares": 683984
       },
       {
-        "ticker": "KOPN",
-        "name": "KOPIN CORP",
-        "weight": 0.667789,
-        "shares": 4933720
+        "ticker": "WOLF",
+        "name": "WOLFSPEED INC",
+        "weight": 0.75955,
+        "shares": 882731
       },
       {
         "ticker": "AOSL",
         "name": "ALPHA + OMEGA SEMICONDUCTOR",
-        "weight": 0.666254,
-        "shares": 610678
+        "weight": 0.647502,
+        "shares": 605198
+      },
+      {
+        "ticker": "KOPN",
+        "name": "KOPIN CORP",
+        "weight": 0.628413,
+        "shares": 4889456
       },
       {
         "ticker": "INDI",
         "name": "INDIE SEMICONDUCTOR INC A",
-        "weight": 0.441677,
-        "shares": 6286114
+        "weight": 0.443404,
+        "shares": 6229718
       },
       {
         "ticker": "NVEC",
         "name": "NVE CORP",
-        "weight": 0.436773,
-        "shares": 124525
+        "weight": 0.418989,
+        "shares": 123409
       },
       {
         "ticker": "TE",
         "name": "T1 ENERGY INC",
-        "weight": 0.294909,
-        "shares": 5030533
+        "weight": 0.282515,
+        "shares": 4985401
       },
       {
         "ticker": "MRAM",
         "name": "EVERSPIN TECHNOLOGIES INC",
-        "weight": 0.263226,
-        "shares": 512292
+        "weight": 0.257092,
+        "shares": 507696
       }
     ],
     "IVES": [
@@ -4144,14 +4150,20 @@
       {
         "ticker": "CHRW",
         "name": "C.H. Robinson Worldwide, Inc.",
-        "weight": 4.09,
+        "weight": 4.21,
         "shares": 2120570
       },
       {
         "ticker": "HII",
         "name": "Huntington Ingalls Industries, Inc.",
-        "weight": 3.66,
+        "weight": 3.67,
         "shares": 886113
+      },
+      {
+        "ticker": "OC",
+        "name": "Owens Corning",
+        "weight": 3.54,
+        "shares": 2186006
       },
       {
         "ticker": "RBC",
@@ -4160,28 +4172,16 @@
         "shares": 525297
       },
       {
-        "ticker": "OC",
-        "name": "Owens Corning",
-        "weight": 3.53,
-        "shares": 2186006
-      },
-      {
         "ticker": "BWXT",
         "name": "BWX Technologies, Inc.",
-        "weight": 3.39,
+        "weight": 3.46,
         "shares": 1976829
       },
       {
         "ticker": "HRI",
         "name": "Herc Holdings, Inc.",
-        "weight": 3.36,
+        "weight": 3.31,
         "shares": 1679501
-      },
-      {
-        "ticker": "KRMN",
-        "name": "Karman Holdings Inc.",
-        "weight": 3.04,
-        "shares": 7387089
       },
       {
         "ticker": "NXT",
@@ -4190,112 +4190,112 @@
         "shares": 3120036
       },
       {
+        "ticker": "KRMN",
+        "name": "Karman Holdings Inc.",
+        "weight": 2.97,
+        "shares": 7387089
+      },
+      {
         "ticker": "AGX",
         "name": "Argan, Inc.",
-        "weight": 2.85,
+        "weight": 2.83,
         "shares": 692422
       },
       {
         "ticker": "CNM",
         "name": "Core & Main, Inc. (Class A)",
-        "weight": 2.82,
+        "weight": 2.78,
         "shares": 5335372
       },
       {
         "ticker": "KTOS",
         "name": "Kratos Defense & Security Solutions, Inc.",
-        "weight": 2.7,
+        "weight": 2.68,
         "shares": 6680666
-      },
-      {
-        "ticker": "DY",
-        "name": "Dycom Industries, Inc.",
-        "weight": 2.67,
-        "shares": 1082008
       },
       {
         "ticker": "SAIA",
         "name": "Saia, Inc.",
-        "weight": 2.65,
+        "weight": 2.66,
         "shares": 601416
+      },
+      {
+        "ticker": "DY",
+        "name": "Dycom Industries, Inc.",
+        "weight": 2.59,
+        "shares": 1082008
       },
       {
         "ticker": "CLH",
         "name": "Clean Harbors, Inc.",
-        "weight": 2.55,
+        "weight": 2.58,
         "shares": 660278
-      },
-      {
-        "ticker": "STRL",
-        "name": "Sterling Infrastructure, Inc.",
-        "weight": 2.38,
-        "shares": 601639
-      },
-      {
-        "ticker": "FPS",
-        "name": "Forgent Power Solutions, Inc. (Class A)",
-        "weight": 2.36,
-        "shares": 8225325
       },
       {
         "ticker": "ONB",
         "name": "Old National Bancorp",
-        "weight": 2.34,
+        "weight": 2.36,
         "shares": 7777848
+      },
+      {
+        "ticker": "STRL",
+        "name": "Sterling Infrastructure, Inc.",
+        "weight": 2.3,
+        "shares": 601639
       },
       {
         "ticker": "WMS",
         "name": "Advanced Drainage Systems, Inc.",
-        "weight": 2.26,
+        "weight": 2.28,
         "shares": 1433221
       },
       {
-        "ticker": "OSK",
-        "name": "Oshkosh Corporation",
-        "weight": 2.24,
-        "shares": 1209663
+        "ticker": "FPS",
+        "name": "Forgent Power Solutions, Inc. (Class A)",
+        "weight": 2.26,
+        "shares": 8225325
       },
       {
         "ticker": "MLI",
         "name": "Mueller Industries, Inc.",
-        "weight": 2.22,
+        "weight": 2.24,
         "shares": 3179926
+      },
+      {
+        "ticker": "OSK",
+        "name": "Oshkosh Corporation",
+        "weight": 2.23,
+        "shares": 1209663
       },
       {
         "ticker": "AAON",
         "name": "AAON, Inc.",
-        "weight": 2.03,
+        "weight": 2.17,
         "shares": 1973818
       },
       {
         "ticker": "POWL",
         "name": "Powell Industries, Inc.",
-        "weight": 2.02,
+        "weight": 2,
         "shares": 912672
       },
       {
         "ticker": "SPXC",
         "name": "SPX Technologies",
-        "weight": 2.01,
+        "weight": 2,
         "shares": 1051759
       },
       {
         "ticker": "XMTR",
         "name": "Xometry, Inc. (Class A)",
-        "weight": 1.95,
+        "weight": 1.97,
         "shares": 1294875
       },
       {
         "ticker": "AIT",
         "name": "Applied Industrial Technologies, Inc.",
-        "weight": 1.93,
+        "weight": 1.92,
         "shares": 486422
-      },
-      {
-        "ticker": "PRIM",
-        "name": "Primoris Services Corporation",
-        "weight": 1.83,
-        "shares": 2071581
       },
       {
         "ticker": "MSM",
@@ -4304,51 +4304,57 @@
         "shares": 1137882
       },
       {
-        "ticker": "R",
-        "name": "Ryder System, Inc.",
-        "weight": 1.74,
-        "shares": 439464
+        "ticker": "PRIM",
+        "name": "Primoris Services Corporation",
+        "weight": 1.8,
+        "shares": 2071581
       },
       {
-        "ticker": "GVA",
-        "name": "Granite Construction Incorporated",
-        "weight": 1.73,
-        "shares": 1016910
+        "ticker": "R",
+        "name": "Ryder System, Inc.",
+        "weight": 1.76,
+        "shares": 439464
       },
       {
         "ticker": "FNB",
         "name": "F.N.B. Corporation",
-        "weight": 1.72,
+        "weight": 1.74,
         "shares": 8097984
+      },
+      {
+        "ticker": "GVA",
+        "name": "Granite Construction Incorporated",
+        "weight": 1.74,
+        "shares": 1016910
       },
       {
         "ticker": "MRCY",
         "name": "Mercury Systems, Inc.",
-        "weight": 1.5,
+        "weight": 1.52,
         "shares": 1317760
       },
       {
         "ticker": "WTFC",
         "name": "Wintrust Financial Corporation",
-        "weight": 1.47,
+        "weight": 1.5,
         "shares": 782746
       },
       {
         "ticker": "ASB",
         "name": "Associated Banc-Corp",
-        "weight": 1.46,
+        "weight": 1.47,
         "shares": 3971075
       },
       {
         "ticker": "KEX",
         "name": "Kirby Corporation",
-        "weight": 1.37,
+        "weight": 1.39,
         "shares": 763096
       },
       {
         "ticker": "IESC",
         "name": "IES Holdings, Inc.",
-        "weight": 1.32,
+        "weight": 1.29,
         "shares": 519457
       },
       {
@@ -4366,38 +4372,38 @@
       {
         "ticker": "ROAD",
         "name": "Construction Partners, Inc. (Class A)",
-        "weight": 1.09,
+        "weight": 1.08,
         "shares": 1104274
-      },
-      {
-        "ticker": "MWH",
-        "name": "SOLV Energy, Inc. (Class A)",
-        "weight": 0.98,
-        "shares": 2363648
       },
       {
         "ticker": "TPC",
         "name": "Tutor Perini Corporation",
-        "weight": 0.98,
+        "weight": 1.02,
         "shares": 760021
       },
       {
         "ticker": "ZWS",
         "name": "Zurn Elkay Water Solutions Corp.",
-        "weight": 0.93,
+        "weight": 0.95,
         "shares": 1515195
-      },
-      {
-        "ticker": "CSW",
-        "name": "CSW Industrials, Inc.",
-        "weight": 0.91,
-        "shares": 229138
       },
       {
         "ticker": "FULT",
         "name": "Fulton Financial Corporation",
-        "weight": 0.9,
+        "weight": 0.92,
         "shares": 3182575
+      },
+      {
+        "ticker": "CSW",
+        "name": "CSW Industrials, Inc.",
+        "weight": 0.89,
+        "shares": 229138
+      },
+      {
+        "ticker": "MWH",
+        "name": "SOLV Energy, Inc. (Class A)",
+        "weight": 0.89,
+        "shares": 2363648
       },
       {
         "ticker": "DCO",
@@ -4420,31 +4426,31 @@
       {
         "ticker": "ECG",
         "name": "Everus Construction Group, Inc.",
-        "weight": 0.79,
+        "weight": 0.77,
         "shares": 680497
       },
       {
         "ticker": "LGN",
         "name": "Legence Corp. (Class A)",
-        "weight": 0.78,
+        "weight": 0.75,
         "shares": 1701836
       },
       {
         "ticker": "DNOW",
         "name": "DNOW Inc.",
-        "weight": 0.73,
+        "weight": 0.72,
         "shares": 4010321
       },
       {
         "ticker": "FFBC",
         "name": "First Financial Bancorp.",
-        "weight": 0.66,
+        "weight": 0.67,
         "shares": 1698861
       },
       {
         "ticker": "SHLS",
         "name": "Shoals Technologies Group, Inc. (Class A)",
-        "weight": 0.6,
+        "weight": 0.65,
         "shares": 6460760
       },
       {
@@ -4460,518 +4466,16 @@
         "shares": 1019869
       },
       {
-        "ticker": "DXPE",
-        "name": "DXP Enterprises, Inc.",
-        "weight": 0.5,
-        "shares": 233227
-      },
-      {
         "ticker": "AADX",
         "name": "Applied Aerospace & Defense, Inc.",
-        "weight": 0.49,
-        "shares": 4574575
-      }
-    ],
-    "AIS": [
-      {
-        "ticker": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 7.03,
-        "shares": 67943
-      },
-      {
-        "ticker": "AMD",
-        "name": "Advanced Micro Devices Inc",
-        "weight": 5.38,
-        "shares": 82292
-      },
-      {
-        "ticker": "TSM",
-        "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 4.15,
-        "shares": 79895
-      },
-      {
-        "ticker": "SMTC",
-        "name": "Semtech Corp",
-        "weight": 3.74,
-        "shares": 242442
-      },
-      {
-        "ticker": "MRVL",
-        "name": "MARVELL TECHNOLOGY INC",
-        "weight": 3.52,
-        "shares": 157501
-      },
-      {
-        "ticker": "VRT",
-        "name": "Vertiv Holdings Co",
-        "weight": 3.3,
-        "shares": 123667
-      },
-      {
-        "ticker": "ANET",
-        "name": "Arista Networks Inc",
-        "weight": 2.74,
-        "shares": 93879
-      },
-      {
-        "ticker": "ASML",
-        "name": "ASML Holding NV",
-        "weight": 2.58,
-        "shares": 12666
-      },
-      {
-        "ticker": "INTC",
-        "name": "Intel Corp",
-        "weight": 2.5,
-        "shares": 295198
-      },
-      {
-        "ticker": "SIMO",
-        "name": "Silicon Motion Technology Corp",
-        "weight": 2.27,
-        "shares": 100801
-      },
-      {
-        "ticker": "COHR",
-        "name": "Coherent Corp",
-        "weight": 2.25,
-        "shares": 61718
-      },
-      {
-        "ticker": "GEV",
-        "name": "GE Vernova Inc",
-        "weight": 2.25,
-        "shares": 20156
-      },
-      {
-        "ticker": "LR",
-        "name": "Legrand SA",
-        "weight": 2.2,
-        "shares": 101362
-      },
-      {
-        "ticker": "STX",
-        "name": "Seagate Technology Holdings PLC",
-        "weight": 2.12,
-        "shares": 27338
-      },
-      {
-        "ticker": "GLW",
-        "name": "Corning Inc",
-        "weight": 2.08,
-        "shares": 127131
-      },
-      {
-        "ticker": "NOKIA",
-        "name": "Nokia Oyj",
-        "weight": 1.96,
-        "shares": 1643314
-      },
-      {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 1.75,
-        "shares": 87548
-      },
-      {
-        "ticker": "TSEM",
-        "name": "Tower Semiconductor Ltd",
-        "weight": 1.73,
-        "shares": 88942
-      },
-      {
-        "ticker": "VICR",
-        "name": "Vicor Corp",
-        "weight": 1.72,
-        "shares": 85616
-      },
-      {
-        "ticker": "ALAB",
-        "name": "Astera Labs Inc",
-        "weight": 1.59,
-        "shares": 55840
-      },
-      {
-        "ticker": "NVTS",
-        "name": "Navitas Semiconductor Corp",
-        "weight": 1.49,
-        "shares": 1322934
-      },
-      {
-        "ticker": "ARM",
-        "name": "ARM Holdings PLC",
-        "weight": 1.4,
-        "shares": 59569
-      },
-      {
-        "ticker": "AIXA",
-        "name": "AIXTRON SE",
-        "weight": 1.23,
-        "shares": 265435
-      },
-      {
-        "ticker": "SNDK",
-        "name": "Sandisk Corp",
-        "weight": 1.13,
-        "shares": 81835
-      },
-      {
-        "ticker": "WDC",
-        "name": "Western Digital Corp",
-        "weight": 1.11,
-        "shares": 24291
-      },
-      {
-        "ticker": "PENG",
-        "name": "Penguin Solutions Inc",
-        "weight": 1.06,
-        "shares": 170064
-      },
-      {
-        "ticker": "CSCO",
-        "name": "Cisco Systems Inc",
-        "weight": 0.94,
-        "shares": 55751
-      },
-      {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc",
-        "weight": 0.88,
-        "shares": 18605
-      },
-      {
-        "ticker": "AEIS",
-        "name": "Advanced Energy Industries Inc",
-        "weight": 0.82,
-        "shares": 25542
-      },
-      {
-        "ticker": "HPE",
-        "name": "Hewlett Packard Enterprise Co",
-        "weight": 0.76,
-        "shares": 113108
-      },
-      {
-        "ticker": "CBRS",
-        "name": "Cerebras Systems Inc",
-        "weight": 0.7,
-        "shares": 46983
-      },
-      {
-        "ticker": "IFNNY",
-        "name": "Infineon Technologies AG",
-        "weight": 0.7,
-        "shares": 93361
-      },
-      {
-        "ticker": "CRDO",
-        "name": "Credo Technology Group Holding Ltd",
-        "weight": 0.66,
-        "shares": 45230
-      },
-      {
-        "ticker": "ANT",
-        "name": "Anthropic PBC",
-        "weight": 0.59,
-        "shares": 33340
-      },
-      {
-        "ticker": "SMCI",
-        "name": "Super Micro Computer Inc",
-        "weight": 0.55,
-        "shares": 156995
-      },
-      {
-        "ticker": "MTRS",
-        "name": "Munters Group AB",
-        "weight": 0.52,
-        "shares": 264612
-      },
-      {
-        "ticker": "CLS",
-        "name": "Celestica Inc",
-        "weight": 0.4,
-        "shares": 13725
-      },
-      {
-        "ticker": "NTNX",
-        "name": "Nutanix Inc",
-        "weight": 0.29,
-        "shares": 41149
-      },
-      {
-        "ticker": "LITE",
-        "name": "Lumentum Holdings Inc",
-        "weight": 0.23,
-        "shares": 2749
-      },
-      {
-        "ticker": "VISN",
-        "name": "Vistance Networks Inc",
-        "weight": 0.12,
-        "shares": 202197
-      }
-    ],
-    "POW": [
-      {
-        "ticker": "PWR",
-        "name": "Quanta Services Inc",
-        "weight": 6.13,
-        "shares": 5332
-      },
-      {
-        "ticker": "ETN",
-        "name": "Eaton Corp PLC",
-        "weight": 4.49,
-        "shares": 7416
-      },
-      {
-        "ticker": "PRY",
-        "name": "Prysmian SpA",
-        "weight": 4.13,
-        "shares": 19703
-      },
-      {
-        "ticker": "POWL",
-        "name": "Powell Industries Inc",
-        "weight": 3.81,
-        "shares": 12683
-      },
-      {
-        "ticker": "BELFB",
-        "name": "Bel Fuse Inc",
-        "weight": 3.55,
-        "shares": 9208
-      },
-      {
-        "ticker": "AEP",
-        "name": "American Electric Power Co Inc",
-        "weight": 3.51,
-        "shares": 14819
-      },
-      {
-        "ticker": "NVT",
-        "name": "nVent Electric PLC",
-        "weight": 3.47,
-        "shares": 17175
-      },
-      {
-        "ticker": "HUBB",
-        "name": "Hubbell Inc",
-        "weight": 3.44,
-        "shares": 4256
-      },
-      {
-        "ticker": "GEV",
-        "name": "GE Vernova Inc",
-        "weight": 3.14,
-        "shares": 2328
-      },
-      {
-        "ticker": "ENR",
-        "name": "Siemens Energy AG",
-        "weight": 3,
-        "shares": 11821
-      },
-      {
-        "ticker": "XEL",
-        "name": "Xcel Energy Inc",
-        "weight": 2.89,
-        "shares": 19320
-      },
-      {
-        "ticker": "NEE",
-        "name": "NextEra Energy Inc",
-        "weight": 2.83,
-        "shares": 17596
-      },
-      {
-        "ticker": "BE",
-        "name": "Bloom Energy Corp",
-        "weight": 2.8,
-        "shares": 7765
-      },
-      {
-        "ticker": "TLN",
-        "name": "Talen Energy Corp",
-        "weight": 2.18,
-        "shares": 3200
-      },
-      {
-        "ticker": "ABBNY",
-        "name": "ABB Ltd",
-        "weight": 2.02,
-        "shares": 13482
-      },
-      {
-        "ticker": "APH",
-        "name": "Amphenol Corp",
-        "weight": 1.93,
-        "shares": 13701
-      },
-      {
-        "ticker": "AEIS",
-        "name": "Advanced Energy Industries Inc",
-        "weight": 1.76,
-        "shares": 4508
-      },
-      {
-        "ticker": "ENEL",
-        "name": "Enel SpA",
-        "weight": 1.75,
-        "shares": 87628
-      },
-      {
-        "ticker": "FPS",
-        "name": "Forgent Power Solutions Inc",
-        "weight": 1.75,
-        "shares": 46635
-      },
-      {
-        "ticker": "EXC",
-        "name": "Exelon Corp",
-        "weight": 1.71,
-        "shares": 20103
-      },
-      {
-        "ticker": "CEG",
-        "name": "Constellation Energy Corp",
-        "weight": 1.62,
-        "shares": 3602
-      },
-      {
-        "ticker": "VST",
-        "name": "Vistra Corp",
-        "weight": 1.6,
-        "shares": 6706
-      },
-      {
-        "ticker": "ES",
-        "name": "Eversource Energy",
-        "weight": 1.58,
-        "shares": 11841
-      },
-      {
-        "ticker": "VICR",
-        "name": "Vicor Corp",
-        "weight": 1.31,
-        "shares": 5388
-      },
-      {
-        "ticker": "LFUS",
-        "name": "Littelfuse Inc",
-        "weight": 1.23,
-        "shares": 1753
-      },
-      {
-        "ticker": "SU",
-        "name": "Schneider Electric SE",
-        "weight": 1.2,
-        "shares": 2628
-      },
-      {
-        "ticker": "IBE",
-        "name": "Iberdrola SA",
-        "weight": 1.19,
-        "shares": 24864
-      },
-      {
-        "ticker": "MTZ",
-        "name": "MasTec Inc",
-        "weight": 1.15,
-        "shares": 3650
-      },
-      {
-        "ticker": "ENGI",
-        "name": "Engie SA",
-        "weight": 1.08,
-        "shares": 20267
-      },
-      {
-        "ticker": "NXT",
-        "name": "Nextpower Inc",
-        "weight": 1.08,
-        "shares": 8160
-      },
-      {
-        "ticker": "ENS",
-        "name": "EnerSys",
-        "weight": 0.75,
-        "shares": 3074
-      },
-      {
-        "ticker": "ENPH",
-        "name": "Enphase Energy Inc",
-        "weight": 0.62,
-        "shares": 15892
-      },
-      {
-        "ticker": "CNY",
-        "name": "CHINESE YUAN",
-        "weight": 0.57,
-        "shares": 2047180.1
-      },
-      {
-        "ticker": "EIX",
-        "name": "Edison International",
-        "weight": 0.56,
-        "shares": 4778
-      },
-      {
-        "ticker": "NRG",
-        "name": "NRG Energy Inc",
         "weight": 0.5,
-        "shares": 2739
+        "shares": 4574575
       },
       {
-        "ticker": "PCG",
-        "name": "PG&E Corp",
-        "weight": 0.46,
-        "shares": 17299
-      },
-      {
-        "ticker": "RED",
-        "name": "Redeia Corp SA",
-        "weight": 0.43,
-        "shares": 12649
-      },
-      {
-        "ticker": "TE",
-        "name": "T1 Energy Inc",
-        "weight": 0.35,
-        "shares": 153104
-      },
-      {
-        "ticker": "SEDG",
-        "name": "SolarEdge Technologies Inc",
-        "weight": 0.31,
-        "shares": 7749
-      },
-      {
-        "ticker": "FLNC",
-        "name": "Fluence Energy Inc",
-        "weight": 0.26,
-        "shares": 28037
-      },
-      {
-        "ticker": "NOFR",
-        "name": "OY Nofar Energy Ltd",
-        "weight": 0.26,
-        "shares": 3380
-      },
-      {
-        "ticker": "CHF",
-        "name": "SWISS FRANC",
-        "weight": 0.02,
-        "shares": 8140.07
-      },
-      {
-        "ticker": "JPY",
-        "name": "JAPANESE YEN",
-        "weight": 0.02,
-        "shares": 1339209
+        "ticker": "DXPE",
+        "name": "DXP Enterprises, Inc.",
+        "weight": 0.49,
+        "shares": 233227
       }
     ],
     "QQQA": [
@@ -7788,140 +7292,140 @@
       {
         "ticker": "NET",
         "name": "Cloudflare, Inc.",
-        "weight": 7.02,
-        "shares": 609440
-      },
-      {
-        "ticker": "ZS",
-        "name": "Zscaler, Inc.",
-        "weight": 6.82,
-        "shares": 730767
+        "weight": 7.07,
+        "shares": 608910
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto Networks, Inc.",
-        "weight": 6.74,
-        "shares": 473192
+        "weight": 6.67,
+        "shares": 472782
       },
       {
-        "ticker": "OKTA",
-        "name": "Okta, Inc.",
-        "weight": 6.24,
-        "shares": 871183
+        "ticker": "ZS",
+        "name": "Zscaler, Inc.",
+        "weight": 6.55,
+        "shares": 730132
       },
       {
         "ticker": "FTNT",
         "name": "Fortinet, Inc.",
-        "weight": 6.18,
-        "shares": 1216781
+        "weight": 6.55,
+        "shares": 1215721
+      },
+      {
+        "ticker": "OKTA",
+        "name": "Okta, Inc.",
+        "weight": 6.01,
+        "shares": 870423
       },
       {
         "ticker": "CRWD",
         "name": "CrowdStrike Holdings, Inc.",
-        "weight": 5.74,
-        "shares": 685742
+        "weight": 5.53,
+        "shares": 685147
       },
       {
         "ticker": "NTSK",
         "name": "Netskope, Inc.",
-        "weight": 5.57,
-        "shares": 4879027
-      },
-      {
-        "ticker": "SAIL",
-        "name": "SailPoint, Inc.",
-        "weight": 5.15,
-        "shares": 6079217
-      },
-      {
-        "ticker": "AKAM",
-        "name": "Akamai Technologies, Inc.",
-        "weight": 4.49,
-        "shares": 1436047
-      },
-      {
-        "ticker": "FFIV",
-        "name": "F5, Inc.",
-        "weight": 4.33,
-        "shares": 358153
+        "weight": 5.44,
+        "shares": 4874777
       },
       {
         "ticker": "S",
         "name": "SentinelOne, Inc.",
-        "weight": 4.28,
-        "shares": 5219075
+        "weight": 5.03,
+        "shares": 5214530
       },
       {
-        "ticker": "QLYS",
-        "name": "Qualys, Inc.",
-        "weight": 4.21,
-        "shares": 560463
+        "ticker": "SAIL",
+        "name": "SailPoint, Inc.",
+        "weight": 4.82,
+        "shares": 6073922
+      },
+      {
+        "ticker": "AKAM",
+        "name": "Akamai Technologies, Inc.",
+        "weight": 4.72,
+        "shares": 1434797
+      },
+      {
+        "ticker": "FFIV",
+        "name": "F5, Inc.",
+        "weight": 4.28,
+        "shares": 357843
       },
       {
         "ticker": "CHKP",
         "name": "Check Point Software Technologies Ltd.",
-        "weight": 4.1,
-        "shares": 754040
+        "weight": 4.14,
+        "shares": 753385
+      },
+      {
+        "ticker": "QLYS",
+        "name": "Qualys, Inc.",
+        "weight": 4.13,
+        "shares": 559973
       },
       {
         "ticker": "RBRK",
         "name": "Rubrik, Inc.",
-        "weight": 3.87,
-        "shares": 1057103
+        "weight": 3.91,
+        "shares": 1056183
       },
       {
         "ticker": "CVLT",
         "name": "Commvault Systems, Inc.",
-        "weight": 3.81,
-        "shares": 708727
+        "weight": 3.86,
+        "shares": 708112
       },
       {
         "ticker": "GEN",
         "name": "Gen Digital Inc.",
-        "weight": 3.53,
-        "shares": 3653055
+        "weight": 3.56,
+        "shares": 3649875
       },
       {
         "ticker": "TENB",
         "name": "Tenable Holdings, Inc.",
-        "weight": 3.47,
-        "shares": 2011175
+        "weight": 3.41,
+        "shares": 2009425
       },
       {
         "ticker": "VRNS",
         "name": "Varonis Systems, Inc.",
-        "weight": 3.25,
-        "shares": 2105976
+        "weight": 3.17,
+        "shares": 2104141
       },
       {
         "ticker": "ATEN",
         "name": "A10 Networks, Inc.",
-        "weight": 1.4,
-        "shares": 1326117
+        "weight": 1.41,
+        "shares": 1324962
       },
       {
         "ticker": "RDWR",
         "name": "Radware Ltd.",
-        "weight": 0.99,
-        "shares": 790937
+        "weight": 1.02,
+        "shares": 790247
       },
       {
         "ticker": "RPD",
         "name": "Rapid7, Inc.",
         "weight": 0.69,
-        "shares": 1227385
+        "shares": 1226315
       },
       {
         "ticker": "OSPN",
         "name": "OneSpan Inc.",
-        "weight": 0.51,
-        "shares": 671705
+        "weight": 0.52,
+        "shares": 671120
       },
       {
-        "ticker": "ARQQ",
-        "name": "Arqit Quantum Inc.",
-        "weight": 0.49,
-        "shares": 605698
+        "ticker": "MITK",
+        "name": "Mitek Systems, Inc.",
+        "weight": 0.47,
+        "shares": 820678
       }
     ],
     "IHAK": [
@@ -8328,130 +7832,118 @@
     ],
     "WTAI": [
       {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "weight": 5.68,
-        "shares": 206453
+        "ticker": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "weight": 5.24,
+        "shares": 111833
       },
       {
-        "ticker": "META",
-        "name": "Meta Platforms, Inc.",
-        "weight": 5.17,
-        "shares": 45461
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "weight": 5.02,
+        "shares": 208849
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufacturing Company Limited",
-        "weight": 5.1,
-        "shares": 76785
-      },
-      {
-        "ticker": "AMZN",
-        "name": "Amazon.com, Inc.",
-        "weight": 5.09,
-        "shares": 110549
-      },
-      {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc.",
-        "weight": 4.38,
-        "shares": 73020
-      },
-      {
-        "ticker": "MSFT",
-        "name": "Microsoft Corporation",
-        "weight": 4.01,
-        "shares": 48054
+        "weight": 4.86,
+        "shares": 77677
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto Networks, Inc.",
-        "weight": 3.73,
-        "shares": 53404
+        "weight": 4.52,
+        "shares": 54024
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "weight": 4.21,
+        "shares": 73868
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "weight": 4.09,
+        "shares": 48610
       },
       {
         "ticker": "MU",
         "name": "Micron Technology, Inc.",
-        "weight": 3.58,
-        "shares": 27869
+        "weight": 3.51,
+        "shares": 28193
       },
       {
         "ticker": "BE",
         "name": "Bloom Energy Corporation",
-        "weight": 3.31,
-        "shares": 82894
-      },
-      {
-        "ticker": "ORCL",
-        "name": "Oracle Corporation",
-        "weight": 3.22,
-        "shares": 167897
+        "weight": 3.01,
+        "shares": 83858
       },
       {
         "ticker": "SPCX",
         "name": "Space Exploration Technologies Corp.",
-        "weight": 3.04,
-        "shares": 126121
+        "weight": 3,
+        "shares": 127585
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "weight": 2.96,
+        "shares": 169845
       },
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices, Inc.",
-        "weight": 2.82,
-        "shares": 34681
+        "weight": 2.76,
+        "shares": 35085
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "weight": 2.66,
-        "shares": 50567
-      },
-      {
-        "ticker": "ASML",
-        "name": "ASML Holding N.V.",
-        "weight": 2.4,
-        "shares": 10274
-      },
-      {
-        "ticker": "LRCX",
-        "name": "Lam Research Corporation",
-        "weight": 2.38,
-        "shares": 65413
+        "weight": 2.7,
+        "shares": 51155
       },
       {
         "ticker": "ANT",
         "name": "Anthropic, PBC",
-        "weight": 2.36,
-        "shares": 121192
+        "weight": 2.61,
+        "shares": 122600
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "weight": 2.55,
+        "shares": 10394
       },
       {
         "ticker": "LITE",
         "name": "Lumentum Holdings Inc.",
-        "weight": 2.34,
-        "shares": 22946
+        "weight": 2.36,
+        "shares": 23214
       },
       {
         "ticker": "COHR",
         "name": "Coherent Corp.",
-        "weight": 2.32,
-        "shares": 49789
+        "weight": 2.21,
+        "shares": 50365
       },
       {
         "ticker": "SNOW",
         "name": "Snowflake Inc.",
         "weight": 2.1,
-        "shares": 39966
+        "shares": 40430
       },
       {
-        "ticker": "VRT",
-        "name": "Vertiv Holdings Co",
-        "weight": 2.03,
-        "shares": 57164
+        "ticker": "NET",
+        "name": "Cloudflare, Inc.",
+        "weight": 2.1,
+        "shares": 31523
       },
       {
         "ticker": "AMAT",
         "name": "Applied Materials, Inc.",
-        "weight": 1.96,
-        "shares": 32289
+        "weight": 1.87,
+        "shares": 32665
       }
     ],
     "LRNZ": [
@@ -10022,142 +9514,130 @@
     ],
     "WCBR": [
       {
-        "ticker": "ZS",
-        "name": "Zscaler, Inc.",
-        "weight": 7.59,
-        "shares": 79379
-      },
-      {
         "ticker": "NTSK",
         "name": "Netskope, Inc.",
-        "weight": 6.79,
-        "shares": 645556
+        "weight": 7.98,
+        "shares": 716094
+      },
+      {
+        "ticker": "ZS",
+        "name": "Zscaler, Inc.",
+        "weight": 7.68,
+        "shares": 87970
       },
       {
         "ticker": "S",
         "name": "SentinelOne, Inc.",
-        "weight": 6.22,
-        "shares": 654500
+        "weight": 7.45,
+        "shares": 725974
       },
       {
         "ticker": "TENB",
         "name": "Tenable Holdings, Inc.",
-        "weight": 5.46,
-        "shares": 304180
+        "weight": 5.83,
+        "shares": 337597
       },
       {
         "ticker": "CRWD",
         "name": "CrowdStrike Holdings, Inc.",
-        "weight": 5.37,
-        "shares": 62123
-      },
-      {
-        "ticker": "SAIL",
-        "name": "SailPoint, Inc.",
-        "weight": 4.86,
-        "shares": 553296
-      },
-      {
-        "ticker": "RBRK",
-        "name": "Rubrik, Inc.",
-        "weight": 4.7,
-        "shares": 109695
+        "weight": 5.39,
+        "shares": 68848
       },
       {
         "ticker": "CHKP",
         "name": "Check Point Software Technologies Ltd.",
-        "weight": 4.63,
-        "shares": 74603
-      },
-      {
-        "ticker": "OKTA",
-        "name": "Okta, Inc.",
-        "weight": 4.53,
-        "shares": 57000
-      },
-      {
-        "ticker": "RPD",
-        "name": "Rapid7, Inc.",
-        "weight": 4.41,
-        "shares": 694592
+        "weight": 4.7,
+        "shares": 82851
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto Networks, Inc.",
-        "weight": 4.26,
-        "shares": 28735
+        "weight": 4.63,
+        "shares": 31950
       },
       {
-        "ticker": "VRNS",
-        "name": "Varonis Systems, Inc.",
-        "weight": 3.9,
-        "shares": 214085
+        "ticker": "SAIL",
+        "name": "SailPoint, Inc.",
+        "weight": 4.6,
+        "shares": 612981
+      },
+      {
+        "ticker": "RPD",
+        "name": "Rapid7, Inc.",
+        "weight": 4.3,
+        "shares": 772342
+      },
+      {
+        "ticker": "RBRK",
+        "name": "Rubrik, Inc.",
+        "weight": 4.28,
+        "shares": 121626
+      },
+      {
+        "ticker": "OKTA",
+        "name": "Okta, Inc.",
+        "weight": 4.2,
+        "shares": 63198
       },
       {
         "ticker": "NET",
         "name": "Cloudflare, Inc.",
-        "weight": 3.82,
-        "shares": 31355
+        "weight": 4.01,
+        "shares": 34753
       },
       {
         "ticker": "QLYS",
         "name": "Qualys, Inc.",
-        "weight": 3.5,
-        "shares": 45259
-      },
-      {
-        "ticker": "CVLT",
-        "name": "Commvault Systems, Inc.",
-        "weight": 3.36,
-        "shares": 55507
-      },
-      {
-        "ticker": "NTAP",
-        "name": "NetApp, Inc.",
-        "weight": 3.3,
-        "shares": 53143
+        "weight": 3.72,
+        "shares": 50194
       },
       {
         "ticker": "FTNT",
         "name": "Fortinet, Inc.",
-        "weight": 3.26,
-        "shares": 61434
+        "weight": 3.65,
+        "shares": 68067
+      },
+      {
+        "ticker": "CVLT",
+        "name": "Commvault Systems, Inc.",
+        "weight": 3.42,
+        "shares": 61637
+      },
+      {
+        "ticker": "NTAP",
+        "name": "NetApp, Inc.",
+        "weight": 3.24,
+        "shares": 58908
       },
       {
         "ticker": "DDOG",
         "name": "Datadog, Inc.",
-        "weight": 2.76,
-        "shares": 44033
-      },
-      {
-        "ticker": "ESTC",
-        "name": "Elastic N.V.",
-        "weight": 2.73,
-        "shares": 87421
+        "weight": 2.72,
+        "shares": 48785
       },
       {
         "ticker": "AKAM",
         "name": "Akamai Technologies, Inc.",
-        "weight": 2.36,
-        "shares": 68326
+        "weight": 2.59,
+        "shares": 75702
       },
       {
         "ticker": "FFIV",
         "name": "F5, Inc.",
-        "weight": 2.22,
-        "shares": 18379
+        "weight": 2.57,
+        "shares": 20340
+      },
+      {
+        "ticker": "ESTC",
+        "name": "Elastic N.V.",
+        "weight": 2.46,
+        "shares": 97149
       },
       {
         "ticker": "FSLY",
         "name": "Fastly, Inc.",
-        "weight": 2.1,
-        "shares": 322005
-      },
-      {
-        "ticker": "OSPN",
-        "name": "OneSpan Inc.",
-        "weight": 2.08,
-        "shares": 236204
+        "weight": 2.15,
+        "shares": 357107
       }
     ],
     "ELFY": [
@@ -10736,32 +10216,26 @@
       {
         "ticker": "MU",
         "name": "Micron Technology, Inc.",
-        "weight": 7.8,
+        "weight": 7.46,
         "shares": 185711
       },
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices, Inc.",
-        "weight": 5.54,
+        "weight": 5.4,
         "shares": 212539
       },
       {
         "ticker": "CRWD",
         "name": "CrowdStrike Holdings, Inc.",
-        "weight": 5.48,
+        "weight": 5.16,
         "shares": 354826
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology, Inc.",
-        "weight": 4.65,
+        "weight": 4.61,
         "shares": 530557
-      },
-      {
-        "ticker": "TXN",
-        "name": "Texas Instruments Incorporated",
-        "weight": 4.07,
-        "shares": 249690
       },
       {
         "ticker": "ANET",
@@ -10770,125 +10244,125 @@
         "shares": 359025
       },
       {
+        "ticker": "TXN",
+        "name": "Texas Instruments Incorporated",
+        "weight": 4.06,
+        "shares": 249690
+      },
+      {
         "ticker": "INTC",
         "name": "Intel Corporation",
-        "weight": 4,
+        "weight": 3.91,
         "shares": 1184603
       },
       {
         "ticker": "CSCO",
         "name": "Cisco Systems, Inc.",
-        "weight": 3.64,
+        "weight": 3.77,
         "shares": 575803
       },
       {
         "ticker": "AAPL",
         "name": "Apple Inc.",
-        "weight": 3.21,
+        "weight": 3.33,
         "shares": 160932
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "weight": 3.28,
+        "shares": 41456
       },
       {
         "ticker": "AMAT",
         "name": "Applied Materials, Inc.",
-        "weight": 3.21,
+        "weight": 3.2,
         "shares": 172825
+      },
+      {
+        "ticker": "LRCX",
+        "name": "Lam Research Corporation",
+        "weight": 3.15,
+        "shares": 279047
       },
       {
         "ticker": "APH",
         "name": "Amphenol Corporation",
-        "weight": 3.18,
+        "weight": 3.13,
         "shares": 693150
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufacturing Company Limited",
-        "weight": 3.17,
+        "weight": 3.1,
         "shares": 153384
-      },
-      {
-        "ticker": "ASML",
-        "name": "ASML Holding N.V.",
-        "weight": 3.17,
-        "shares": 41456
-      },
-      {
-        "ticker": "LRCX",
-        "name": "Lam Research Corporation",
-        "weight": 3.17,
-        "shares": 279047
       },
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "weight": 2.91,
+        "weight": 3,
         "shares": 198035
       },
       {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
-        "weight": 2.51,
+        "weight": 2.68,
         "shares": 69521
       },
       {
         "ticker": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "weight": 2.51,
+        "weight": 2.57,
         "shares": 243985
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "weight": 2.43,
+        "weight": 2.54,
         "shares": 93603
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "weight": 2.39,
+        "weight": 2.47,
         "shares": 144838
       },
       {
         "ticker": "QCOM",
         "name": "QUALCOMM Incorporated",
-        "weight": 2.35,
+        "weight": 2.32,
         "shares": 251179
-      },
-      {
-        "ticker": "TSLA",
-        "name": "Tesla, Inc.",
-        "weight": 2.31,
-        "shares": 97587
-      },
-      {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc.",
-        "weight": 2.28,
-        "shares": 124435
       },
       {
         "ticker": "IBM",
         "name": "International Business Machines Corporation",
-        "weight": 2.26,
+        "weight": 2.3,
         "shares": 144860
       },
       {
-        "ticker": "SHOP",
-        "name": "Shopify Inc.",
-        "weight": 2.23,
-        "shares": 272749
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "weight": 2.29,
+        "shares": 124435
       },
       {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "weight": 2.05,
-        "shares": 255875
+        "ticker": "TSLA",
+        "name": "Tesla, Inc.",
+        "weight": 2.13,
+        "shares": 97587
+      },
+      {
+        "ticker": "UBER",
+        "name": "Uber Technologies, Inc.",
+        "weight": 1.99,
+        "shares": 526280
       }
     ],
     "TEK": [
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "weight": 7.3,
+        "weight": 7.29,
         "shares": 6150
       },
       {
@@ -10948,7 +10422,7 @@
       {
         "ticker": "CRWD",
         "name": "CrowdStrike Holdings, Inc.",
-        "weight": 3.08,
+        "weight": 3.07,
         "shares": 4364
       },
       {
@@ -11004,6 +10478,12 @@
         "name": "Western Digital Corporation",
         "weight": 1.24,
         "shares": 1487
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum Holdings Inc.",
+        "weight": 1.04,
+        "shares": 683
       }
     ],
     "FTEC": [
@@ -14471,152 +13951,152 @@
       {
         "ticker": "NTSK",
         "name": "Netskope, Inc.",
-        "weight": 3,
-        "shares": 308075
-      },
-      {
-        "ticker": "OKTA",
-        "name": "Okta, Inc.",
-        "weight": 2.43,
-        "shares": 33080
-      },
-      {
-        "ticker": "BRZE",
-        "name": "Braze, Inc.",
-        "weight": 2.28,
-        "shares": 143923
-      },
-      {
-        "ticker": "ZS",
-        "name": "Zscaler, Inc.",
-        "weight": 2.18,
-        "shares": 24597
+        "weight": 3.59,
+        "shares": 305891
       },
       {
         "ticker": "TENB",
         "name": "Tenable Holdings, Inc.",
-        "weight": 2.16,
-        "shares": 130019
+        "weight": 2.35,
+        "shares": 129097
       },
       {
-        "ticker": "AVPT",
-        "name": "AvePoint, Inc.",
-        "weight": 2.01,
-        "shares": 334309
-      },
-      {
-        "ticker": "KVYO",
-        "name": "Klaviyo, Inc.",
-        "weight": 1.99,
-        "shares": 243863
-      },
-      {
-        "ticker": "BILL",
-        "name": "BILL Holdings, Inc.",
-        "weight": 1.97,
-        "shares": 93485
-      },
-      {
-        "ticker": "SAIL",
-        "name": "SailPoint, Inc.",
-        "weight": 1.95,
-        "shares": 239813
-      },
-      {
-        "ticker": "FROG",
-        "name": "JFrog Ltd.",
-        "weight": 1.93,
-        "shares": 48519
-      },
-      {
-        "ticker": "DOCU",
-        "name": "DocuSign, Inc.",
-        "weight": 1.9,
-        "shares": 72098
-      },
-      {
-        "ticker": "CRWD",
-        "name": "CrowdStrike Holdings, Inc.",
-        "weight": 1.86,
-        "shares": 23284
+        "ticker": "OKTA",
+        "name": "Okta, Inc.",
+        "weight": 2.3,
+        "shares": 32846
       },
       {
         "ticker": "S",
         "name": "SentinelOne, Inc.",
-        "weight": 1.86,
-        "shares": 210953
+        "weight": 2.27,
+        "shares": 209457
       },
       {
-        "ticker": "PCOR",
-        "name": "Procore Technologies, Inc.",
-        "weight": 1.81,
-        "shares": 70404
+        "ticker": "ZS",
+        "name": "Zscaler, Inc.",
+        "weight": 2.25,
+        "shares": 24423
       },
       {
-        "ticker": "ZETA",
-        "name": "Zeta Global Holdings Corp.",
-        "weight": 1.8,
-        "shares": 153776
+        "ticker": "BRZE",
+        "name": "Braze, Inc.",
+        "weight": 2.24,
+        "shares": 142903
       },
       {
-        "ticker": "RBRK",
-        "name": "Rubrik, Inc.",
-        "weight": 1.77,
-        "shares": 44664
-      },
-      {
-        "ticker": "PCTY",
-        "name": "Paylocity Holding Corporation",
-        "weight": 1.77,
-        "shares": 29156
+        "ticker": "DOCU",
+        "name": "DocuSign, Inc.",
+        "weight": 2.11,
+        "shares": 71586
       },
       {
         "ticker": "PD",
         "name": "PagerDuty, Inc.",
-        "weight": 1.77,
-        "shares": 362817
+        "weight": 2.04,
+        "shares": 359616
       },
       {
-        "ticker": "QLYS",
-        "name": "Qualys, Inc.",
-        "weight": 1.76,
-        "shares": 24564
-      },
-      {
-        "ticker": "NET",
-        "name": "Cloudflare, Inc.",
-        "weight": 1.72,
-        "shares": 15250
-      },
-      {
-        "ticker": "PANW",
-        "name": "Palo Alto Networks, Inc.",
-        "weight": 1.72,
-        "shares": 12494
+        "ticker": "AVPT",
+        "name": "AvePoint, Inc.",
+        "weight": 2.02,
+        "shares": 331943
       },
       {
         "ticker": "GTLB",
         "name": "GitLab Inc.",
-        "weight": 1.69,
-        "shares": 107281
+        "weight": 1.92,
+        "shares": 106521
+      },
+      {
+        "ticker": "BILL",
+        "name": "BILL Holdings, Inc.",
+        "weight": 1.92,
+        "shares": 92642
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike Holdings, Inc.",
+        "weight": 1.91,
+        "shares": 23118
+      },
+      {
+        "ticker": "QLYS",
+        "name": "Qualys, Inc.",
+        "weight": 1.9,
+        "shares": 24390
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks, Inc.",
+        "weight": 1.9,
+        "shares": 12406
+      },
+      {
+        "ticker": "SAIL",
+        "name": "SailPoint, Inc.",
+        "weight": 1.88,
+        "shares": 238113
+      },
+      {
+        "ticker": "PCOR",
+        "name": "Procore Technologies, Inc.",
+        "weight": 1.86,
+        "shares": 69904
+      },
+      {
+        "ticker": "KVYO",
+        "name": "Klaviyo, Inc.",
+        "weight": 1.84,
+        "shares": 242133
+      },
+      {
+        "ticker": "NET",
+        "name": "Cloudflare, Inc.",
+        "weight": 1.84,
+        "shares": 15142
+      },
+      {
+        "ticker": "PCTY",
+        "name": "Paylocity Holding Corporation",
+        "weight": 1.81,
+        "shares": 28950
+      },
+      {
+        "ticker": "FROG",
+        "name": "JFrog Ltd.",
+        "weight": 1.8,
+        "shares": 48175
+      },
+      {
+        "ticker": "ZETA",
+        "name": "Zeta Global Holdings Corp.",
+        "weight": 1.72,
+        "shares": 152686
       },
       {
         "ticker": "INTA",
         "name": "Intapp, Inc.",
-        "weight": 1.67,
-        "shares": 108108
+        "weight": 1.72,
+        "shares": 107342
       },
       {
-        "ticker": "WAY",
-        "name": "Waystar Holding Corp.",
+        "ticker": "VEEV",
+        "name": "Veeva Systems Inc.",
+        "weight": 1.69,
+        "shares": 17904
+      },
+      {
+        "ticker": "PAYC",
+        "name": "Paycom Software, Inc.",
+        "weight": 1.68,
+        "shares": 19378
+      },
+      {
+        "ticker": "RNG",
+        "name": "RingCentral, Inc.",
         "weight": 1.66,
-        "shares": 178727
-      },
-      {
-        "ticker": "CLBT",
-        "name": "Cellebrite DI Ltd.",
-        "weight": 1.64,
-        "shares": 404526
+        "shares": 66229
       }
     ],
     "GTEK": [
@@ -14685,6 +14165,214 @@
         "name": "DoorDash, Inc.",
         "weight": 2.03,
         "shares": 25491
+      }
+    ],
+    "AIS": [
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "weight": 7.09,
+        "shares": 67689
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "weight": 5.53,
+        "shares": 81984
+      },
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "weight": 4.12,
+        "shares": 79595
+      },
+      {
+        "ticker": "SMTC",
+        "name": "Semtech Corporation",
+        "weight": 3.77,
+        "shares": 241532
+      },
+      {
+        "ticker": "MRVL",
+        "name": "Marvell Technology, Inc.",
+        "weight": 3.49,
+        "shares": 156909
+      },
+      {
+        "ticker": "VRT",
+        "name": "Vertiv Holdings Co",
+        "weight": 3.48,
+        "shares": 123203
+      },
+      {
+        "ticker": "ANET",
+        "name": "Arista Networks, Inc.",
+        "weight": 2.59,
+        "shares": 93527
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corporation",
+        "weight": 2.55,
+        "shares": 294090
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V.",
+        "weight": 2.38,
+        "shares": 12620
+      },
+      {
+        "ticker": "GEV",
+        "name": "GE Vernova Inc.",
+        "weight": 2.32,
+        "shares": 20082
+      },
+      {
+        "ticker": "SIMO",
+        "name": "Silicon Motion Technology Corporation",
+        "weight": 2.32,
+        "shares": 100423
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp.",
+        "weight": 2.28,
+        "shares": 61486
+      },
+      {
+        "ticker": "STX",
+        "name": "Seagate Technology Holdings plc",
+        "weight": 2.18,
+        "shares": 27236
+      },
+      {
+        "ticker": "GLW",
+        "name": "Corning Incorporated",
+        "weight": 2.08,
+        "shares": 126655
+      },
+      {
+        "ticker": "VICR",
+        "name": "Vicor Corporation",
+        "weight": 1.84,
+        "shares": 85296
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "weight": 1.81,
+        "shares": 87220
+      },
+      {
+        "ticker": "TSEM",
+        "name": "Tower Semiconductor Ltd.",
+        "weight": 1.75,
+        "shares": 88608
+      },
+      {
+        "ticker": "ALAB",
+        "name": "Astera Labs, Inc.",
+        "weight": 1.66,
+        "shares": 55632
+      }
+    ],
+    "POW": [
+      {
+        "ticker": "PWR",
+        "name": "Quanta Services, Inc.",
+        "weight": 6.21,
+        "shares": 5644
+      },
+      {
+        "ticker": "ETN",
+        "name": "Eaton Corporation plc",
+        "weight": 4.52,
+        "shares": 7854
+      },
+      {
+        "ticker": "POWL",
+        "name": "Powell Industries, Inc.",
+        "weight": 3.98,
+        "shares": 13433
+      },
+      {
+        "ticker": "BELFB",
+        "name": "Bel Fuse Inc.",
+        "weight": 3.69,
+        "shares": 9754
+      },
+      {
+        "ticker": "NVT",
+        "name": "nVent Electric plc",
+        "weight": 3.48,
+        "shares": 18195
+      },
+      {
+        "ticker": "GEV",
+        "name": "GE Vernova Inc.",
+        "weight": 3.35,
+        "shares": 2466
+      },
+      {
+        "ticker": "HUBB",
+        "name": "Hubbell Incorporated",
+        "weight": 3.32,
+        "shares": 4508
+      },
+      {
+        "ticker": "AEP",
+        "name": "American Electric Power Company, Inc.",
+        "weight": 3.31,
+        "shares": 15695
+      },
+      {
+        "ticker": "BE",
+        "name": "Bloom Energy Corporation",
+        "weight": 3.02,
+        "shares": 8221
+      },
+      {
+        "ticker": "XEL",
+        "name": "Xcel Energy Inc.",
+        "weight": 2.73,
+        "shares": 20466
+      },
+      {
+        "ticker": "NEE",
+        "name": "NextEra Energy, Inc.",
+        "weight": 2.63,
+        "shares": 18640
+      },
+      {
+        "ticker": "TLN",
+        "name": "Talen Energy Corporation",
+        "weight": 2.18,
+        "shares": 3386
+      },
+      {
+        "ticker": "APH",
+        "name": "Amphenol Corporation",
+        "weight": 1.93,
+        "shares": 14511
+      },
+      {
+        "ticker": "FPS",
+        "name": "Forgent Power Solutions, Inc.",
+        "weight": 1.92,
+        "shares": 49401
+      },
+      {
+        "ticker": "AEIS",
+        "name": "Advanced Energy Industries, Inc.",
+        "weight": 1.82,
+        "shares": 4772
+      },
+      {
+        "ticker": "CEG",
+        "name": "Constellation Energy Corporation",
+        "weight": 1.62,
+        "shares": 3812
       }
     ],
     "SPMO": [
@@ -14989,89 +14677,89 @@
       {
         "ticker": "META",
         "name": "Meta Platforms Inc",
-        "weight": 9.84
-      },
-      {
-        "ticker": "AMD",
-        "name": "Advanced Micro Devices Inc",
-        "weight": 9.08
+        "weight": 10.55
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc",
-        "weight": 8.69
-      },
-      {
-        "ticker": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 7.54
-      },
-      {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corp",
-        "weight": 6.45
-      },
-      {
-        "ticker": "INTC",
-        "name": "Intel Corp",
-        "weight": 3.32
-      },
-      {
-        "ticker": "ISRG",
-        "name": "Intuitive Surgical Inc",
-        "weight": 2.98
-      },
-      {
-        "ticker": "QCOM",
-        "name": "QUALCOMM Inc",
-        "weight": 2.67
-      }
-    ],
-    "PSI": [
-      {
-        "ticker": "MU",
-        "name": "Micron Technology Inc",
-        "weight": 5.15
-      },
-      {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc",
-        "weight": 5.07
-      },
-      {
-        "ticker": "KLAC",
-        "name": "KLA Corp",
-        "weight": 5
+        "weight": 9.05
       },
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices Inc",
-        "weight": 4.98
+        "weight": 8.9
       },
       {
-        "ticker": "TXN",
-        "name": "Texas Instruments Inc",
-        "weight": 4.85
-      },
-      {
-        "ticker": "LRCX",
-        "name": "Lam Research Corp",
-        "weight": 4.7
-      },
-      {
-        "ticker": "ADI",
-        "name": "Analog Devices Inc",
-        "weight": 4.63
+        "ticker": "MU",
+        "name": "Micron Technology Inc",
+        "weight": 7.25
       },
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corp",
-        "weight": 4.22
+        "weight": 6.28
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel Corp",
+        "weight": 3.26
+      },
+      {
+        "ticker": "ISRG",
+        "name": "Intuitive Surgical Inc",
+        "weight": 3.05
+      },
+      {
+        "ticker": "QCOM",
+        "name": "QUALCOMM Inc",
+        "weight": 2.65
+      }
+    ],
+    "PSI": [
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc",
+        "weight": 5.17
+      },
+      {
+        "ticker": "KLAC",
+        "name": "KLA Corp",
+        "weight": 5.02
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology Inc",
+        "weight": 5.01
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices Inc",
+        "weight": 4.94
+      },
+      {
+        "ticker": "TXN",
+        "name": "Texas Instruments Inc",
+        "weight": 4.92
+      },
+      {
+        "ticker": "LRCX",
+        "name": "Lam Research Corp",
+        "weight": 4.75
+      },
+      {
+        "ticker": "ADI",
+        "name": "Analog Devices Inc",
+        "weight": 4.7
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corp",
+        "weight": 4.15
       },
       {
         "ticker": "PI",
         "name": "Impinj Inc",
-        "weight": 3.17
+        "weight": 3.19
       },
       {
         "ticker": "ENTG",
@@ -15083,158 +14771,158 @@
       {
         "ticker": "S",
         "name": "SentinelOne Inc",
-        "weight": 4.42
+        "weight": 4.6
       },
       {
         "ticker": "PANW",
         "name": "Palo Alto Networks Inc",
-        "weight": 4.42
-      },
-      {
-        "ticker": "CRWD",
-        "name": "Crowdstrike Holdings Inc",
-        "weight": 4.04
+        "weight": 4.44
       },
       {
         "ticker": "GTLB",
         "name": "Gitlab Inc",
-        "weight": 3.91
+        "weight": 4.03
+      },
+      {
+        "ticker": "CRWD",
+        "name": "Crowdstrike Holdings Inc",
+        "weight": 3.82
       },
       {
         "ticker": "ZETA",
         "name": "Zeta Global Holdings Corp",
-        "weight": 3.86
+        "weight": 3.75
       },
       {
         "ticker": "NET",
         "name": "Cloudflare Inc",
-        "weight": 3.74
+        "weight": 3.64
       },
       {
         "ticker": "MU",
         "name": "Micron Technology Inc",
-        "weight": 3.7
+        "weight": 3.55
       },
       {
         "ticker": "APH",
         "name": "Amphenol Corp",
-        "weight": 3.58
+        "weight": 3.54
       },
       {
         "ticker": "FTNT",
         "name": "Fortinet Inc",
-        "weight": 3.49
+        "weight": 3.4
       },
       {
-        "ticker": "IOT",
-        "name": "Samsara Inc",
-        "weight": 3.2
+        "ticker": "AMPL",
+        "name": "Amplitude Inc",
+        "weight": 3.26
       }
     ],
     "PBD": [
       {
         "ticker": "ENLT",
         "name": "Enlight Renewable Energy Ltd",
-        "weight": 1.14
-      },
-      {
-        "ticker": "BE",
-        "name": "Bloom Energy Corp",
-        "weight": 1.09
-      },
-      {
-        "ticker": "NOFR",
-        "name": "OY Nofar Energy Ltd",
-        "weight": 1.08
+        "weight": 1.12
       },
       {
         "ticker": "RGTI",
         "name": "Rigetti Computing Inc",
-        "weight": 1.08
+        "weight": 1.12
+      },
+      {
+        "ticker": "ITRI",
+        "name": "Itron Inc",
+        "weight": 1.06
       },
       {
         "ticker": "PLUG",
         "name": "Plug Power Inc",
-        "weight": 1.06
+        "weight": 1.04
+      },
+      {
+        "ticker": "ELI",
+        "name": "Elia Group SA/NV",
+        "weight": 1.04
       }
     ],
     "PBW": [
       {
         "ticker": "ARRY",
         "name": "Array Technologies Inc",
-        "weight": 2.36
-      },
-      {
-        "ticker": "MWH",
-        "name": "Solv Energy Inc",
-        "weight": 2.2
+        "weight": 2.53
       },
       {
         "ticker": "BEPC",
         "name": "Brookfield Renewable Corp",
-        "weight": 2.14
+        "weight": 2.22
       },
       {
         "ticker": "ORA",
         "name": "Ormat Technologies Inc",
-        "weight": 2.14
-      },
-      {
-        "ticker": "GEVO",
-        "name": "Gevo Inc",
-        "weight": 2.05
+        "weight": 2.18
       },
       {
         "ticker": "ITRI",
         "name": "Itron Inc",
-        "weight": 2.03
-      },
-      {
-        "ticker": "NXT",
-        "name": "Nextpower Inc",
-        "weight": 2.02
-      },
-      {
-        "ticker": "TSLA",
-        "name": "Tesla Inc",
-        "weight": 2
+        "weight": 2.08
       },
       {
         "ticker": "CDLR",
         "name": "Cadeler PLC",
-        "weight": 1.98
+        "weight": 2.06
+      },
+      {
+        "ticker": "NXT",
+        "name": "Nextpower Inc",
+        "weight": 2.04
+      },
+      {
+        "ticker": "GEVO",
+        "name": "Gevo Inc",
+        "weight": 2.04
+      },
+      {
+        "ticker": "MWH",
+        "name": "Solv Energy Inc",
+        "weight": 2.03
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla Inc",
+        "weight": 1.86
       }
     ],
     "PRN": [
       {
         "ticker": "GWW",
         "name": "WW Grainger Inc",
-        "weight": 6.03
+        "weight": 6.07
       },
       {
         "ticker": "CTAS",
         "name": "Cintas Corp",
-        "weight": 5.6
+        "weight": 5.63
       },
       {
         "ticker": "GE",
         "name": "General Electric Co",
-        "weight": 4.69
+        "weight": 4.7
       },
       {
         "ticker": "R",
         "name": "Ryder System Inc",
-        "weight": 4.44
-      },
-      {
-        "ticker": "RTX",
-        "name": "RTX Corp",
-        "weight": 4.17
+        "weight": 4.42
       },
       {
         "ticker": "PAYC",
         "name": "Paycom Software Inc",
-        "weight": 4.17
+        "weight": 4.26
+      },
+      {
+        "ticker": "RTX",
+        "name": "RTX Corp",
+        "weight": 4.18
       },
       {
         "ticker": "WAB",
@@ -15244,17 +14932,17 @@
       {
         "ticker": "PH",
         "name": "Parker-Hannifin Corp",
-        "weight": 3.77
+        "weight": 3.82
       },
       {
         "ticker": "CLH",
         "name": "Clean Harbors Inc",
-        "weight": 3.59
+        "weight": 3.58
       },
       {
         "ticker": "JCI",
         "name": "Johnson Controls International plc",
-        "weight": 3.51
+        "weight": 3.39
       }
     ]
   },
@@ -15320,14 +15008,6 @@
       "truncated": false
     },
     "AIRR": {
-      "src": "issuer",
-      "truncated": false
-    },
-    "AIS": {
-      "src": "issuer",
-      "truncated": false
-    },
-    "POW": {
       "src": "issuer",
       "truncated": false
     },
@@ -15620,6 +15300,14 @@
       "truncated": true
     },
     "GTEK": {
+      "src": "stockanalysis",
+      "truncated": true
+    },
+    "AIS": {
+      "src": "stockanalysis",
+      "truncated": true
+    },
+    "POW": {
       "src": "stockanalysis",
       "truncated": true
     },
