@@ -1,74 +1,469 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "ok",
-  "generatedAt": "2026-12-08T03:22:15.489Z",
-  "baselineFrom": "2026-12-07",
+  "generatedAt": "2026-12-09T00:30:58.122Z",
+  "baselineFrom": "2026-12-08",
   "fundsTracked": 52,
   "fundsWithShares": 50,
-  "fundsCompared": 50,
+  "fundsCompared": 48,
   "fundsStale": 0,
   "coverageFloor": 42,
   "maxDailyFlowPct": 10,
-  "fundsExcluded": [],
+  "fundsExcluded": [
+    {
+      "etf": "ALAI",
+      "flow": -14.52,
+      "moves": 10
+    },
+    {
+      "etf": "WAR",
+      "flow": -13.03,
+      "moves": 0
+    }
+  ],
   "minMoveValue": 1000000,
-  "movesConsidered": 0,
-  "movesBelowFloor": 0,
-  "notListed": [],
-  "top": [],
+  "movesConsidered": 21,
+  "movesBelowFloor": 10,
+  "notListed": [
+    {
+      "etf": "ARKK",
+      "ticker": "ARKY",
+      "name": "ARK ACTIVE AUTOCALL INC ETF",
+      "reason": "not an equity (ETF)"
+    },
+    {
+      "etf": "BILT",
+      "ticker": "RENE",
+      "name": "REN REDES ENERGETICAS NACIONAIS SA",
+      "reason": "no US listing"
+    }
+  ],
+  "top": [
+    {
+      "rank": 1,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "TWLO",
+      "name": "TWILIO CLASS A",
+      "kind": "trimmed",
+      "netShares": -169345,
+      "sharesBefore": 315360,
+      "sharesAfter": 145159,
+      "positionChangePct": -53.8,
+      "weightMoved": -0.28,
+      "weightAfter": 0.24,
+      "price": 184.47,
+      "value": -31239072
+    },
+    {
+      "rank": 2,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "GTLB",
+      "name": "GITLAB CLASS A",
+      "kind": "new",
+      "netShares": 352172,
+      "sharesBefore": 0,
+      "sharesAfter": 352172,
+      "positionChangePct": null,
+      "weightMoved": 0.17,
+      "weightAfter": 0.17,
+      "price": 57.64,
+      "value": 20299194
+    },
+    {
+      "rank": 3,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH",
+      "kind": "trimmed",
+      "netShares": -89446,
+      "sharesBefore": 1420371,
+      "sharesAfter": 1327068,
+      "positionChangePct": -6.3,
+      "weightMoved": -0.15,
+      "weightAfter": 2.27,
+      "price": 188.97,
+      "value": -16902611
+    },
+    {
+      "rank": 4,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "kind": "trimmed",
+      "netShares": -124199,
+      "sharesBefore": 747367,
+      "sharesAfter": 625034,
+      "positionChangePct": -16.6,
+      "weightMoved": -0.53,
+      "weightAfter": 2.65,
+      "price": 129.86,
+      "value": -16128482
+    },
+    {
+      "rank": 5,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "SHOP",
+      "name": "SHOPIFY INC - CLASS A",
+      "kind": "trimmed",
+      "netShares": -93879,
+      "sharesBefore": 1223165,
+      "sharesAfter": 1126823,
+      "positionChangePct": -7.7,
+      "weightMoved": -0.26,
+      "weightAfter": 3.18,
+      "price": 150.85,
+      "value": -14161647
+    },
+    {
+      "rank": 6,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "INTC",
+      "name": "INTEL CORPORATION",
+      "kind": "trimmed",
+      "netShares": -241287,
+      "sharesBefore": 2150013,
+      "sharesAfter": 1902887,
+      "positionChangePct": -11.3,
+      "weightMoved": -0.12,
+      "weightAfter": 0.95,
+      "price": 55.35,
+      "value": -13355235
+    },
+    {
+      "rank": 7,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "GOOGL",
+      "name": "ALPHABET CLASS A",
+      "kind": "added",
+      "netShares": 43791,
+      "sharesBefore": 226249,
+      "sharesAfter": 269426,
+      "positionChangePct": 19.4,
+      "weightMoved": 0.11,
+      "weightAfter": 0.7,
+      "price": 284.55,
+      "value": 12460729
+    },
+    {
+      "rank": 8,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "META",
+      "name": "META PLATFORMS INC-CLASS A",
+      "kind": "trimmed",
+      "netShares": -12771,
+      "sharesBefore": 192100,
+      "sharesAfter": 178942,
+      "positionChangePct": -6.7,
+      "weightMoved": -0.16,
+      "weightAfter": 2.23,
+      "price": 660.62,
+      "value": -8436778
+    },
+    {
+      "rank": 9,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "kind": "added",
+      "netShares": 67447,
+      "sharesBefore": 293768,
+      "sharesAfter": 361949,
+      "positionChangePct": 22.9,
+      "weightMoved": 0.25,
+      "weightAfter": 1.36,
+      "price": 116.8,
+      "value": 7877810
+    },
+    {
+      "rank": 10,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "CRWV",
+      "name": "COREWEAVE CLASS A",
+      "kind": "trimmed",
+      "netShares": -171496,
+      "sharesBefore": 3110139,
+      "sharesAfter": 2930197,
+      "positionChangePct": -5.5,
+      "weightMoved": -0.07,
+      "weightAfter": 1.19,
+      "price": 44.87,
+      "value": -7695026
+    },
+    {
+      "rank": 11,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "kind": "added",
+      "netShares": 18358,
+      "sharesBefore": 271276,
+      "sharesAfter": 289088,
+      "positionChangePct": 6.8,
+      "weightMoved": 0.15,
+      "weightAfter": 2.38,
+      "price": 418.96,
+      "value": 7691268
+    },
+    {
+      "rank": 12,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "CRDO",
+      "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+      "kind": "added",
+      "netShares": 80402,
+      "sharesBefore": 1125030,
+      "sharesAfter": 1202377,
+      "positionChangePct": 7.2,
+      "weightMoved": 0.07,
+      "weightAfter": 1.03,
+      "price": 90.85,
+      "value": 7304522
+    },
+    {
+      "rank": 13,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "AMZN",
+      "name": "AMAZON.COM INC",
+      "kind": "added",
+      "netShares": 26687,
+      "sharesBefore": 1308968,
+      "sharesAfter": 1332100,
+      "positionChangePct": 2,
+      "weightMoved": 0.06,
+      "weightAfter": 3.05,
+      "price": 259.43,
+      "value": 6923408
+    },
+    {
+      "rank": 14,
+      "etf": "BAI",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "kind": "added",
+      "netShares": 18611,
+      "sharesBefore": 820357,
+      "sharesAfter": 836740,
+      "positionChangePct": 2.3,
+      "weightMoved": 0.05,
+      "weightAfter": 2.25,
+      "price": 298.52,
+      "value": 5555756
+    },
+    {
+      "rank": 15,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "kind": "added",
+      "netShares": 9802,
+      "sharesBefore": 125970,
+      "sharesAfter": 136087,
+      "positionChangePct": 7.8,
+      "weightMoved": 0.14,
+      "weightAfter": 2.01,
+      "price": 471.11,
+      "value": 4617820
+    },
+    {
+      "rank": 16,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "CBRS",
+      "name": "CEREBRAS SYSTEMS INC - A",
+      "kind": "added",
+      "netShares": 37260,
+      "sharesBefore": 1262875,
+      "sharesAfter": 1297592,
+      "positionChangePct": 3,
+      "weightMoved": 0.07,
+      "weightAfter": 2.45,
+      "price": 96.19,
+      "value": 3584039
+    },
+    {
+      "rank": 17,
+      "etf": "ARKK",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "CRWV",
+      "name": "COREWEAVE INC-CL A",
+      "kind": "added",
+      "netShares": 79424,
+      "sharesBefore": 2720472,
+      "sharesAfter": 2794418,
+      "positionChangePct": 2.9,
+      "weightMoved": 0.07,
+      "weightAfter": 2.42,
+      "price": 44.87,
+      "value": 3563755
+    },
+    {
+      "rank": 18,
+      "etf": "SPRX",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "CRDO",
+      "name": "Credo Technology Group Holding Ltd",
+      "kind": "trimmed",
+      "netShares": -20000,
+      "sharesBefore": 53346,
+      "sharesAfter": 33346,
+      "positionChangePct": -37.5,
+      "weightMoved": -1.25,
+      "weightAfter": 2.08,
+      "price": 90.85,
+      "value": -1817000
+    },
+    {
+      "rank": 19,
+      "etf": "SPRX",
+      "themes": [
+        "AI & ML"
+      ],
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "kind": "trimmed",
+      "netShares": -8300,
+      "sharesBefore": 45133,
+      "sharesAfter": 36833,
+      "positionChangePct": -18.4,
+      "weightMoved": -0.99,
+      "weightAfter": 4.41,
+      "price": 188.97,
+      "value": -1568451
+    },
+    {
+      "rank": 20,
+      "etf": "FDTX",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "NET",
+      "name": "Cloudflare, Inc.",
+      "kind": "added",
+      "netShares": 3907,
+      "sharesBefore": 23062,
+      "sharesAfter": 25062,
+      "positionChangePct": 18.5,
+      "weightMoved": 0.58,
+      "weightAfter": 3.71,
+      "price": 376,
+      "value": 1469032
+    }
+  ],
   "consensus": {
     "buys": [],
-    "sells": []
+    "sells": [
+      {
+        "ticker": "LRCX",
+        "name": "LAM RESEARCH",
+        "funds": [
+          "BAI",
+          "SPRX"
+        ],
+        "value": -18471062
+      }
+    ]
   },
   "flows": {
     "AIS": 0,
-    "BAI": 0,
-    "ALAI": 0,
+    "BAI": -0.27,
+    "ALAI": -14.52,
     "AIFD": 0,
     "SPRX": 0,
     "AOTG": 0,
-    "TCAI": 0,
+    "TCAI": 2.36,
     "LRNZ": 0,
     "EPAI": 0,
     "IQM": 0,
     "ANTW": 0,
     "AIHY": 0,
-    "NCLD": 0,
+    "NCLD": -0.15,
     "DISK": 0,
     "GTEK": 0,
-    "ARKK": 0,
+    "ARKK": -0.2,
     "FRWD": 0,
-    "BCTK": 0,
-    "FWD": 0,
+    "BCTK": 0.23,
+    "FWD": 0.25,
     "CBSE": 0,
     "FCUS": 0,
-    "CNEQ": 0,
+    "CNEQ": 0.88,
     "SGRT": 0,
     "TEK": 0,
     "AIUP": 0,
     "TCV": 0,
-    "LOUP": 0,
-    "MNVT": 0,
+    "LOUP": 6.25,
+    "MNVT": -1.51,
     "GRNY": 0,
     "GARY": 0,
-    "CLSE": 0,
+    "CLSE": 0.1,
     "NXTE": 0,
     "LUMA": 0,
     "EUV": 0,
     "XDAT": 0,
-    "POW": -5.59,
+    "POW": 0,
     "VOLT": 0,
-    "AIPO": 0,
+    "AIPO": 1.84,
     "RSHO": 0,
     "IDEF": 0,
     "BILT": 0,
-    "WGMI": 0,
+    "WGMI": -7.58,
     "DECO": 0,
     "TEKX": 0,
-    "WAR": 0,
+    "WAR": -13.03,
     "MEME": 0,
-    "CHAT": 0,
-    "DRAM": 0,
-    "FDTX": 0,
+    "CHAT": -0.6,
+    "DRAM": 0.22,
+    "FDTX": -8.27,
     "MARS": 0
   },
   "scope": "active",
