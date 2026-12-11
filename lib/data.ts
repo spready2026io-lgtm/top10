@@ -641,8 +641,8 @@ export const THEMES: Theme[] = ['AI & ML', 'Semiconductors', 'Broad Tech', 'Soft
 
 // Last scan timestamp — patched by build-data-ts.js after each run
 // @@GENERATED:SCAN_TIMESTAMP@@
-export const SCAN_TIMESTAMP    = '2026-12-11T08:19:38.917Z';
-export const SCAN_TIMESTAMP_NY = 'December 11, 2026 at 3:19 AM ET';
+export const SCAN_TIMESTAMP    = '2026-12-11T10:13:42.070Z';
+export const SCAN_TIMESTAMP_NY = 'December 11, 2026 at 5:13 AM ET';
 // @@END_GENERATED:SCAN_TIMESTAMP@@
 
 // Number of ETFs per theme — denominator for Coverage Score display (x/n badge)
@@ -1687,7 +1687,7 @@ export const SAMPLE_DATA: Record<Theme, Equity[]> = {
       price: 341.43, weeklyPrices: [345.87, 349.46, 354.05, 352.27, 341.43], weeklyChange: -1.28, dayChange: -3.08, sortRank: 0, periodReturns: { '1M': -2, 'YTD': 25.6, '6M': 17.1, '1Y': 22.8 },
       priceHistory: { '1D': [352.27, 350.89, 349.97, 349.05, 347.94, 348.26, 346.11, 345.91, 344.83, 344.79, 344.41, 344.33, 344.04, 342.63, 342.5, 342.82, 342.93, 342.48, 343.28, 342.96, 342.41, 341.75, 341.59, 341.43], '1W': [345.87, 349.46, 354.05, 352.27, 341.43], '1M': [348.51, 355.63, 354.88, 356.27, 352.78, 351.91, 352.45, 349.21, 342.56, 349.08, 355.58, 358.54, 354, 351.19, 350.95, 346.85, 345.87, 349.46, 354.05, 352.27, 341.43], 'YTD': [271.86, 259.96, 258.28, 275.5, 272.95, 260.81, 252.62, 258.9, 273.17, 284.18, 298.97, 315.2, 299.24, 289.36, 327.5, 340.08, 304.91, 310.34, 316.22, 338.98, 332.89, 343.46, 344.63, 354.88, 358.54, 341.43], '6M': [295.63, 298.01, 283.78, 312.66, 317.31, 326.59, 336.91, 303.42, 308.26, 305.59, 310.34, 316.85, 316.22, 332.41, 337.02, 333.02, 336.67, 342.96, 343.99, 343.83, 349.51, 355.63, 352.45, 355.58, 346.85, 341.43], '1Y': [278.03, 272.19, 273.4, 267.26, 260.25, 246.7, 255.41, 270.01, 274.62, 263.88, 272.14, 263.75, 260.83, 254.23, 251.64, 253.79, 253.5, 258.83, 266.17, 270.71, 284.18, 294.8, 298.97, 310.85, 310.26, 291.58, 299.24, 293.08, 294.38, 316.22, 333.26, 321.66, 333.43, 312.41, 305.26, 311.3, 313.45, 324.96, 326.57, 337, 335.92, 330.32, 340.42, 342, 348.22, 348.91, 349.51, 355.63, 352.45, 355.58, 346.85, 341.43] },
       velocityScore: { '1D': 0, '1W': 1.3, '1M': -4.4, '6M': null }, isNew: false,
-      marketCap: '$5.0T', pe: 39.4, revenueGrowth: 12, eps: 8.66, grossMargin: 49, dividendYield: 0.32,
+      marketCap: '$5.0T', pe: 38, revenueGrowth: 12, eps: 8.98, grossMargin: 49, dividendYield: 0.32,
       etfPresence: { PTF: false, WCLD: false, IGV: false, FDTX: 1.76, GTEK: false, ARKK: false, FRWD: false, BCTK: false, FWD: false, CBSE: false, FCUS: false, CNEQ: 4.22, SGRT: false, SPMO: 11.37, XMMO: false, QTEC: 2.86, PSCT: false, XNTK: 3.33, TEK: 7.02, FTEC: 19.6, IDGT: false, WLDR: false, AIUP: false, TCV: false, LOUP: false, MNVT: false, FFF: false, GRNY: false, GARY: false, CLSE: 2.85, IDNA: false, IPO: false, NXTE: false, LUMA: false, EUV: false },
       tonyNote: 'Apple is a selective AI holding — only 2 of 8 ETFs hold it at 3.81% average weight. Revenue up 17%, 48% gross margin, P/E of 38x — reasonable for the installed base franchise. The ETF managers treating it as an AI name are betting on on-device AI monetization through the App Store; the majority are not yet convinced, which explains the 25% coverage.',
     },
