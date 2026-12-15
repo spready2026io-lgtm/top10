@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-09T00:29:37.258Z",
-  "scanTimestampNY": "December 8, 2026 at 7:29 PM ET",
+  "scanTimestamp": "2026-12-15T06:31:32.959Z",
+  "scanTimestampNY": "December 15, 2026 at 1:31 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 40
+        "count": 18
       },
       "ARTY": {
         "ok": true,
@@ -13,7 +13,7 @@
       },
       "BAI": {
         "ok": true,
-        "count": 42
+        "count": 41
       },
       "IGPT": {
         "ok": true,
@@ -29,7 +29,7 @@
       },
       "CHAT": {
         "ok": true,
-        "count": 35
+        "count": 33
       },
       "AIFD": {
         "ok": true,
@@ -45,7 +45,7 @@
       },
       "AIVC": {
         "ok": true,
-        "count": 19
+        "count": 18
       },
       "TCAI": {
         "ok": true,
@@ -53,7 +53,7 @@
       },
       "WTAI": {
         "ok": true,
-        "count": 19
+        "count": 22
       },
       "LRNZ": {
         "ok": true,
@@ -101,7 +101,7 @@
       },
       "DRAM": {
         "ok": true,
-        "count": 7
+        "count": 8
       },
       "SMH": {
         "ok": true,
@@ -137,7 +137,7 @@
       },
       "ARKK": {
         "ok": true,
-        "count": 38
+        "count": 39
       },
       "FRWD": {
         "ok": true,
@@ -145,11 +145,11 @@
       },
       "BCTK": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "FWD": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "CBSE": {
         "ok": true,
@@ -157,11 +157,11 @@
       },
       "FCUS": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "CNEQ": {
         "ok": true,
-        "count": 28
+        "count": 27
       },
       "SGRT": {
         "ok": true,
@@ -185,11 +185,11 @@
       },
       "XNTK": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "TEK": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "FTEC": {
         "ok": true,
@@ -197,7 +197,7 @@
       },
       "IDGT": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "WLDR": {
         "ok": true,
@@ -293,7 +293,7 @@
       },
       "WCBR": {
         "ok": true,
-        "count": 21
+        "count": 22
       },
       "POW": {
         "ok": true,
@@ -305,7 +305,7 @@
       },
       "PBD": {
         "ok": true,
-        "count": 5
+        "count": 3
       },
       "PBW": {
         "ok": true,
@@ -317,11 +317,11 @@
       },
       "ELFY": {
         "ok": true,
-        "count": 21
+        "count": 20
       },
       "AIPO": {
         "ok": true,
-        "count": 23
+        "count": 24
       },
       "AIRR": {
         "ok": true,
@@ -341,7 +341,7 @@
       },
       "BILT": {
         "ok": true,
-        "count": 49
+        "count": 48
       },
       "CRAK": {
         "ok": true,
@@ -353,7 +353,7 @@
       },
       "IBAT": {
         "ok": true,
-        "count": 7
+        "count": 6
       },
       "WGMI": {
         "ok": true,
@@ -365,7 +365,7 @@
       },
       "STCE": {
         "ok": true,
-        "count": 23
+        "count": 22
       },
       "TEKX": {
         "ok": true,
@@ -389,7 +389,7 @@
       },
       "MEME": {
         "ok": true,
-        "count": 17
+        "count": 19
       },
       "RKNG": {
         "ok": false,
@@ -449,6 +449,10 @@
       {
         "url": "https://www.wisdomtree.com/-/media/us-media-files/documents/resource-library/product-documents/daily-holdings/wcld.csv",
         "error": "HTTP 404"
+      },
+      {
+        "url": "https://www.vistashares.com/csv/top-holdings/?etf=AIS",
+        "error": "HTTP 503"
       }
     ]
   },
