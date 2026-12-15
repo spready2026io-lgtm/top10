@@ -17,7 +17,6 @@
     "RSHO",
     "DISK",
     "AIRR",
-    "POW",
     "QQQA",
     "FDTX",
     "AIFD",
@@ -92,6 +91,7 @@
     "WCLD",
     "GTEK",
     "AIS",
+    "POW",
     "SPMO",
     "XMMO",
     "IGPT",
@@ -1448,12 +1448,6 @@
         "name": "KONGSBERG GRUPPEN",
         "weight": 1.6,
         "shares": 786566
-      },
-      {
-        "ticker": "AIR",
-        "name": "AIRBUS GROUP",
-        "weight": 1.53,
-        "shares": 133956
       },
       {
         "ticker": "FTNT",
@@ -4464,266 +4458,6 @@
         "name": "DXP Enterprises, Inc.",
         "weight": 0.49,
         "shares": 230182
-      }
-    ],
-    "POW": [
-      {
-        "ticker": "PWR",
-        "name": "Quanta Services Inc",
-        "weight": 6.04,
-        "shares": 5332
-      },
-      {
-        "ticker": "ETN",
-        "name": "Eaton Corp PLC",
-        "weight": 4.53,
-        "shares": 7416
-      },
-      {
-        "ticker": "PRY",
-        "name": "Prysmian SpA",
-        "weight": 4.22,
-        "shares": 19703
-      },
-      {
-        "ticker": "POWL",
-        "name": "Powell Industries Inc",
-        "weight": 3.64,
-        "shares": 12683
-      },
-      {
-        "ticker": "NVT",
-        "name": "nVent Electric PLC",
-        "weight": 3.61,
-        "shares": 17175
-      },
-      {
-        "ticker": "AEP",
-        "name": "American Electric Power Co Inc",
-        "weight": 3.5,
-        "shares": 14819
-      },
-      {
-        "ticker": "BELFB",
-        "name": "Bel Fuse Inc",
-        "weight": 3.49,
-        "shares": 9208
-      },
-      {
-        "ticker": "HUBB",
-        "name": "Hubbell Inc",
-        "weight": 3.47,
-        "shares": 4256
-      },
-      {
-        "ticker": "GEV",
-        "name": "GE Vernova Inc",
-        "weight": 3.15,
-        "shares": 2328
-      },
-      {
-        "ticker": "ENR",
-        "name": "Siemens Energy AG",
-        "weight": 3.05,
-        "shares": 11821
-      },
-      {
-        "ticker": "XEL",
-        "name": "Xcel Energy Inc",
-        "weight": 2.86,
-        "shares": 19320
-      },
-      {
-        "ticker": "NEE",
-        "name": "NextEra Energy Inc",
-        "weight": 2.72,
-        "shares": 17596
-      },
-      {
-        "ticker": "BE",
-        "name": "Bloom Energy Corp",
-        "weight": 2.64,
-        "shares": 7765
-      },
-      {
-        "ticker": "TLN",
-        "name": "Talen Energy Corp",
-        "weight": 2.27,
-        "shares": 3200
-      },
-      {
-        "ticker": "ABBNY",
-        "name": "ABB Ltd",
-        "weight": 2.02,
-        "shares": 13482
-      },
-      {
-        "ticker": "APH",
-        "name": "Amphenol Corp",
-        "weight": 1.92,
-        "shares": 13701
-      },
-      {
-        "ticker": "FPS",
-        "name": "Forgent Power Solutions Inc",
-        "weight": 1.9,
-        "shares": 46635
-      },
-      {
-        "ticker": "AEIS",
-        "name": "Advanced Energy Industries Inc",
-        "weight": 1.8,
-        "shares": 4508
-      },
-      {
-        "ticker": "ENEL",
-        "name": "Enel SpA",
-        "weight": 1.8,
-        "shares": 87628
-      },
-      {
-        "ticker": "EXC",
-        "name": "Exelon Corp",
-        "weight": 1.67,
-        "shares": 20103
-      },
-      {
-        "ticker": "VST",
-        "name": "Vistra Corp",
-        "weight": 1.65,
-        "shares": 6706
-      },
-      {
-        "ticker": "CEG",
-        "name": "Constellation Energy Corp",
-        "weight": 1.63,
-        "shares": 3602
-      },
-      {
-        "ticker": "ES",
-        "name": "Eversource Energy",
-        "weight": 1.56,
-        "shares": 11841
-      },
-      {
-        "ticker": "VICR",
-        "name": "Vicor Corp",
-        "weight": 1.29,
-        "shares": 5388
-      },
-      {
-        "ticker": "SU",
-        "name": "Schneider Electric SE",
-        "weight": 1.23,
-        "shares": 2628
-      },
-      {
-        "ticker": "LFUS",
-        "name": "Littelfuse Inc",
-        "weight": 1.22,
-        "shares": 1753
-      },
-      {
-        "ticker": "IBE",
-        "name": "Iberdrola SA",
-        "weight": 1.2,
-        "shares": 24864
-      },
-      {
-        "ticker": "MTZ",
-        "name": "MasTec Inc",
-        "weight": 1.18,
-        "shares": 3650
-      },
-      {
-        "ticker": "NXT",
-        "name": "Nextpower Inc",
-        "weight": 1.14,
-        "shares": 8160
-      },
-      {
-        "ticker": "ENGI",
-        "name": "Engie SA",
-        "weight": 1.1,
-        "shares": 20267
-      },
-      {
-        "ticker": "ENS",
-        "name": "EnerSys",
-        "weight": 0.77,
-        "shares": 3074
-      },
-      {
-        "ticker": "ENPH",
-        "name": "Enphase Energy Inc",
-        "weight": 0.61,
-        "shares": 15892
-      },
-      {
-        "ticker": "CNY",
-        "name": "CHINESE YUAN",
-        "weight": 0.59,
-        "shares": 2047180.02
-      },
-      {
-        "ticker": "EIX",
-        "name": "Edison International",
-        "weight": 0.58,
-        "shares": 4778
-      },
-      {
-        "ticker": "NRG",
-        "name": "NRG Energy Inc",
-        "weight": 0.53,
-        "shares": 2739
-      },
-      {
-        "ticker": "PCG",
-        "name": "PG&E Corp",
-        "weight": 0.48,
-        "shares": 17299
-      },
-      {
-        "ticker": "RED",
-        "name": "Redeia Corp SA",
-        "weight": 0.44,
-        "shares": 12649
-      },
-      {
-        "ticker": "TE",
-        "name": "T1 Energy Inc",
-        "weight": 0.3,
-        "shares": 153104
-      },
-      {
-        "ticker": "NOFR",
-        "name": "OY Nofar Energy Ltd",
-        "weight": 0.28,
-        "shares": 3380
-      },
-      {
-        "ticker": "SEDG",
-        "name": "SolarEdge Technologies Inc",
-        "weight": 0.28,
-        "shares": 7749
-      },
-      {
-        "ticker": "FLNC",
-        "name": "Fluence Energy Inc",
-        "weight": 0.27,
-        "shares": 28037
-      },
-      {
-        "ticker": "CHF",
-        "name": "SWISS FRANC",
-        "weight": 0.02,
-        "shares": 8140.07
-      },
-      {
-        "ticker": "CAD",
-        "name": "CANADIAN DOLLAR",
-        "weight": 0.01,
-        "shares": 4517.61
       }
     ],
     "QQQA": [
@@ -14548,6 +14282,98 @@
         "shares": 55840
       }
     ],
+    "POW": [
+      {
+        "ticker": "PWR",
+        "name": "Quanta Services, Inc.",
+        "weight": 6.06,
+        "shares": 5332
+      },
+      {
+        "ticker": "ETN",
+        "name": "Eaton Corporation plc",
+        "weight": 4.51,
+        "shares": 7416
+      },
+      {
+        "ticker": "NVT",
+        "name": "nVent Electric plc",
+        "weight": 3.56,
+        "shares": 17175
+      },
+      {
+        "ticker": "POWL",
+        "name": "Powell Industries, Inc.",
+        "weight": 3.55,
+        "shares": 12683
+      },
+      {
+        "ticker": "BELFB",
+        "name": "Bel Fuse Inc.",
+        "weight": 3.5,
+        "shares": 9208
+      },
+      {
+        "ticker": "AEP",
+        "name": "American Electric Power Company, Inc.",
+        "weight": 3.49,
+        "shares": 14819
+      },
+      {
+        "ticker": "HUBB",
+        "name": "Hubbell Incorporated",
+        "weight": 3.38,
+        "shares": 4256
+      },
+      {
+        "ticker": "GEV",
+        "name": "GE Vernova Inc.",
+        "weight": 3.06,
+        "shares": 2328
+      },
+      {
+        "ticker": "XEL",
+        "name": "Xcel Energy Inc.",
+        "weight": 2.86,
+        "shares": 19320
+      },
+      {
+        "ticker": "NEE",
+        "name": "NextEra Energy, Inc.",
+        "weight": 2.76,
+        "shares": 17596
+      },
+      {
+        "ticker": "BE",
+        "name": "Bloom Energy Corporation",
+        "weight": 2.66,
+        "shares": 7765
+      },
+      {
+        "ticker": "TLN",
+        "name": "Talen Energy Corporation",
+        "weight": 2.18,
+        "shares": 3200
+      },
+      {
+        "ticker": "APH",
+        "name": "Amphenol Corporation",
+        "weight": 1.91,
+        "shares": 13701
+      },
+      {
+        "ticker": "FPS",
+        "name": "Forgent Power Solutions, Inc.",
+        "weight": 1.86,
+        "shares": 46635
+      },
+      {
+        "ticker": "AEIS",
+        "name": "Advanced Energy Industries, Inc.",
+        "weight": 1.77,
+        "shares": 4508
+      }
+    ],
     "SPMO": [
       {
         "ticker": "AAPL",
@@ -15174,10 +15000,6 @@
       "src": "issuer",
       "truncated": false
     },
-    "POW": {
-      "src": "issuer",
-      "truncated": false
-    },
     "QQQA": {
       "src": "issuer",
       "truncated": false
@@ -15471,6 +15293,10 @@
       "truncated": true
     },
     "AIS": {
+      "src": "stockanalysis",
+      "truncated": true
+    },
+    "POW": {
       "src": "stockanalysis",
       "truncated": true
     },

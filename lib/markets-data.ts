@@ -4835,7 +4835,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 15, 2026, 1:32 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 15, 2026, 1:54 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
