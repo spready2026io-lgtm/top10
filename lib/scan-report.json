@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-15T06:53:05.473Z",
-  "scanTimestampNY": "December 15, 2026 at 1:53 AM ET",
+  "scanTimestamp": "2026-12-15T13:40:59.547Z",
+  "scanTimestampNY": "December 15, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 18
+        "count": 40
       },
       "ARTY": {
         "ok": true,
@@ -297,7 +297,7 @@
       },
       "POW": {
         "ok": true,
-        "count": 15
+        "count": 43
       },
       "VOLT": {
         "ok": true,
@@ -453,8 +453,8 @@
     ]
   },
   "yfScan": {
-    "total": 160,
-    "succeeded": 159,
+    "total": 161,
+    "succeeded": 160,
     "failed": [
       "AVIO"
     ]
