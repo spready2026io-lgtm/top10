@@ -33,7 +33,6 @@
 const fs     = require('fs');
 const path   = require('path');
 const crypto = require('crypto');
-const { Redis } = require('@upstash/redis');
 
 const MOVES_PATH = path.join(__dirname, '..', 'lib', 'daily-moves.json');
 const SITE_URL   = (process.env.SITE_URL || 'https://stockscout.io').replace(/\/$/, '');
@@ -469,6 +468,9 @@ async function main() {
 
   const url = env('KV_REST_API_URL') ?? env('UPSTASH_REDIS_REST_URL');
   const token = env('KV_REST_API_TOKEN') ?? env('UPSTASH_REDIS_REST_TOKEN');
+  // Loaded here, not at the top: send-scrape-alert.js borrows the senders below
+  // in a job that has no packages installed.
+  const { Redis } = require('@upstash/redis');
   const redis = url && token ? new Redis({ url, token }) : null;
 
   const { failed, total } = await deliver(d, { sender, redis, internalTo });

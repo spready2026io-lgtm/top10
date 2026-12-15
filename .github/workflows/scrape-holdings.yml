@@ -148,3 +148,34 @@ jobs:
           SENDGRID_API_KEY:  ${{ secrets.SENDGRID_API_KEY }}
           DAILY_REPLY_TO:    ${{ secrets.DAILY_REPLY_TO }}
         run: node scripts/send-daily-conviction.js
+
+  # Tells Gadi when a scrape fails. The two emails above only run after the data
+  # commit, so a run that stops earlier used to be silent (11 runs, 9 to 14
+  # December 2026). Its own job on ubuntu-latest, with nothing installed from
+  # package.json, so it still reports a broken install or a retired runner image.
+  alert:
+    needs: [guard, scrape]
+    if: ${{ always() && (needs.guard.result == 'failure' || needs.scrape.result == 'failure' || needs.scrape.result == 'cancelled') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      checks: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the branch as it is now, for the date of the data on the site
+
+      - name: Install the fallback mailer
+        continue-on-error: true
+        run: npm install --prefix /tmp/mail --no-audit --no-fund nodemailer@9
+
+      - name: Email the failure
+        env:
+          GITHUB_TOKEN:     ${{ github.token }}
+          SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+          DAILY_FROM:       'Stockscout Monitor <tony@stockscout.io>'
+          GMX_USER:         ${{ secrets.GMX_USER }}
+          GMX_PASSWORD:     ${{ secrets.GMX_PASSWORD }}
+          NODE_PATH:        /tmp/mail/node_modules
+        run: node scripts/send-scrape-alert.js
