@@ -54,6 +54,22 @@ function describeFailure(jobs, annotations) {
   return { steps, reasons, published };
 }
 
+// { subject, text, html } from a subject, [label, value] rows and one link.
+// Shared with send-build-alert.js.
+function renderAlert({ subject, rows, link }) {
+  const text = `${subject}\n\n${rows.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\n${link.label}: ${link.url}\nSite: ${SITE_URL}\n`;
+  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"></head>
+<body style="margin:0;padding:24px 16px;background:#f8fafc;font-family:-apple-system,'Segoe UI',Arial,sans-serif;color:#0f172a;">
+<div style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:22px 24px;">
+<h1 style="font-size:18px;margin:0 0 16px;color:#b91c1c;">${esc(subject)}</h1>
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;">
+${rows.map(([k, v]) => `<tr><td style="padding:8px 14px 8px 0;vertical-align:top;color:#475569;white-space:nowrap;">${esc(k)}</td><td style="padding:8px 0;vertical-align:top;overflow-wrap:anywhere;">${esc(v).replace(/\n/g, '<br>')}</td></tr>`).join('\n')}
+</table>
+<p style="margin:18px 0 0;font-size:14px;"><a href="${esc(link.url)}" style="color:#0f766e;font-weight:600;">${esc(link.label)}</a></p>
+</div></body></html>`;
+  return { subject, text, html };
+}
+
 function buildAlert({ steps, reasons, published, streak, dataFrom, runUrl, notes = [], test = false }) {
   const UNREAD = 'Could not be read. Open the run.';
   const where = steps?.length ? steps.join('; ') : UNREAD;
@@ -69,17 +85,7 @@ function buildAlert({ steps, reasons, published, streak, dataFrom, runUrl, notes
     ['Failures in a row', row],
     ...notes.map(n => ['Note', n]),
   ];
-  const text = `${subject}\n\n${rows.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\nRun: ${runUrl}\nSite: ${SITE_URL}\n`;
-  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"></head>
-<body style="margin:0;padding:24px 16px;background:#f8fafc;font-family:-apple-system,'Segoe UI',Arial,sans-serif;color:#0f172a;">
-<div style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:22px 24px;">
-<h1 style="font-size:18px;margin:0 0 16px;color:#b91c1c;">${esc(subject)}</h1>
-<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;">
-${rows.map(([k, v]) => `<tr><td style="padding:8px 14px 8px 0;vertical-align:top;color:#475569;white-space:nowrap;">${esc(k)}</td><td style="padding:8px 0;vertical-align:top;overflow-wrap:anywhere;">${esc(v).replace(/\n/g, '<br>')}</td></tr>`).join('\n')}
-</table>
-<p style="margin:18px 0 0;font-size:14px;"><a href="${esc(runUrl)}" style="color:#0f766e;font-weight:600;">Open the failed run</a></p>
-</div></body></html>`;
-  return { subject, text, html };
+  return renderAlert({ subject, rows, link: { label: 'Open the failed run', url: runUrl } });
 }
 
 async function api(pathname) {
@@ -91,6 +97,29 @@ async function api(pathname) {
   });
   if (!res.ok) throw new Error(`GitHub API HTTP ${res.status} on ${pathname.split('?')[0]}`);
   return res.json();
+}
+
+// SendGrid, then GMX. Throws when neither took the message.
+async function sendInternal(mail, tag) {
+  const to = process.env.REPORT_TO || process.env.GMX_USER;
+  if (!to) throw new Error('no internal address (REPORT_TO or GMX_USER)');
+
+  const tried = [];
+  for (const make of [makeSender, makeGmxSender]) {
+    let name = make.name;
+    try {
+      const sender = make();
+      if (!sender) { tried.push(`${name}: not configured`); continue; }
+      name = sender.name;
+      await sender.send({ to, ...mail });
+      console.log(`[${tag}] Sent by ${name.split(' ')[0]}: ${mail.subject}`);
+      return;
+    } catch (e) {
+      tried.push(`${name.split(' ')[0]}: ${scrub(e.message)}`);
+      console.error(`[${tag}] ${tried.at(-1)}`);
+    }
+  }
+  throw new Error(`no sender worked (${tried.join('; ')})`);
 }
 
 async function main() {
@@ -121,28 +150,10 @@ async function main() {
     JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'lib', 'scan-report.json'), 'utf8')).scanTimestamp);
 
   const mail = buildAlert({ ...describeFailure(jobs, annotations), streak, dataFrom, runUrl, notes, test: process.env.ALERT_TEST === 'true' });
-  const to = process.env.REPORT_TO || process.env.GMX_USER;
-  if (!to) throw new Error('no internal address (REPORT_TO or GMX_USER)');
-
-  const tried = [];
-  for (const make of [makeSender, makeGmxSender]) {
-    let name = make.name;
-    try {
-      const sender = make();
-      if (!sender) { tried.push(`${name}: not configured`); continue; }
-      name = sender.name;
-      await sender.send({ to, ...mail });
-      console.log(`[scrape-alert] Sent by ${name.split(' ')[0]}: ${mail.subject}`);
-      return;
-    } catch (e) {
-      tried.push(`${name.split(' ')[0]}: ${scrub(e.message)}`);
-      console.error(`[scrape-alert] ${tried.at(-1)}`);
-    }
-  }
-  throw new Error(`no sender worked (${tried.join('; ')})`);
+  await sendInternal(mail, 'scrape-alert');
 }
 
-module.exports = { failureStreak, describeFailure, buildAlert };
+module.exports = { failureStreak, describeFailure, buildAlert, renderAlert, sendInternal, scrub, SITE_URL };
 
 if (require.main === module) {
   main().catch(e => {

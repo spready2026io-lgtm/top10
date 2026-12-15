@@ -1,0 +1,32 @@
+name: Website build alert
+
+# Vercel's GitHub app reports every deployment as a deployment_status. A failed
+# production build leaves the old site up and used to tell nobody (2026-12-15).
+# Every other status shows here as a skipped run, which is normal.
+on: deployment_status
+
+jobs:
+  alert:
+    if: >-
+      github.event.deployment_status.environment == 'Production' &&
+      (github.event.deployment_status.state == 'failure' || github.event.deployment_status.state == 'error')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4   # the commit that did not build
+
+      - name: Install the fallback mailer
+        continue-on-error: true
+        run: npm install --prefix /tmp/mail --no-audit --no-fund nodemailer@9
+
+      - name: Email the failure
+        env:
+          SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+          DAILY_FROM:       'Stockscout Monitor <tony@stockscout.io>'
+          GMX_USER:         ${{ secrets.GMX_USER }}
+          GMX_PASSWORD:     ${{ secrets.GMX_PASSWORD }}
+          NODE_PATH:        /tmp/mail/node_modules
+        run: |
+          export COMMIT_SUBJECT="$(git log -1 --format=%s)"
+          node scripts/send-build-alert.js
