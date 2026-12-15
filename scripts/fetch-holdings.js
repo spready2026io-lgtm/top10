@@ -53,13 +53,14 @@ function withShares(h, raw) {
 // on 2026-12-15 iShares gave BAI's Anthropic as one listed line and 11 lock-up
 // lots, all under ANT, and scoreTheme counts a fund once per row, so one fund
 // would have read as 12 holders. Lots of the same company are summed, as toRows
-// does in build-moves.js. Two companies sharing a ticker (Airbus in Paris and
-// AAR in New York are both AIR in IDEF) are told apart by the first word of the
-// name and left as they are.
+// does in build-moves.js. Two companies sharing a ticker are told apart by the
+// first word of the name and left as they are.
+const companyKey = name => String(name || '').trim().split(/[^A-Za-z0-9]+/)[0].toUpperCase();
+
 function foldLots(holdings) {
   const byStock = new Map();
   for (const h of holdings) {
-    const key = `${h.ticker}|${String(h.name || '').trim().split(/[^A-Za-z0-9]+/)[0].toUpperCase()}`;
+    const key = `${h.ticker}|${companyKey(h.name)}`;
     if (!byStock.has(key)) byStock.set(key, []);
     byStock.get(key).push(h);
   }
@@ -156,6 +157,29 @@ const ISHARES_ETFS = [
   { ticker: 'BILT', id: '345073' },  // iShares Infrastructure Active ETF
 ];
 
+// iShares gives a foreign listing its local code, and everything downstream
+// reads a ticker as the US one. IDEF holds Airbus (AIR in Paris) and AAR (AIR in
+// New York), so until 2026-12-15 the boards showed "AIRBUS GROUP, 2 funds" at
+// AAR's price. A foreign row is dropped when a different company in the same
+// fund holds that ticker on a US exchange, or when its ISIN is listed here. The
+// list keeps Airbus out on the day AAR leaves the fund.
+const FOREIGN_NAMESAKES = { NL0000235190: 'Airbus; AIR in New York is AAR' };
+
+const isUSExchange = e => /^(nasdaq|nyse|new york|cboe)/i.test(e || '') && !/euronext/i.test(e);
+const isUnlisted   = e => /^no market/i.test(e || '');
+
+// rows: { holding, exchange, isin } as iShares lists them.
+function dropForeignNamesakes(rows, etf) {
+  const usName = new Map(rows.filter(r => isUSExchange(r.exchange)).map(r => [r.holding.ticker, companyKey(r.holding.name)]));
+  return rows.filter(({ holding: h, exchange, isin }) => {
+    if (isUSExchange(exchange) || isUnlisted(exchange)) return true;
+    const us = usName.get(h.ticker);
+    const clash = isin in FOREIGN_NAMESAKES || (us !== undefined && us !== companyKey(h.name));
+    if (clash) console.log(`    ${etf}: left out ${h.name} (${h.ticker} on ${exchange}), not the US company with that ticker`);
+    return !clash;
+  }).map(r => r.holding);
+}
+
 async function fetchIShares({ ticker, id }) {
   const url = `https://www.ishares.com/varnish-api/blk-one01-product-data/product-data/api/v2/get-product-data?appSubType=ISHARES&appType=PRODUCT_PAGE&component=holdings.all&locale=en_US&targetSite=us-ishares&portfolioId=${id}`;
   console.log(`  [iShares] ${ticker}...`);
@@ -169,16 +193,22 @@ async function fetchIShares({ ticker, id }) {
     const weights = dp.holdingPercent?.formattedValue || [];
     const asset   = dp.assetClass?.formattedValue || [];
     const units   = dp.unitsHeld?.value || [];
+    const exchanges = dp.exchange?.formattedValue || [];
+    const isins     = dp.isin?.formattedValue || [];
 
-    const holdings = [];
+    const rows = [];
     for (let i = 0; i < tickers.length; i++) {
       const t = tickers[i];
       if (!t || t === '-' || !isEquityTicker(t)) continue;
       if (asset[i] && !asset[i].toLowerCase().includes('equity')) continue;
       const w = parseFloat(weights[i]);
       if (!w || w <= 0) continue;
-      holdings.push(withShares({ ticker: t, name: (names[i] || t).trim(), weight: w }, units[i]));
+      rows.push({
+        holding: withShares({ ticker: t, name: (names[i] || t).trim(), weight: w }, units[i]),
+        exchange: exchanges[i], isin: isins[i],
+      });
     }
+    const holdings = dropForeignNamesakes(rows, ticker);
     console.log(`    → ${holdings.length} equity holdings`);
     return holdings;
   } catch (e) {
@@ -1141,7 +1171,7 @@ async function main() {
 
 // Exported for scripts/build-moves.js, which borrows the StockAnalysis reader
 // for funds whose primary source publishes no share counts.
-module.exports = { fetchStockAnalysis, parseStockAnalysisRoot, foldLots, SOURCE_TRUNCATED, fetchWedbush, cleanWedbushName };
+module.exports = { fetchStockAnalysis, parseStockAnalysisRoot, foldLots, dropForeignNamesakes, SOURCE_TRUNCATED, fetchWedbush, cleanWedbushName };
 
 if (require.main === module) {
   main().catch(e => { console.error(e); process.exit(1); });

@@ -5,7 +5,7 @@
 
 const test = require('node:test');
 const assert = require('node:assert');
-const { parseStockAnalysisRoot, foldLots } = require('./fetch-holdings');
+const { parseStockAnalysisRoot, foldLots, dropForeignNamesakes } = require('./fetch-holdings');
 
 const dataPoints = {
   no:            { id: 'no', name: 'No.' },
@@ -84,7 +84,7 @@ test('lots of one company become one row, so a fund counts once (BAI, 2026-12-15
   ]);
 });
 
-test('two companies on one ticker are not merged (IDEF: Airbus and AAR)', () => {
+test('two companies on one ticker are not summed into one position', () => {
   const rows = [
     { ticker: 'AIR', name: 'AIRBUS GROUP', weight: 1.53, shares: 133956 },
     { ticker: 'AIR', name: 'AAR', weight: 0.36, shares: 62355 },
@@ -98,4 +98,35 @@ test('a lot without a share count leaves the position without one', () => {
     { ticker: 'ANT', name: 'ANTHROPIC LKUP 1 Prvt', weight: 0.12 },
   ]);
   assert.deepStrictEqual(h, { ticker: 'ANT', name: 'ANTHROPIC CLASS A', weight: 6.58 });
+});
+
+// ── A foreign listing under a US company's ticker (IDEF, 2026-12-15) ─────────
+
+const row = (ticker, name, exchange, isin = '-') => ({ holding: { ticker, name, weight: 1 }, exchange, isin });
+const PARIS = 'Nyse Euronext - Euronext Paris';
+const AIRBUS = row('AIR', 'AIRBUS GROUP', PARIS, 'NL0000235190');
+const AAR = row('AIR', 'AAR', 'NYSE', 'US0003611052');
+const names = rows => dropForeignNamesakes(rows, 'IDEF').map(h => h.name);
+
+test('AIR is AAR, not Airbus, with or without AAR in the fund', () => {
+  assert.deepStrictEqual(names([AIRBUS, AAR]), ['AAR']);
+  assert.deepStrictEqual(names([AAR, AIRBUS]), ['AAR']);
+  assert.deepStrictEqual(names([AIRBUS, row('RTX', 'RTX', 'NYSE')]), ['RTX']);
+});
+
+test('a new namesake inside one fund is caught without being listed', () => {
+  assert.deepStrictEqual(names([row('SU', 'SCHNEIDER ELECTRIC', PARIS), row('SU', 'SUNCOR ENERGY INC', 'NYSE')]), ['SUNCOR ENERGY INC']);
+});
+
+test('foreign holdings without a clash, dual listings and unlisted lots all stay', () => {
+  const rows = [
+    row('HO', 'THALES SA', PARIS), row('TRP', 'TC ENERGY', 'Toronto Stock Exchange'), row('TRP', 'TC ENERGY CORP', 'NYSE'),
+    row('ANT', 'ANTHROPIC CLASS A', 'NASDAQ'), row('ANT', 'ANTHROPIC LKUP 1 Prvt', 'NO MARKET (E.G. UNLISTED)'),
+    row('LPTH', 'LIGHTPATH', 'Nyse Mkt Llc'),
+  ];
+  assert.strictEqual(names(rows).length, rows.length);
+});
+
+test('rows without an exchange are kept: a missing column never empties a fund', () => {
+  assert.strictEqual(names([row('RTX', 'RTX', undefined), row('HO', 'THALES SA', undefined)]).length, 2);
 });

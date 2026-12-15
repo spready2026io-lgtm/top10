@@ -14,7 +14,7 @@ export const TICKER_DOMAINS: Record<string, string> = {
   // ATI and IESC below are the correct company domains, but Google's favicon
   // service has no icon for either, so those two fall back to the lettermark.
   // Do not swap them: ati.com is AMD's, iesholdings.com is Epiroc's.
-  AIR:  'airbus.com',      ATI:  'atimaterials.com', BMNR: 'bitminetech.io',
+  AIR:  'aarcorp.com',     ATI:  'atimaterials.com', BMNR: 'bitminetech.io',
   CW:   'curtisswright.com', DIOD: 'diodes.com',     IESC: 'ies-co.com',
   LSCC: 'latticesemi.com', ORA:  'ormat.com',        SPCX: 'spacex.com',
   TER:  'teradyne.com',    WULF: 'terawulf.com',
