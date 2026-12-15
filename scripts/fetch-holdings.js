@@ -49,6 +49,32 @@ function withShares(h, raw) {
   return h;
 }
 
+// One row per stock per fund. An issuer can list a position in several lots:
+// on 2026-12-15 iShares gave BAI's Anthropic as one listed line and 11 lock-up
+// lots, all under ANT, and scoreTheme counts a fund once per row, so one fund
+// would have read as 12 holders. Lots of the same company are summed, as toRows
+// does in build-moves.js. Two companies sharing a ticker (Airbus in Paris and
+// AAR in New York are both AIR in IDEF) are told apart by the first word of the
+// name and left as they are.
+function foldLots(holdings) {
+  const byStock = new Map();
+  for (const h of holdings) {
+    const key = `${h.ticker}|${String(h.name || '').trim().split(/[^A-Za-z0-9]+/)[0].toUpperCase()}`;
+    if (!byStock.has(key)) byStock.set(key, []);
+    byStock.get(key).push(h);
+  }
+  return [...byStock.values()].map(lots => {
+    if (lots.length === 1) return lots[0];
+    const main = lots.reduce((a, b) => (b.weight > a.weight ? b : a));
+    const out = { ...main, weight: parseFloat(lots.reduce((s, h) => s + h.weight, 0).toFixed(4)) };
+    // A share count is the whole position or nothing: one lot without a count
+    // would make the sum read as a smaller holding.
+    if (lots.every(h => h.shares > 0)) out.shares = lots.reduce((s, h) => s + h.shares, 0);
+    else delete out.shares;
+    return out;
+  });
+}
+
 // Per-ETF flag for sources that serve only a top-N slice of the fund
 // (StockAnalysis serves the top 25). Lets the moves engine avoid reading
 // "fell out of the top 25" as "sold the whole position".
@@ -622,14 +648,19 @@ async function fetchWisdomTree() {
 // scoring.  Used as a last-resort HTTP fallback for QQQ, WCLD, and GTEK.
 //
 // The page node's data is a devalue-flattened array. Decoded, its root holds
-// `count` (the fund's full holdings count) and the served rows in one of two
-// shapes. StockAnalysis moved funds from the first to the second in stages
-// from 2026-10-16, so both are read:
+// `count` (the fund's full holdings count) and the served rows in one of three
+// shapes. StockAnalysis moves funds between shapes in stages (the second from
+// 2026-10-16, the third on 2026-12-09, when CLSE alone still had the first), so
+// all three are read:
 //   old  `holdings`: rows of { no, n: name, s: "$TICKER", as: "8.75%", sh: "44,321" }
 //        (verified 2026-10-05)
 //   new  `holdingsTable`: { query: { columns: [ids] }, data: [rows keyed by id] },
 //        with each id labelled in `dataPoints[id].name`: "Symbol", "Name",
 //        "% Weight", "Shares Held" (verified 2026-10-20 on SMH, SPY, CIBR, DRAM)
+//   columnar `holdingsTable`: the same labels, but data: { columns: [ids],
+//        rows: [[cells]] }. data.columns is the order of the cells and differs
+//        from query.columns (no "no"); a row may stop early when its last cells
+//        are empty (verified 2026-12-15 on SMH, SPY, CIBR, DRAM, FTEC, WCLD)
 // US listings carry a "$" prefix; foreign ones ("!tyo/6857", "@KRX-005930",
 // "=KRW") are skipped. There is no regex fallback any more: pairing a "$TICKER"
 // with the next "x%" in the payload read a weight by position, and on the new
@@ -647,10 +678,30 @@ const SA_COLUMNS = {
 
 const SA_MAX_WEIGHT_SUM = 300;
 
+// The served column ids and the rows keyed by id, from either holdingsTable
+// shape. Throws, describing what came, on anything else.
+function readSATable(table) {
+  const { data } = table;
+  if (Array.isArray(data)) {
+    return { served: Array.isArray(table.query?.columns) ? table.query.columns : [], rows: data, shape: 'holdingsTable' };
+  }
+  if (Array.isArray(data?.columns) && Array.isArray(data?.rows)) {
+    const served = data.columns;
+    const rows = data.rows.map((cells, i) => {
+      if (!Array.isArray(cells) || cells.length > served.length) {
+        throw new Error(`holdingsTable: row ${i} does not fit its ${served.length} columns (${served.join(', ')})`);
+      }
+      return Object.fromEntries(served.map((id, c) => [id, cells[c]]));
+    });
+    return { served, rows, shape: 'holdingsTable columnar' };
+  }
+  const got = data && typeof data === 'object' ? `keys: ${Object.keys(data).join(', ')}` : String(data);
+  throw new Error(`holdingsTable: data is in no known shape (${got})`);
+}
+
 // { ticker, name, weight, shares } -> column id, or null when no served column
 // carries that label, more than one does, or its format is not the promised one.
-function resolveSAColumns(table, dataPoints) {
-  const served = Array.isArray(table?.query?.columns) ? table.query.columns : [];
+function resolveSAColumns(served, dataPoints) {
   const ids = {};
   for (const [field, { label, format }] of Object.entries(SA_COLUMNS)) {
     const hits = served.filter(id => dataPoints?.[id]?.name === label);
@@ -685,13 +736,12 @@ function parseStockAnalysisRoot(root, ticker) {
   const total = Number.isFinite(root.count) && root.count > 0 ? root.count : null;
 
   if (root.holdingsTable) {
-    const table = root.holdingsTable;
-    if (!Array.isArray(table.data)) throw new Error('holdingsTable has no data rows');
-    const col = resolveSAColumns(table, root.dataPoints);
+    const { served, rows, shape } = readSATable(root.holdingsTable);
+    const col = resolveSAColumns(served, root.dataPoints);
     const missing = ['ticker', 'name', 'weight'].filter(f => !col[f]).map(f => `"${SA_COLUMNS[f].label}"`);
-    if (missing.length) throw new Error(`holdingsTable: no column labelled ${missing.join(', ')} (served: ${(table.query?.columns || []).join(', ')})`);
+    if (missing.length) throw new Error(`holdingsTable: no column labelled ${missing.join(', ')} (served: ${served.join(', ')})`);
     if (!col.shares) console.warn(`    no "${SA_COLUMNS.shares.label}" column for ${ticker}: holdings kept, share counts left out`);
-    const holdings = table.data
+    const holdings = rows
       .filter(r => isUSListing(r?.[col.ticker]))
       .map(r => {
         const t = r[col.ticker].slice(1);
@@ -703,12 +753,12 @@ function parseStockAnalysisRoot(root, ticker) {
     // fund's served rows stay within SA_MAX_WEIGHT_SUM even for a 130/30 book
     // with its cash line. A share count or a price under the weight label
     // breaks both at once.
-    const ws = table.data.map(r => parseWeight(r?.[col.weight]));
+    const ws = rows.map(r => parseWeight(r?.[col.weight]));
     const sum = ws.reduce((s, w) => s + Math.abs(w), 0);
     if (ws.some(w => Math.abs(w) > 100) || sum > SA_MAX_WEIGHT_SUM) {
       throw new Error(`"${SA_COLUMNS.weight.label}" column does not read as percent weights (sum ${sum.toFixed(1)})`);
     }
-    return { holdings, total, served: table.data.length, shape: 'holdingsTable' };
+    return { holdings, total, served: rows.length, shape };
   }
 
   if (Array.isArray(root.holdings)) {
@@ -1011,6 +1061,12 @@ async function main() {
     }
   }
 
+  for (const [etf, list] of Object.entries(results)) {
+    const folded = foldLots(list);
+    if (folded.length < list.length) console.log(`[Lots] ${etf}: ${list.length} rows folded to ${folded.length} stocks`);
+    results[etf] = folded;
+  }
+
   const fetched = Object.keys(results);
   const all = [...new Set([
     ...ISHARES_ETFS.map(e => e.ticker),
@@ -1085,7 +1141,7 @@ async function main() {
 
 // Exported for scripts/build-moves.js, which borrows the StockAnalysis reader
 // for funds whose primary source publishes no share counts.
-module.exports = { fetchStockAnalysis, SOURCE_TRUNCATED, fetchWedbush, cleanWedbushName };
+module.exports = { fetchStockAnalysis, parseStockAnalysisRoot, foldLots, SOURCE_TRUNCATED, fetchWedbush, cleanWedbushName };
 
 if (require.main === module) {
   main().catch(e => { console.error(e); process.exit(1); });
