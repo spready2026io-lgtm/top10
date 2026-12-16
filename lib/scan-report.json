@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-16T06:57:05.467Z",
-  "scanTimestampNY": "December 16, 2026 at 1:57 AM ET",
+  "scanTimestamp": "2026-12-16T13:40:20.153Z",
+  "scanTimestampNY": "December 16, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 19
+        "count": 40
       },
       "ARTY": {
         "ok": true,
@@ -137,7 +137,7 @@
       },
       "ARKK": {
         "ok": true,
-        "count": 39
+        "count": 40
       },
       "FRWD": {
         "ok": true,
@@ -305,7 +305,7 @@
       },
       "PBD": {
         "ok": true,
-        "count": 2
+        "count": 3
       },
       "PBW": {
         "ok": true,
@@ -341,7 +341,7 @@
       },
       "BILT": {
         "ok": true,
-        "count": 47
+        "count": 48
       },
       "CRAK": {
         "ok": true,
@@ -449,6 +449,10 @@
       {
         "url": "https://www.wisdomtree.com/-/media/us-media-files/documents/resource-library/product-documents/daily-holdings/wcld.csv",
         "error": "HTTP 404"
+      },
+      {
+        "url": "https://www.vistashares.com/csv/top-holdings/?etf=POW",
+        "error": "HTTP 503"
       }
     ]
   },
