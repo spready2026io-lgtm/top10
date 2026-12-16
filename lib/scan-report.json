@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-15T13:40:59.547Z",
-  "scanTimestampNY": "December 15, 2026 at 8:40 AM ET",
+  "scanTimestamp": "2026-12-16T06:57:05.467Z",
+  "scanTimestampNY": "December 16, 2026 at 1:57 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 40
+        "count": 19
       },
       "ARTY": {
         "ok": true,
@@ -29,7 +29,7 @@
       },
       "CHAT": {
         "ok": true,
-        "count": 33
+        "count": 32
       },
       "AIFD": {
         "ok": true,
@@ -45,7 +45,7 @@
       },
       "AIVC": {
         "ok": true,
-        "count": 18
+        "count": 20
       },
       "TCAI": {
         "ok": true,
@@ -133,7 +133,7 @@
       },
       "GTEK": {
         "ok": true,
-        "count": 11
+        "count": 12
       },
       "ARKK": {
         "ok": true,
@@ -185,7 +185,7 @@
       },
       "XNTK": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "TEK": {
         "ok": true,
@@ -297,7 +297,7 @@
       },
       "POW": {
         "ok": true,
-        "count": 43
+        "count": 15
       },
       "VOLT": {
         "ok": true,
@@ -305,7 +305,7 @@
       },
       "PBD": {
         "ok": true,
-        "count": 3
+        "count": 2
       },
       "PBW": {
         "ok": true,
@@ -321,7 +321,7 @@
       },
       "AIPO": {
         "ok": true,
-        "count": 24
+        "count": 23
       },
       "AIRR": {
         "ok": true,
@@ -341,7 +341,7 @@
       },
       "BILT": {
         "ok": true,
-        "count": 48
+        "count": 47
       },
       "CRAK": {
         "ok": true,
@@ -353,7 +353,7 @@
       },
       "IBAT": {
         "ok": true,
-        "count": 6
+        "count": 5
       },
       "WGMI": {
         "ok": true,
@@ -453,8 +453,8 @@
     ]
   },
   "yfScan": {
-    "total": 161,
-    "succeeded": 160,
+    "total": 160,
+    "succeeded": 159,
     "failed": [
       "AVIO"
     ]
