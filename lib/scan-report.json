@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-16T13:40:20.153Z",
-  "scanTimestampNY": "December 16, 2026 at 8:40 AM ET",
+  "scanTimestamp": "2026-12-17T13:40:28.320Z",
+  "scanTimestampNY": "December 17, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 40
+        "count": 18
       },
       "ARTY": {
         "ok": true,
@@ -29,7 +29,7 @@
       },
       "CHAT": {
         "ok": true,
-        "count": 32
+        "count": 31
       },
       "AIFD": {
         "ok": true,
@@ -45,7 +45,7 @@
       },
       "AIVC": {
         "ok": true,
-        "count": 20
+        "count": 19
       },
       "TCAI": {
         "ok": true,
@@ -53,7 +53,7 @@
       },
       "WTAI": {
         "ok": true,
-        "count": 22
+        "count": 21
       },
       "LRNZ": {
         "ok": true,
@@ -101,7 +101,7 @@
       },
       "DRAM": {
         "ok": true,
-        "count": 8
+        "count": 6
       },
       "SMH": {
         "ok": true,
@@ -112,8 +112,8 @@
         "count": 22
       },
       "DISK": {
-        "ok": true,
-        "count": 6
+        "ok": false,
+        "count": 0
       },
       "PTF": {
         "ok": true,
@@ -145,7 +145,7 @@
       },
       "BCTK": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "FWD": {
         "ok": true,
@@ -197,7 +197,7 @@
       },
       "IDGT": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "WLDR": {
         "ok": true,
@@ -213,7 +213,7 @@
       },
       "LOUP": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "MNVT": {
         "ok": true,
@@ -249,7 +249,7 @@
       },
       "LUMA": {
         "ok": true,
-        "count": 15
+        "count": 16
       },
       "EUV": {
         "ok": true,
@@ -265,7 +265,7 @@
       },
       "CLOU": {
         "ok": true,
-        "count": 25
+        "count": 24
       },
       "FCLD": {
         "ok": true,
@@ -297,11 +297,11 @@
       },
       "POW": {
         "ok": true,
-        "count": 15
+        "count": 16
       },
       "VOLT": {
-        "ok": true,
-        "count": 25
+        "ok": false,
+        "count": 0
       },
       "PBD": {
         "ok": true,
@@ -317,11 +317,11 @@
       },
       "ELFY": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "AIPO": {
         "ok": true,
-        "count": 23
+        "count": 24
       },
       "AIRR": {
         "ok": true,
@@ -332,8 +332,8 @@
         "count": 10
       },
       "RSHO": {
-        "ok": true,
-        "count": 25
+        "ok": false,
+        "count": 0
       },
       "IDEF": {
         "ok": true,
@@ -345,7 +345,7 @@
       },
       "CRAK": {
         "ok": true,
-        "count": 8
+        "count": 7
       },
       "PXE": {
         "ok": true,
@@ -357,7 +357,7 @@
       },
       "WGMI": {
         "ok": true,
-        "count": 23
+        "count": 22
       },
       "DECO": {
         "ok": true,
@@ -377,7 +377,7 @@
       },
       "UFO": {
         "ok": true,
-        "count": 21
+        "count": 20
       },
       "WAR": {
         "ok": true,
@@ -397,8 +397,11 @@
       }
     },
     "total": 98,
-    "ok": 97,
+    "ok": 94,
     "failed": [
+      "DISK",
+      "VOLT",
+      "RSHO",
       "RKNG"
     ],
     "fetchErrors": [
@@ -451,8 +454,16 @@
         "error": "HTTP 404"
       },
       {
-        "url": "https://www.vistashares.com/csv/top-holdings/?etf=POW",
-        "error": "HTTP 503"
+        "url": "https://temaetfs.com/hubfs/Website/Holdings/VOLT-holdings.csv",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://temaetfs.com/hubfs/Website/Holdings/RSHO-holdings.csv",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://temaetfs.com/hubfs/Website/Holdings/DISK-holdings.csv",
+        "error": "HTTP 403"
       }
     ]
   },
