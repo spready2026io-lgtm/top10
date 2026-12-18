@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-17T13:40:28.320Z",
-  "scanTimestampNY": "December 17, 2026 at 8:40 AM ET",
+  "scanTimestamp": "2026-12-18T13:40:18.991Z",
+  "scanTimestampNY": "December 18, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 18
+        "count": 19
       },
       "ARTY": {
         "ok": true,
@@ -13,7 +13,7 @@
       },
       "BAI": {
         "ok": true,
-        "count": 41
+        "count": 40
       },
       "IGPT": {
         "ok": true,
@@ -45,7 +45,7 @@
       },
       "AIVC": {
         "ok": true,
-        "count": 19
+        "count": 20
       },
       "TCAI": {
         "ok": true,
@@ -101,7 +101,7 @@
       },
       "DRAM": {
         "ok": true,
-        "count": 6
+        "count": 8
       },
       "SMH": {
         "ok": true,
@@ -112,8 +112,8 @@
         "count": 22
       },
       "DISK": {
-        "ok": false,
-        "count": 0
+        "ok": true,
+        "count": 6
       },
       "PTF": {
         "ok": true,
@@ -149,7 +149,7 @@
       },
       "FWD": {
         "ok": true,
-        "count": 21
+        "count": 20
       },
       "CBSE": {
         "ok": true,
@@ -213,7 +213,7 @@
       },
       "LOUP": {
         "ok": true,
-        "count": 21
+        "count": 20
       },
       "MNVT": {
         "ok": true,
@@ -229,7 +229,7 @@
       },
       "GARY": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "CLSE": {
         "ok": true,
@@ -300,16 +300,16 @@
         "count": 16
       },
       "VOLT": {
-        "ok": false,
-        "count": 0
+        "ok": true,
+        "count": 25
       },
       "PBD": {
         "ok": true,
-        "count": 3
+        "count": 4
       },
       "PBW": {
         "ok": true,
-        "count": 9
+        "count": 10
       },
       "IVEP": {
         "ok": true,
@@ -332,8 +332,8 @@
         "count": 10
       },
       "RSHO": {
-        "ok": false,
-        "count": 0
+        "ok": true,
+        "count": 25
       },
       "IDEF": {
         "ok": true,
@@ -345,7 +345,7 @@
       },
       "CRAK": {
         "ok": true,
-        "count": 7
+        "count": 8
       },
       "PXE": {
         "ok": true,
@@ -353,11 +353,11 @@
       },
       "IBAT": {
         "ok": true,
-        "count": 5
+        "count": 6
       },
       "WGMI": {
         "ok": true,
-        "count": 22
+        "count": 23
       },
       "DECO": {
         "ok": true,
@@ -373,7 +373,7 @@
       },
       "MARS": {
         "ok": true,
-        "count": 23
+        "count": 22
       },
       "UFO": {
         "ok": true,
@@ -397,11 +397,8 @@
       }
     },
     "total": 98,
-    "ok": 94,
+    "ok": 97,
     "failed": [
-      "DISK",
-      "VOLT",
-      "RSHO",
       "RKNG"
     ],
     "fetchErrors": [
@@ -452,24 +449,12 @@
       {
         "url": "https://www.wisdomtree.com/-/media/us-media-files/documents/resource-library/product-documents/daily-holdings/wcld.csv",
         "error": "HTTP 404"
-      },
-      {
-        "url": "https://temaetfs.com/hubfs/Website/Holdings/VOLT-holdings.csv",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://temaetfs.com/hubfs/Website/Holdings/RSHO-holdings.csv",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://temaetfs.com/hubfs/Website/Holdings/DISK-holdings.csv",
-        "error": "HTTP 403"
       }
     ]
   },
   "yfScan": {
-    "total": 160,
-    "succeeded": 159,
+    "total": 161,
+    "succeeded": 160,
     "failed": [
       "AVIO"
     ]
