@@ -1,11 +1,11 @@
 {
-  "scanTimestamp": "2026-12-18T13:40:18.991Z",
-  "scanTimestampNY": "December 18, 2026 at 8:40 AM ET",
+  "scanTimestamp": "2026-12-19T13:40:19.578Z",
+  "scanTimestampNY": "December 19, 2026 at 8:40 AM ET",
   "etfScan": {
     "results": {
       "AIS": {
         "ok": true,
-        "count": 19
+        "count": 45
       },
       "ARTY": {
         "ok": true,
@@ -45,7 +45,7 @@
       },
       "AIVC": {
         "ok": true,
-        "count": 20
+        "count": 22
       },
       "TCAI": {
         "ok": true,
@@ -85,7 +85,7 @@
       },
       "NCLD": {
         "ok": true,
-        "count": 16
+        "count": 14
       },
       "SOXX": {
         "ok": true,
@@ -101,7 +101,7 @@
       },
       "DRAM": {
         "ok": true,
-        "count": 8
+        "count": 6
       },
       "SMH": {
         "ok": true,
@@ -145,7 +145,7 @@
       },
       "BCTK": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "FWD": {
         "ok": true,
@@ -153,11 +153,11 @@
       },
       "CBSE": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "FCUS": {
         "ok": true,
-        "count": 24
+        "count": 25
       },
       "CNEQ": {
         "ok": true,
@@ -189,7 +189,7 @@
       },
       "TEK": {
         "ok": true,
-        "count": 21
+        "count": 20
       },
       "FTEC": {
         "ok": true,
@@ -213,7 +213,7 @@
       },
       "LOUP": {
         "ok": true,
-        "count": 20
+        "count": 21
       },
       "MNVT": {
         "ok": true,
@@ -249,7 +249,7 @@
       },
       "LUMA": {
         "ok": true,
-        "count": 16
+        "count": 15
       },
       "EUV": {
         "ok": true,
@@ -289,7 +289,7 @@
       },
       "IHAK": {
         "ok": true,
-        "count": 22
+        "count": 21
       },
       "WCBR": {
         "ok": true,
@@ -297,7 +297,7 @@
       },
       "POW": {
         "ok": true,
-        "count": 16
+        "count": 42
       },
       "VOLT": {
         "ok": true,
@@ -321,7 +321,7 @@
       },
       "AIPO": {
         "ok": true,
-        "count": 24
+        "count": 23
       },
       "AIRR": {
         "ok": true,
@@ -373,7 +373,7 @@
       },
       "MARS": {
         "ok": true,
-        "count": 22
+        "count": 19
       },
       "UFO": {
         "ok": true,
@@ -453,8 +453,8 @@
     ]
   },
   "yfScan": {
-    "total": 161,
-    "succeeded": 160,
+    "total": 159,
+    "succeeded": 158,
     "failed": [
       "AVIO"
     ]
