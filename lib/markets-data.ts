@@ -540,8 +540,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": -664725000,
-      "pct": -2.88
+      "usd": -545074500,
+      "pct": -2.38
     },
     "note": "The largest developed market outside the US. Governance reform, real wage growth and the end of the negative-rate era pulled global allocators back after decades of neglect. The yen is the swing factor: this fund is unhedged, so currency moves show up in the return."
   },
@@ -1047,8 +1047,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 1.51
     },
     "flow1M": {
-      "usd": 44961000,
-      "pct": 3.6
+      "usd": 40143750,
+      "pct": 3.2
     },
     "note": "Hong Kong is not a China duplicate: property, insurance and the exchange itself, priced in a USD-pegged currency. It is the rate-sensitive, capital-markets face of the region."
   },
@@ -1554,8 +1554,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 2.17
     },
     "flow1M": {
-      "usd": 611226000,
-      "pct": 8.57
+      "usd": 494802000,
+      "pct": 6.83
     },
     "note": "The structural growth story of the decade: demographics, infrastructure build-out and a deep domestic investor base. India trades at a premium multiple, so flows here tell you how much growth investors are willing to pay for."
   },
@@ -1892,8 +1892,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 1.75
     },
     "flow1M": {
-      "usd": 12637500,
-      "pct": 2.76
+      "usd": 7582500,
+      "pct": 1.64
     },
     "note": "Indonesia is a domestic-demand and commodities story: banks, nickel and a young consumer base. A classic risk-on emerging market, it moves with commodity prices and the dollar."
   },
@@ -2737,8 +2737,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": -75768000,
-      "pct": -5.19
+      "usd": -68880000,
+      "pct": -4.74
     },
     "note": "Mexico is the nearshoring trade: industrials, banks and consumer names tied tightly to the US cycle and to trade policy headlines. It is grouped with Latin America but its economic engine is its northern border."
   },
@@ -2906,8 +2906,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -3.6
     },
     "flow1M": {
-      "usd": -142723847,
-      "pct": -21.28
+      "usd": -159330796,
+      "pct": -23.19
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -4687,8 +4687,8 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": -1.52
     },
     "flow1M": {
-      "usd": -219075000,
-      "pct": -7.18
+      "usd": -204470000,
+      "pct": -6.73
     },
     "returns": {
       "1W": -0.54,
@@ -4869,7 +4869,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 20, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 21, 2026, 8:43 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
