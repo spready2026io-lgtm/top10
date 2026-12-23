@@ -45,15 +45,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Europe",
     "kind": "region",
     "name": "iShares Core MSCI Europe ETF",
-    "price": 71.26,
+    "price": 71.68,
     "aum": 10233275392,
     "thin": false,
     "returns": {
-      "1W": 2.28,
-      "1M": 1.6,
-      "YTD": 0.4,
-      "6M": -4.6,
-      "1Y": 0.9
+      "1W": 2.89,
+      "1M": 2.2,
+      "YTD": 1,
+      "6M": -4,
+      "1Y": 1.1
     },
     "history": {
       "1W": [
@@ -61,7 +61,7 @@ export const MARKET_TILES: MarketTile[] = [
         69.32,
         70.28,
         70.47,
-        71.26
+        71.68
       ],
       "1M": [
         71.75,
@@ -83,7 +83,7 @@ export const MARKET_TILES: MarketTile[] = [
         69.32,
         70.28,
         70.47,
-        71.26
+        71.68
       ],
       "YTD": [
         70.98,
@@ -111,7 +111,7 @@ export const MARKET_TILES: MarketTile[] = [
         76.38,
         70.14,
         73.6,
-        71.26
+        71.68
       ],
       "6M": [
         74.68,
@@ -139,48 +139,48 @@ export const MARKET_TILES: MarketTile[] = [
         72.56,
         73.6,
         70.87,
-        71.26
+        71.68
       ],
       "1Y": [
-        70.64,
-        71.25,
-        72.24,
-        73.11,
-        73.23,
+        70.9,
+        70.98,
+        72.32,
+        72.96,
+        73.71,
         74.91,
-        74.62,
-        75.74,
-        75.57,
-        76.7,
-        72.19,
-        70.82,
-        69.64,
+        73.59,
+        75.12,
+        76.32,
+        76.51,
+        71.65,
+        69.87,
+        67.51,
         68.36,
         70.96,
         74.19,
-        74.86,
-        73.8,
-        74.4,
-        74.45,
-        74.62,
-        75.7,
+        76,
+        74.3,
+        74.33,
+        75.17,
+        73.23,
+        75.49,
         75.94,
         74.36,
         76.41,
         74.68,
-        73.99,
-        76.37,
-        74.54,
-        74.31,
+        74.78,
+        75.56,
+        74.88,
+        75.24,
         75.28,
         77.01,
         78.1,
         78.05,
         78.31,
         77.5,
-        77.58,
-        75.41,
-        75.79,
+        77.11,
+        75.22,
+        75.95,
         75.07,
         73.31,
         72.84,
@@ -188,20 +188,20 @@ export const MARKET_TILES: MarketTile[] = [
         73.49,
         74.79,
         76.38,
-        75.63,
+        74.73,
         70.14,
         72.56,
         73.6,
         70.87,
-        71.26
+        71.68
       ]
     },
     "flow1W": {
-      "usd": 228032000,
-      "pct": 2.22
+      "usd": 57344000,
+      "pct": 0.55
     },
     "flow1M": {
-      "usd": 876498000,
+      "usd": 881664000,
       "pct": 9.12
     },
     "note": "One tile for the whole continent. IEUR spans developed Europe end to end, from UK banks to French luxury to German industrials. Watch it against the single-market tiles below: when Europe rises but a member market lags, that divergence is the story."
@@ -213,15 +213,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Europe",
     "kind": "country",
     "name": "iShares MSCI United Kingdom ETF",
-    "price": 45.32,
+    "price": 45.67,
     "aum": 3600009472,
     "thin": false,
     "returns": {
-      "1W": 1.34,
-      "1M": 1.3,
-      "YTD": 3,
-      "6M": -0.8,
-      "1Y": 3.5
+      "1W": 2.12,
+      "1M": 2.1,
+      "YTD": 3.8,
+      "6M": 0,
+      "1Y": 3.8
     },
     "history": {
       "1W": [
@@ -229,7 +229,7 @@ export const MARKET_TILES: MarketTile[] = [
         44.24,
         44.78,
         44.9,
-        45.32
+        45.67
       ],
       "1M": [
         45.52,
@@ -251,7 +251,7 @@ export const MARKET_TILES: MarketTile[] = [
         44.24,
         44.78,
         44.9,
-        45.32
+        45.67
       ],
       "YTD": [
         43.98,
@@ -279,7 +279,7 @@ export const MARKET_TILES: MarketTile[] = [
         48.32,
         44.74,
         47.75,
-        45.32
+        45.67
       ],
       "6M": [
         45.69,
@@ -307,48 +307,48 @@ export const MARKET_TILES: MarketTile[] = [
         46.64,
         47.75,
         45.94,
-        45.32
+        45.67
       ],
       "1Y": [
-        43.79,
-        44.22,
-        44.49,
-        45.28,
-        45.07,
+        43.98,
+        43.98,
+        44.6,
+        45.09,
+        45.57,
         46.44,
-        47.05,
-        47.43,
-        47.68,
-        48.61,
-        46.24,
-        45.88,
-        45.11,
+        45.94,
+        47.01,
+        48.04,
+        48.68,
+        46.02,
+        45.33,
+        43.85,
         44.22,
         46.23,
         47.67,
-        47.84,
-        46.8,
-        47.15,
-        46.27,
-        46.63,
-        47.34,
+        48.25,
+        46.99,
+        47.02,
+        46.7,
+        45.57,
+        47.09,
         46.93,
         46.38,
         47.16,
         45.69,
-        45.76,
-        47.22,
-        46.36,
-        46.39,
+        46.15,
+        47.13,
+        46.31,
+        46.77,
         47.37,
         48.23,
         48.49,
         48.16,
         49.1,
         48.37,
-        48.59,
-        47.91,
-        47.69,
+        48.35,
+        47.8,
+        47.67,
         47.27,
         46.19,
         46.7,
@@ -356,20 +356,20 @@ export const MARKET_TILES: MarketTile[] = [
         47.61,
         48.03,
         48.32,
-        47.97,
+        47.58,
         44.74,
         46.64,
         47.75,
         45.94,
-        45.32
+        45.67
       ]
     },
     "flow1W": {
-      "usd": 40788000,
+      "usd": 41103000,
       "pct": 1.1
     },
     "flow1M": {
-      "usd": 258324000,
+      "usd": 260319000,
       "pct": 7.4
     },
     "note": "The UK trades apart from the continent: heavy in energy, miners and global banks, light in tech. It behaves more like a value-and-dividends block than a growth market, which is exactly why it earns its own tile next to Europe."
@@ -381,15 +381,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Japan ETF",
-    "price": 89.44,
+    "price": 89.46,
     "aum": 23281797120,
     "thin": false,
     "returns": {
-      "1W": 5.22,
+      "1W": 5.25,
       "1M": 7.2,
       "YTD": 10.8,
-      "6M": -7.8,
-      "1Y": 11.2
+      "6M": -7.7,
+      "1Y": 10.3
     },
     "history": {
       "1W": [
@@ -397,7 +397,7 @@ export const MARKET_TILES: MarketTile[] = [
         85.42,
         88.37,
         88.63,
-        89.44
+        89.46
       ],
       "1M": [
         86.9,
@@ -419,7 +419,7 @@ export const MARKET_TILES: MarketTile[] = [
         85.42,
         88.37,
         88.63,
-        89.44
+        89.46
       ],
       "YTD": [
         80.74,
@@ -447,7 +447,7 @@ export const MARKET_TILES: MarketTile[] = [
         91.48,
         83.43,
         89.51,
-        89.44
+        89.46
       ],
       "6M": [
         96.97,
@@ -475,48 +475,48 @@ export const MARKET_TILES: MarketTile[] = [
         89.93,
         89.51,
         86.36,
-        89.44
+        89.46
       ],
       "1Y": [
-        80.46,
-        80.98,
-        82.92,
-        85.04,
-        84.86,
+        81.14,
+        80.74,
+        82.86,
+        85.42,
+        84.56,
         86.09,
-        87.49,
-        93.97,
-        91.2,
-        92.48,
-        85.89,
-        84.19,
-        84.08,
+        86.1,
+        93.37,
+        91.47,
+        92.37,
+        84.77,
+        83.36,
+        81.2,
         82.71,
         85.29,
         88.13,
-        89.41,
-        87.07,
-        89.1,
-        90.99,
-        92.06,
-        91.37,
+        90.19,
+        87.32,
+        88.3,
+        92.22,
+        91.07,
+        91.61,
         92.96,
         90.72,
         92.71,
         96.97,
-        92.8,
-        95.27,
-        92.72,
-        90.43,
+        93.21,
+        93.07,
+        93.89,
+        92.74,
         91.51,
         92.91,
         96.05,
         98.17,
         94.84,
         95.88,
-        98.28,
-        97.58,
         97.96,
+        96.92,
+        98.78,
         96.83,
         99.3,
         97.32,
@@ -524,21 +524,21 @@ export const MARKET_TILES: MarketTile[] = [
         94.28,
         92.84,
         91.48,
-        91.76,
+        89.85,
         83.43,
         89.93,
         89.51,
         86.36,
-        89.44
+        89.46
       ]
     },
     "flow1W": {
-      "usd": 0,
-      "pct": 0
+      "usd": -80514000,
+      "pct": -0.36
     },
     "flow1M": {
-      "usd": -550056000,
-      "pct": -2.38
+      "usd": -657531000,
+      "pct": -2.84
     },
     "note": "The largest developed market outside the US. Governance reform, real wage growth and the end of the negative-rate era pulled global allocators back after decades of neglect. The yen is the swing factor: this fund is unhedged, so currency moves show up in the return."
   },
@@ -549,15 +549,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI China ETF",
-    "price": 46.76,
+    "price": 46.9,
     "aum": 5413842944,
     "thin": false,
     "returns": {
-      "1W": 1.87,
-      "1M": 1.6,
-      "YTD": -22.2,
-      "6M": -11.5,
-      "1Y": -23.2
+      "1W": 2.18,
+      "1M": 1.9,
+      "YTD": -21.9,
+      "6M": -11.3,
+      "1Y": -22.7
     },
     "history": {
       "1W": [
@@ -565,7 +565,7 @@ export const MARKET_TILES: MarketTile[] = [
         45.88,
         46.26,
         46.41,
-        46.76
+        46.9
       ],
       "1M": [
         47.06,
@@ -587,7 +587,7 @@ export const MARKET_TILES: MarketTile[] = [
         45.88,
         46.26,
         46.41,
-        46.76
+        46.9
       ],
       "YTD": [
         60.07,
@@ -615,7 +615,7 @@ export const MARKET_TILES: MarketTile[] = [
         51.52,
         46.02,
         46.99,
-        46.76
+        46.9
       ],
       "6M": [
         52.86,
@@ -643,48 +643,48 @@ export const MARKET_TILES: MarketTile[] = [
         47.75,
         46.99,
         46.82,
-        46.76
+        46.9
       ],
       "1Y": [
-        60.89,
-        60.58,
-        61.88,
-        63.55,
-        62.78,
+        60.67,
+        60.07,
+        62.28,
+        63.59,
+        62.74,
         64.23,
-        60.31,
-        61.93,
-        60.72,
-        59.23,
-        56.18,
-        57.68,
-        56.81,
+        60.1,
+        60.58,
+        61.01,
+        59.06,
+        56.72,
+        57.78,
+        55.21,
         55.04,
         55.84,
         57.18,
-        58.69,
-        57.27,
-        57.57,
-        58.33,
-        58.1,
-        55.96,
+        59.29,
+        57.81,
+        57.72,
+        58.32,
+        56.64,
+        55.54,
         55.1,
         54.44,
         54.83,
         52.86,
-        50.48,
-        52.02,
-        52.53,
-        54.08,
+        50.79,
+        51.78,
+        53.23,
+        54,
         54.26,
         55.9,
         56.93,
         55.06,
         54.93,
         54.72,
-        54.91,
-        53.32,
-        54,
+        53.95,
+        52.91,
+        54.25,
         52.54,
         52.28,
         52.15,
@@ -692,20 +692,20 @@ export const MARKET_TILES: MarketTile[] = [
         49.12,
         49.59,
         51.52,
-        49.57,
+        49.05,
         46.02,
         47.75,
         46.99,
         46.82,
-        46.76
+        46.9
       ]
     },
     "flow1W": {
-      "usd": 37408000,
+      "usd": 37520000,
       "pct": 0.71
     },
     "flow1M": {
-      "usd": 65464000,
+      "usd": 65660000,
       "pct": 1.24
     },
     "note": "Broad China through offshore listings, the shares global money can actually buy: Hong Kong lists and US ADRs, led by the internet platforms. This is the tile that moves when foreign sentiment on China turns."
@@ -717,15 +717,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI China A ETF",
-    "price": 30.37,
+    "price": 30.25,
     "aum": 158541472,
     "thin": false,
     "returns": {
-      "1W": 1.1,
-      "1M": 2.8,
-      "YTD": -12.2,
-      "6M": -21.5,
-      "1Y": -11.3
+      "1W": 0.7,
+      "1M": 2.4,
+      "YTD": -12.5,
+      "6M": -21.8,
+      "1Y": -11.8
     },
     "history": {
       "1W": [
@@ -733,7 +733,7 @@ export const MARKET_TILES: MarketTile[] = [
         30.37,
         30.44,
         30.44,
-        30.37
+        30.25
       ],
       "1M": [
         30.33,
@@ -755,7 +755,7 @@ export const MARKET_TILES: MarketTile[] = [
         30.37,
         30.44,
         30.44,
-        30.37
+        30.25
       ],
       "YTD": [
         34.58,
@@ -783,7 +783,7 @@ export const MARKET_TILES: MarketTile[] = [
         31.37,
         29.55,
         30.58,
-        30.37
+        30.25
       ],
       "6M": [
         38.67,
@@ -811,48 +811,48 @@ export const MARKET_TILES: MarketTile[] = [
         31.51,
         30.58,
         30.65,
-        30.37
+        30.25
       ],
       "1Y": [
-        34.24,
-        34.59,
-        35.5,
-        35.6,
-        35.78,
+        34.31,
+        34.58,
+        35.49,
+        35.87,
+        35.55,
         35.89,
-        35.14,
-        35.76,
-        35.62,
-        35.96,
-        35.09,
-        35.52,
-        34.72,
+        34.84,
+        35.56,
+        35.79,
+        36.15,
+        34.94,
+        35.35,
+        33.85,
         33.6,
         34.06,
         35.28,
-        36.03,
-        36.62,
-        36.87,
-        37.36,
-        37.81,
-        36.85,
+        36.46,
+        36.49,
+        37.1,
+        37.59,
+        37.14,
+        37.02,
         37.55,
         36.36,
         36.91,
         38.67,
-        37.45,
-        36.98,
-        35.66,
-        34.84,
+        37.77,
+        36.53,
+        36.64,
+        35.87,
         35.56,
         34.98,
         36.45,
         36.64,
         35.21,
         36.01,
-        35.48,
-        34.68,
-        35.64,
+        35.17,
+        34.59,
+        35.56,
         33.69,
         33.68,
         32.93,
@@ -860,20 +860,20 @@ export const MARKET_TILES: MarketTile[] = [
         31.68,
         30.51,
         31.37,
-        30.83,
+        30.37,
         29.55,
         31.51,
         30.58,
         30.65,
-        30.37
+        30.25
       ]
     },
     "flow1W": {
-      "usd": 6074000,
+      "usd": 6050000,
       "pct": 4
     },
     "flow1M": {
-      "usd": 1518500,
+      "usd": 1512500,
       "pct": 0.97
     },
     "note": "Onshore Shanghai and Shenzhen A-shares, the market domestic Chinese money trades. Read it against the China tile: onshore and offshore China regularly disagree, and the gap between the two is its own signal about who is buying, locals or foreigners."
@@ -885,15 +885,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Hong Kong ETF",
-    "price": 21.48,
+    "price": 21.87,
     "aum": 1333076736,
     "thin": false,
     "returns": {
-      "1W": 1.51,
-      "1M": -2.5,
-      "YTD": 1.1,
-      "6M": 0.7,
-      "1Y": -0.7
+      "1W": 3.36,
+      "1M": -0.7,
+      "YTD": 2.9,
+      "6M": 2.5,
+      "1Y": 0.7
     },
     "history": {
       "1W": [
@@ -901,7 +901,7 @@ export const MARKET_TILES: MarketTile[] = [
         21.14,
         21.34,
         21.41,
-        21.48
+        21.87
       ],
       "1M": [
         22.26,
@@ -923,7 +923,7 @@ export const MARKET_TILES: MarketTile[] = [
         21.14,
         21.34,
         21.41,
-        21.48
+        21.87
       ],
       "YTD": [
         21.25,
@@ -951,7 +951,7 @@ export const MARKET_TILES: MarketTile[] = [
         23.38,
         22.02,
         22.56,
-        21.48
+        21.87
       ],
       "6M": [
         21.33,
@@ -979,48 +979,48 @@ export const MARKET_TILES: MarketTile[] = [
         22.36,
         22.56,
         21.66,
-        21.48
+        21.87
       ],
       "1Y": [
-        21.64,
-        21.53,
-        22.06,
-        22.47,
-        22.64,
+        21.71,
+        21.25,
+        22.13,
+        22.81,
+        22.63,
         23.72,
-        23.5,
-        23.8,
-        23.58,
-        23.87,
-        23.15,
-        22.88,
-        22.83,
+        23.33,
+        23.33,
+        23.76,
+        24.21,
+        23.17,
+        22.76,
+        22.32,
         22.57,
         23.16,
         23.88,
-        23.39,
-        23.26,
-        23.72,
-        24.34,
-        24.42,
-        23.83,
+        23.47,
+        23.36,
+        23.78,
+        24.28,
+        24.06,
+        23.49,
         23.11,
         21.82,
         22,
         21.33,
-        21.09,
-        21.23,
-        21.3,
-        22.14,
+        21.07,
+        21.07,
+        21.67,
+        22.3,
         22.78,
         22.92,
         22.8,
         22.49,
         23.24,
         22.91,
-        23.2,
-        22.72,
-        22.76,
+        22.93,
+        22.47,
+        22.84,
         22.41,
         21.77,
         21.96,
@@ -1028,21 +1028,21 @@ export const MARKET_TILES: MarketTile[] = [
         21.95,
         22.55,
         23.38,
-        23.06,
+        22.93,
         22.02,
         22.36,
         22.56,
         21.66,
-        21.48
+        21.87
       ]
     },
     "flow1W": {
-      "usd": 19332000,
-      "pct": 1.51
+      "usd": 9841500,
+      "pct": 0.75
     },
     "flow1M": {
-      "usd": 40275000,
-      "pct": 3.2
+      "usd": 45927000,
+      "pct": 3.59
     },
     "note": "Hong Kong is not a China duplicate: property, insurance and the exchange itself, priced in a USD-pegged currency. It is the rate-sensitive, capital-markets face of the region."
   },
@@ -1053,15 +1053,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Taiwan ETF",
-    "price": 79.14,
+    "price": 75.91,
     "aum": 8695307264,
     "thin": false,
     "returns": {
-      "1W": 11.59,
-      "1M": 5.8,
-      "YTD": 24.6,
-      "6M": -29,
-      "1Y": 27.7
+      "1W": 7.04,
+      "1M": 1.5,
+      "YTD": 19.5,
+      "6M": -31.9,
+      "1Y": 21.5
     },
     "history": {
       "1W": [
@@ -1069,7 +1069,7 @@ export const MARKET_TILES: MarketTile[] = [
         75.35,
         80.3,
         78.58,
-        79.14
+        75.91
       ],
       "1M": [
         88.21,
@@ -1091,7 +1091,7 @@ export const MARKET_TILES: MarketTile[] = [
         75.35,
         80.3,
         78.58,
-        79.14
+        75.91
       ],
       "YTD": [
         63.53,
@@ -1119,7 +1119,7 @@ export const MARKET_TILES: MarketTile[] = [
         95.65,
         74.77,
         84.87,
-        79.14
+        75.91
       ],
       "6M": [
         111.53,
@@ -1147,48 +1147,48 @@ export const MARKET_TILES: MarketTile[] = [
         90.91,
         84.87,
         80.57,
-        79.14
+        75.91
       ],
       "1Y": [
-        61.98,
-        63.71,
-        65.59,
-        66.51,
-        68.25,
+        62.5,
+        63.53,
+        65.44,
+        67.29,
+        69.71,
         69.83,
-        68.15,
-        73.35,
-        72.67,
-        76.14,
-        70.4,
-        69.76,
-        72.14,
+        67.86,
+        72.56,
+        74.38,
+        75.67,
+        69.52,
+        69.99,
+        69.74,
         70.1,
         70.77,
         76.94,
-        81.35,
-        84.24,
-        89.88,
-        94.31,
-        95.48,
-        94.47,
+        83.22,
+        88.09,
+        89.97,
+        96.11,
+        91.28,
+        96.84,
         102.78,
         98.08,
         102.62,
         111.53,
-        102.81,
-        107.27,
+        105.79,
         101.88,
-        95.94,
+        101.88,
+        100.58,
         97.81,
         97.98,
         102.18,
         107.8,
         103.33,
         108.03,
-        112.18,
-        107.21,
-        115.64,
+        111.54,
+        106.67,
+        115.11,
         114.17,
         118,
         114.27,
@@ -1196,21 +1196,21 @@ export const MARKET_TILES: MarketTile[] = [
         105.61,
         100.66,
         95.65,
-        97.38,
+        90.8,
         74.77,
         90.91,
         84.87,
         80.57,
-        79.14
+        75.91
       ]
     },
     "flow1W": {
-      "usd": 71226000,
-      "pct": 0.97
+      "usd": 144229000,
+      "pct": 2.06
     },
     "flow1M": {
-      "usd": -284904000,
-      "pct": -3.72
+      "usd": -197366000,
+      "pct": -2.68
     },
     "note": "Taiwan is the semiconductor supply chain wearing a flag. TSMC dominates this fund outright, so the tile doubles as a read on global chip demand, with geopolitical risk permanently in the price."
   },
@@ -1221,15 +1221,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI South Korea ETF",
-    "price": 127.41,
+    "price": 124.61,
     "aum": 21188814848,
     "thin": false,
     "returns": {
-      "1W": 6.78,
-      "1M": 3.4,
-      "YTD": 31.1,
-      "6M": -41.8,
-      "1Y": 38.9
+      "1W": 4.43,
+      "1M": 1.1,
+      "YTD": 28.2,
+      "6M": -43.1,
+      "1Y": 34.4
     },
     "history": {
       "1W": [
@@ -1237,7 +1237,7 @@ export const MARKET_TILES: MarketTile[] = [
         123.53,
         128.78,
         125.38,
-        127.41
+        124.61
       ],
       "1M": [
         135.72,
@@ -1259,7 +1259,7 @@ export const MARKET_TILES: MarketTile[] = [
         123.53,
         128.78,
         125.38,
-        127.41
+        124.61
       ],
       "YTD": [
         97.22,
@@ -1287,7 +1287,7 @@ export const MARKET_TILES: MarketTile[] = [
         142.1,
         123.26,
         144.15,
-        127.41
+        124.61
       ],
       "6M": [
         219.02,
@@ -1315,48 +1315,48 @@ export const MARKET_TILES: MarketTile[] = [
         144.75,
         144.15,
         139.47,
-        127.41
+        124.61
       ],
       "1Y": [
-        91.75,
-        98.62,
-        107.03,
-        109.64,
-        115.99,
+        92.7,
+        97.22,
+        106.59,
+        111.05,
+        117.97,
         124.5,
-        120.26,
-        130.6,
-        135.21,
-        150.41,
-        125.74,
-        123.5,
-        134.82,
+        120.21,
+        130.8,
+        141.88,
+        151.37,
+        126.73,
+        124.15,
+        125.78,
         119.99,
         122.87,
         138.73,
-        147.47,
-        150.59,
-        160.76,
-        176.75,
-        190.52,
-        186.42,
+        152.33,
+        154.57,
+        162,
+        190.2,
+        178.86,
+        182.03,
         205.83,
         175.19,
         197.45,
         219.02,
-        197.28,
-        189.85,
-        168.02,
-        162.86,
+        197.5,
+        181.29,
+        176.98,
+        172.9,
         161.2,
         160.24,
         163.12,
         185.1,
         173.64,
         180.86,
-        188.87,
-        176.22,
-        189.16,
+        189.91,
+        176.49,
+        192.62,
         183.58,
         191.46,
         170.11,
@@ -1364,21 +1364,21 @@ export const MARKET_TILES: MarketTile[] = [
         152.72,
         151.62,
         142.1,
-        142.78,
+        136.55,
         123.26,
         144.75,
         144.15,
         139.47,
-        127.41
+        124.61
       ]
     },
     "flow1W": {
-      "usd": 273931500,
-      "pct": 1.47
+      "usd": 398752000,
+      "pct": 2.21
     },
     "flow1M": {
-      "usd": 407712000,
-      "pct": 2.21
+      "usd": 411213000,
+      "pct": 2.28
     },
     "note": "South Korea is memory chips, batteries and autos, with Samsung towering over the index. Cheap on paper for years (the Korea discount), it re-rates in bursts whenever governance reform or a chip upcycle gets credible."
   },
@@ -1389,15 +1389,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI India ETF",
-    "price": 52.64,
+    "price": 52.29,
     "aum": 7603914240,
     "thin": false,
     "returns": {
-      "1W": -1.11,
-      "1M": -0.5,
-      "YTD": -2.6,
-      "6M": 5.4,
-      "1Y": -2.9
+      "1W": -1.77,
+      "1M": -1.2,
+      "YTD": -3.3,
+      "6M": 4.7,
+      "1Y": -4
     },
     "history": {
       "1W": [
@@ -1405,7 +1405,7 @@ export const MARKET_TILES: MarketTile[] = [
         52.8,
         53.01,
         52.92,
-        52.64
+        52.29
       ],
       "1M": [
         52.14,
@@ -1427,7 +1427,7 @@ export const MARKET_TILES: MarketTile[] = [
         52.8,
         53.01,
         52.92,
-        52.64
+        52.29
       ],
       "YTD": [
         54.05,
@@ -1455,7 +1455,7 @@ export const MARKET_TILES: MarketTile[] = [
         51.41,
         52.9,
         52.98,
-        52.64
+        52.29
       ],
       "6M": [
         49.92,
@@ -1483,48 +1483,48 @@ export const MARKET_TILES: MarketTile[] = [
         53.43,
         52.98,
         53.3,
-        52.64
+        52.29
       ],
       "1Y": [
-        54.19,
-        53.64,
-        54.2,
-        53.25,
-        51.8,
+        54.47,
+        54.05,
+        53.72,
+        53.22,
+        51.24,
         51.61,
-        53.44,
-        53.53,
-        52.3,
-        52.58,
-        50.37,
-        48.52,
-        47.52,
+        52.95,
+        53.11,
+        53.42,
+        52.27,
+        49.99,
+        48.06,
+        46.59,
         46.61,
         46.65,
         49.34,
-        50,
-        49.41,
-        49.42,
-        49.82,
-        48.36,
-        48.03,
+        51.28,
+        49.58,
+        49.12,
+        49.84,
+        47.99,
+        48.39,
         48.56,
         47.34,
         48.33,
         49.92,
-        49.56,
-        49.88,
-        48.79,
-        48.55,
+        49.18,
+        49.33,
+        48.73,
+        48.78,
         48.89,
         50.16,
         50.14,
         49.58,
         49.35,
         49.7,
-        49.91,
-        48.43,
-        48.5,
+        49.09,
+        47.59,
+        48.29,
         47.09,
         46.57,
         46.36,
@@ -1532,21 +1532,21 @@ export const MARKET_TILES: MarketTile[] = [
         46.59,
         48.45,
         51.41,
-        51.45,
+        51.56,
         52.9,
         53.43,
         52.98,
         53.3,
-        52.64
+        52.29
       ]
     },
     "flow1W": {
-      "usd": 163184000,
-      "pct": 2.17
+      "usd": 26145000,
+      "pct": 0.34
     },
     "flow1M": {
-      "usd": 492184000,
-      "pct": 6.83
+      "usd": 499369500,
+      "pct": 6.98
     },
     "note": "The structural growth story of the decade: demographics, infrastructure build-out and a deep domestic investor base. India trades at a premium multiple, so flows here tell you how much growth investors are willing to pay for."
   },
@@ -1557,15 +1557,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Singapore ETF",
-    "price": 26.8,
+    "price": 26.77,
     "aum": 851679936,
     "thin": false,
     "returns": {
-      "1W": 1.55,
-      "1M": -3.6,
-      "YTD": -2.6,
-      "6M": -10,
-      "1Y": -2.1
+      "1W": 1.44,
+      "1M": -3.7,
+      "YTD": -2.7,
+      "6M": -10.1,
+      "1Y": -2.9
     },
     "history": {
       "1W": [
@@ -1573,7 +1573,7 @@ export const MARKET_TILES: MarketTile[] = [
         26.47,
         26.57,
         26.52,
-        26.8
+        26.77
       ],
       "1M": [
         28.44,
@@ -1595,7 +1595,7 @@ export const MARKET_TILES: MarketTile[] = [
         26.47,
         26.57,
         26.52,
-        26.8
+        26.77
       ],
       "YTD": [
         27.51,
@@ -1623,7 +1623,7 @@ export const MARKET_TILES: MarketTile[] = [
         30.41,
         27.8,
         27.97,
-        26.8
+        26.77
       ],
       "6M": [
         29.79,
@@ -1651,48 +1651,48 @@ export const MARKET_TILES: MarketTile[] = [
         28.38,
         27.97,
         27.32,
-        26.8
+        26.77
       ],
       "1Y": [
-        27.38,
-        27.74,
-        28.64,
-        28.12,
-        28.07,
+        27.57,
+        27.51,
+        28.26,
+        28.05,
+        28.57,
         28.83,
         28.11,
-        28.98,
-        29.02,
-        28.8,
+        28.65,
+        29.43,
+        28.77,
         27.26,
-        27.42,
-        28.24,
+        27.13,
+        27.36,
         27.61,
         28.29,
         28.98,
-        29.15,
-        28.74,
-        28.98,
-        28.66,
-        29.08,
-        29.51,
+        29.41,
+        28.78,
+        28.92,
+        28.89,
+        28.95,
+        29.47,
         29.49,
         28.67,
         29.15,
         29.79,
-        29.66,
-        30.28,
-        31.43,
-        31.36,
+        29.83,
+        30.66,
+        31.63,
+        31.61,
         31.88,
         32.38,
         33.17,
         33.92,
         33.74,
         34.17,
-        34.57,
-        33.64,
-        33.16,
+        34.27,
+        33.13,
+        33.59,
         33.56,
         33.26,
         31.55,
@@ -1700,20 +1700,20 @@ export const MARKET_TILES: MarketTile[] = [
         30.97,
         30.28,
         30.41,
-        30.15,
+        29.6,
         27.8,
         28.38,
         27.97,
         27.32,
-        26.8
+        26.77
       ]
     },
     "flow1W": {
-      "usd": -17420000,
+      "usd": -17400500,
       "pct": -2.29
     },
     "flow1M": {
-      "usd": -72360000,
+      "usd": -72279000,
       "pct": -8.87
     },
     "note": "Singapore is the safe harbor of Asia: banks and REITs in a AAA-run city state. It rarely leads a rally, but money parks here when the region gets rough."
@@ -1733,7 +1733,7 @@ export const MARKET_TILES: MarketTile[] = [
       "1M": -0.2,
       "YTD": -46,
       "6M": -17,
-      "1Y": -46
+      "1Y": -45.6
     },
     "history": {
       "1W": [
@@ -1822,45 +1822,45 @@ export const MARKET_TILES: MarketTile[] = [
         10.09
       ],
       "1Y": [
-        18.68,
-        18.67,
-        19.03,
-        19.14,
-        19.05,
+        18.56,
+        18.7,
+        18.99,
+        19.22,
+        19.01,
         17.58,
-        17.79,
-        18.09,
-        17.83,
+        17.51,
         17.89,
-        16.66,
-        15.86,
-        15.33,
+        18.06,
+        17.82,
+        16.21,
+        15.52,
+        15.12,
         15.61,
         15.54,
         16,
-        16.22,
-        15.74,
-        14.93,
-        15.11,
-        14.31,
-        13.08,
+        16.54,
+        15.36,
+        14.96,
+        14.89,
+        14.14,
+        13.09,
         12.72,
         11.23,
         12.34,
         12.15,
-        11.86,
-        11.81,
-        11.98,
-        12.53,
+        11.65,
+        12.02,
+        12.07,
+        12.7,
         12.14,
         12.47,
         12.75,
         12.6,
         12.65,
         12.73,
-        13.06,
-        12.92,
-        12.36,
+        13.22,
+        12.79,
+        12.16,
         11.87,
         11.92,
         11.67,
@@ -1868,7 +1868,7 @@ export const MARKET_TILES: MarketTile[] = [
         10.52,
         10.03,
         10.31,
-        10.6,
+        10.51,
         10.11,
         10.84,
         10.66,
@@ -1893,15 +1893,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Malaysia ETF",
-    "price": 23.99,
+    "price": 24.45,
     "aum": 267785936,
     "thin": false,
     "returns": {
-      "1W": 0,
-      "1M": -4.8,
-      "YTD": -12.3,
-      "6M": -11.3,
-      "1Y": -12.5
+      "1W": 1.92,
+      "1M": -2.9,
+      "YTD": -10.6,
+      "6M": -9.6,
+      "1Y": -11.2
     },
     "history": {
       "1W": [
@@ -1909,7 +1909,7 @@ export const MARKET_TILES: MarketTile[] = [
         23.85,
         24.02,
         24.11,
-        23.99
+        24.45
       ],
       "1M": [
         25.56,
@@ -1931,7 +1931,7 @@ export const MARKET_TILES: MarketTile[] = [
         23.85,
         24.02,
         24.11,
-        23.99
+        24.45
       ],
       "YTD": [
         27.36,
@@ -1959,7 +1959,7 @@ export const MARKET_TILES: MarketTile[] = [
         27.24,
         25.19,
         25.36,
-        23.99
+        24.45
       ],
       "6M": [
         27.06,
@@ -1987,48 +1987,48 @@ export const MARKET_TILES: MarketTile[] = [
         26.47,
         25.36,
         24.47,
-        23.99
+        24.45
       ],
       "1Y": [
-        27.41,
-        27.57,
-        27.43,
-        28.2,
-        28.43,
+        27.53,
+        27.36,
+        27.36,
+        28.28,
+        28.78,
         29.27,
-        29.49,
-        29.98,
-        29.82,
-        29.65,
-        28.54,
-        28.53,
-        29.52,
+        29.18,
+        29.71,
+        30.13,
+        29.22,
+        28.49,
+        28.64,
+        28.94,
         28.28,
         28.34,
         28.65,
-        28.77,
-        29.21,
-        29.37,
-        30.42,
-        30.21,
-        29.31,
+        29.16,
+        29.39,
+        29.51,
+        30.31,
+        29.7,
+        29.24,
         28.57,
         27.91,
         28.15,
         27.06,
-        26.91,
-        27.24,
-        27.5,
-        27.91,
+        27.03,
+        27.16,
+        28.09,
+        27.94,
         27.88,
         28.11,
         28.04,
         28.11,
         28.6,
         28.39,
-        28.15,
-        27.84,
-        27.66,
+        28.11,
+        27.55,
+        28,
         27.67,
         27.12,
         26.79,
@@ -2036,20 +2036,20 @@ export const MARKET_TILES: MarketTile[] = [
         26.59,
         26.97,
         27.24,
-        26.17,
+        26.11,
         25.19,
         26.47,
         25.36,
         24.47,
-        23.99
+        24.45
       ]
     },
     "flow1W": {
-      "usd": -12594750,
+      "usd": -12836250,
       "pct": -5.15
     },
     "flow1M": {
-      "usd": -10795500,
+      "usd": -11002500,
       "pct": -4.44
     },
     "note": "Malaysia is one of the quieter ASEAN markets: banks, utilities and a data-center construction wave. Low drama, moderate beta, occasionally rediscovered by regional flows."
@@ -2061,15 +2061,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Thailand ETF",
-    "price": 64.58,
+    "price": 64.97,
     "aum": 299661664,
     "thin": false,
     "returns": {
-      "1W": 1.62,
-      "1M": 0.3,
-      "YTD": 8.2,
-      "6M": -9.6,
-      "1Y": 6.4
+      "1W": 2.23,
+      "1M": 0.9,
+      "YTD": 8.9,
+      "6M": -9.1,
+      "1Y": 6.6
     },
     "history": {
       "1W": [
@@ -2077,7 +2077,7 @@ export const MARKET_TILES: MarketTile[] = [
         63.84,
         64.78,
         64.18,
-        64.58
+        64.97
       ],
       "1M": [
         66.01,
@@ -2099,7 +2099,7 @@ export const MARKET_TILES: MarketTile[] = [
         63.84,
         64.78,
         64.18,
-        64.58
+        64.97
       ],
       "YTD": [
         59.67,
@@ -2127,7 +2127,7 @@ export const MARKET_TILES: MarketTile[] = [
         67.76,
         64.41,
         65.73,
-        64.58
+        64.97
       ],
       "6M": [
         71.46,
@@ -2155,48 +2155,48 @@ export const MARKET_TILES: MarketTile[] = [
         66.43,
         65.73,
         64.72,
-        64.58
+        64.97
       ],
       "1Y": [
-        60.71,
-        59.91,
-        60.94,
-        59.14,
-        63.54,
+        60.93,
+        59.67,
+        59.64,
+        60.31,
+        63.86,
         63.95,
-        64.05,
-        69.33,
-        72.72,
-        74.81,
-        66.74,
-        65.9,
-        66.04,
+        63.85,
+        70,
+        72.4,
+        75.05,
+        65.69,
+        65.3,
+        65.2,
         65.61,
         68.45,
         71.71,
-        70.84,
-        68.51,
-        70.71,
-        71.2,
-        73.2,
-        72.44,
+        71.96,
+        69.16,
+        70.91,
+        71.76,
+        71.09,
+        72.59,
         73.46,
         72.53,
         74.53,
         71.46,
-        69.11,
-        72.91,
-        72.33,
-        73.02,
+        70.81,
+        71.9,
+        72.73,
+        73.53,
         71.93,
         72.95,
         73.7,
         73.88,
         73.47,
         72.37,
-        73.39,
-        73.41,
-        73.49,
+        75.06,
+        72.39,
+        74.52,
         72.52,
         71.48,
         71.36,
@@ -2204,20 +2204,20 @@ export const MARKET_TILES: MarketTile[] = [
         71.71,
         68.2,
         67.76,
-        67.98,
+        67.47,
         64.41,
         66.43,
         65.73,
         64.72,
-        64.58
+        64.97
       ]
     },
     "flow1W": {
-      "usd": 51664000,
-      "pct": 17.78
+      "usd": 0,
+      "pct": 0
     },
     "flow1M": {
-      "usd": 45206000,
+      "usd": 45479000,
       "pct": 15.22
     },
     "note": "Thailand leans on tourism, banks and energy. It has spent years out of favor, which makes any sustained inflow here a genuine change-of-mind signal rather than momentum chasing."
@@ -2229,15 +2229,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Asia",
     "kind": "country",
     "name": "iShares MSCI Philippines ETF",
-    "price": 21.22,
+    "price": 21.41,
     "aum": 147848256,
     "thin": false,
     "returns": {
-      "1W": -0.89,
-      "1M": 3.4,
-      "YTD": -14.8,
-      "6M": -14.2,
-      "1Y": -15
+      "1W": 0,
+      "1M": 4.3,
+      "YTD": -14.1,
+      "6M": -13.4,
+      "1Y": -14.1
     },
     "history": {
       "1W": [
@@ -2245,7 +2245,7 @@ export const MARKET_TILES: MarketTile[] = [
         21.23,
         21.37,
         21.48,
-        21.22
+        21.41
       ],
       "1M": [
         21.24,
@@ -2267,7 +2267,7 @@ export const MARKET_TILES: MarketTile[] = [
         21.23,
         21.37,
         21.48,
-        21.22
+        21.41
       ],
       "YTD": [
         24.92,
@@ -2295,7 +2295,7 @@ export const MARKET_TILES: MarketTile[] = [
         22.86,
         20.53,
         21.57,
-        21.22
+        21.41
       ],
       "6M": [
         24.73,
@@ -2323,38 +2323,38 @@ export const MARKET_TILES: MarketTile[] = [
         21.72,
         21.57,
         21.44,
-        21.22
+        21.41
       ],
       "1Y": [
-        24.96,
-        25.06,
-        25.92,
-        26.04,
-        26.35,
+        24.93,
+        24.92,
+        26.08,
+        26.38,
+        26.21,
         25.65,
-        26.33,
-        27.25,
-        26.83,
-        28.15,
-        26.13,
-        25.07,
-        24.69,
+        26.45,
+        26.94,
+        27.16,
+        27.91,
+        25.32,
+        24.97,
+        24.23,
         24.56,
         24.68,
         25.49,
-        25.32,
-        24.81,
-        24.2,
-        25.17,
-        24.8,
-        24.63,
+        25.51,
+        24.71,
+        24.31,
+        25.21,
+        24.64,
+        24.72,
         23.86,
         24.33,
         25,
         24.73,
-        24.41,
-        25.02,
-        24.93,
+        24.65,
+        24.94,
+        25.18,
         25.68,
         25.39,
         26.02,
@@ -2362,9 +2362,9 @@ export const MARKET_TILES: MarketTile[] = [
         25.46,
         25.24,
         23.75,
-        24.25,
-        24.14,
-        23.31,
+        24.36,
+        23.9,
+        23.35,
         23.11,
         23,
         22.92,
@@ -2372,20 +2372,20 @@ export const MARKET_TILES: MarketTile[] = [
         22.3,
         22.41,
         22.86,
-        21.99,
+        21.39,
         20.53,
         21.72,
         21.57,
         21.44,
-        21.22
+        21.41
       ]
     },
     "flow1W": {
-      "usd": 1061000,
+      "usd": 1070500,
       "pct": 0.72
     },
     "flow1M": {
-      "usd": 5305000,
+      "usd": 5352500,
       "pct": 3.7
     },
     "note": "The Philippines is a small, domestically driven market: conglomerates, banks and property, powered by remittances and services. Thin fund, thin liquidity, treat single-day moves with suspicion."
@@ -2397,15 +2397,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Latin America",
     "kind": "country",
     "name": "iShares MSCI Brazil ETF",
-    "price": 30.13,
+    "price": 29.94,
     "aum": 9091560448,
     "thin": false,
     "returns": {
-      "1W": 4.95,
-      "1M": 5.6,
-      "YTD": -5.2,
-      "6M": -12.1,
-      "1Y": -2.7
+      "1W": 4.28,
+      "1M": 4.9,
+      "YTD": -5.8,
+      "6M": -12.6,
+      "1Y": -5.4
     },
     "history": {
       "1W": [
@@ -2413,7 +2413,7 @@ export const MARKET_TILES: MarketTile[] = [
         28.78,
         29.6,
         29.68,
-        30.13
+        29.94
       ],
       "1M": [
         29.24,
@@ -2435,7 +2435,7 @@ export const MARKET_TILES: MarketTile[] = [
         28.78,
         29.6,
         29.68,
-        30.13
+        29.94
       ],
       "YTD": [
         31.77,
@@ -2463,7 +2463,7 @@ export const MARKET_TILES: MarketTile[] = [
         32.61,
         28.54,
         31.01,
-        30.13
+        29.94
       ],
       "6M": [
         34.27,
@@ -2491,48 +2491,48 @@ export const MARKET_TILES: MarketTile[] = [
         33.27,
         31.01,
         29.83,
-        30.13
+        29.94
       ],
       "1Y": [
-        30.97,
-        31.99,
-        32.7,
-        33.16,
-        35.95,
+        31.65,
+        31.77,
+        32.88,
+        33.36,
+        36.59,
         38.12,
-        36.98,
-        39.16,
-        38.61,
-        39.1,
-        36.36,
-        36.12,
-        36.5,
+        36.91,
+        38.49,
+        39.37,
+        38.73,
+        36.28,
+        35.49,
+        35.06,
         36.8,
         38.35,
         41.33,
-        41.47,
-        40.09,
-        39.7,
-        38.8,
-        37.13,
-        37.01,
+        41.16,
+        39.94,
+        39.43,
+        39.12,
+        36.23,
+        36.37,
         35.91,
         34.01,
         35.1,
         34.27,
-        34.67,
-        34.92,
-        35.39,
-        35.48,
+        34.55,
+        34.64,
+        36.03,
+        35.62,
         35.87,
         36.42,
         35.19,
         33.97,
         35.17,
         36.03,
-        37.86,
-        37.72,
-        38.07,
+        38.61,
+        37.78,
+        38.26,
         36.21,
         42.98,
         43.54,
@@ -2540,21 +2540,21 @@ export const MARKET_TILES: MarketTile[] = [
         34.15,
         32.16,
         32.61,
-        32.22,
+        30.92,
         28.54,
         33.27,
         31.01,
         29.83,
-        30.13
+        29.94
       ]
     },
     "flow1W": {
-      "usd": -329923500,
-      "pct": -4.21
+      "usd": -184131000,
+      "pct": -2.41
     },
     "flow1M": {
-      "usd": -756263000,
-      "pct": -9.15
+      "usd": -763470000,
+      "pct": -9.29
     },
     "note": "Brazil is the heavyweight of Latin America: commodities exporters and high-yielding banks, with politics and the real always part of the trade. When global money rotates into LatAm, it lands here first."
   },
@@ -2565,14 +2565,14 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Latin America",
     "kind": "country",
     "name": "iShares MSCI Mexico ETF",
-    "price": 69.59,
+    "price": 70.65,
     "aum": 1516280960,
     "thin": false,
     "returns": {
-      "1W": 2.47,
-      "1M": -3.6,
-      "YTD": 0.4,
-      "6M": -8.4,
+      "1W": 4.03,
+      "1M": -2.1,
+      "YTD": 1.9,
+      "6M": -7,
       "1Y": -0.5
     },
     "history": {
@@ -2581,7 +2581,7 @@ export const MARKET_TILES: MarketTile[] = [
         67.05,
         68.18,
         68.88,
-        69.59
+        70.65
       ],
       "1M": [
         72.74,
@@ -2603,7 +2603,7 @@ export const MARKET_TILES: MarketTile[] = [
         67.05,
         68.18,
         68.88,
-        69.59
+        70.65
       ],
       "YTD": [
         69.33,
@@ -2631,7 +2631,7 @@ export const MARKET_TILES: MarketTile[] = [
         77.56,
         72.18,
         72.07,
-        69.59
+        70.65
       ],
       "6M": [
         75.96,
@@ -2659,48 +2659,48 @@ export const MARKET_TILES: MarketTile[] = [
         73.5,
         72.07,
         69.6,
-        69.59
+        70.65
       ],
       "1Y": [
-        69.95,
-        69.49,
-        69.92,
-        73.38,
-        75.75,
+        71.04,
+        69.33,
+        70.48,
+        73.25,
+        76.08,
         78.45,
-        77.22,
-        80.7,
-        79.94,
-        80.66,
-        75.25,
-        72.17,
-        72.18,
+        76.83,
+        79.92,
+        81.23,
+        80.94,
+        73.72,
+        71.53,
+        69.87,
         73.29,
         76.11,
         79.51,
-        79.01,
-        77.61,
-        76.44,
-        79.54,
-        79,
-        77.8,
+        79.46,
+        78.47,
+        76.66,
+        79.87,
+        77.21,
+        77.76,
         78.43,
         75.1,
         78.47,
         75.96,
-        75.37,
-        76.43,
-        74.15,
-        75.09,
+        76.12,
+        75.04,
+        75.34,
+        75.84,
         76.54,
         76.55,
         76.93,
         74.91,
         77.15,
         76.72,
-        76.63,
-        74.82,
-        73.7,
+        76.67,
+        74.03,
+        74.46,
         72.37,
         71.87,
         73.24,
@@ -2708,21 +2708,21 @@ export const MARKET_TILES: MarketTile[] = [
         75.3,
         75.88,
         77.56,
-        77.13,
+        76.43,
         72.18,
         73.5,
         72.07,
         69.6,
-        69.59
+        70.65
       ]
     },
     "flow1W": {
-      "usd": -13918000,
-      "pct": -1
+      "usd": -35325000,
+      "pct": -2.49
     },
     "flow1M": {
-      "usd": -83508000,
-      "pct": -5.69
+      "usd": -105975000,
+      "pct": -7.11
     },
     "note": "Mexico is the nearshoring trade: industrials, banks and consumer names tied tightly to the US cycle and to trade policy headlines. It is grouped with Latin America but its economic engine is its northern border."
   },
@@ -2733,15 +2733,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Latin America",
     "kind": "country",
     "name": "Global X MSCI Argentina ETF",
-    "price": 73.25,
+    "price": 74,
     "aum": 525062528,
     "thin": false,
     "returns": {
-      "1W": 5.24,
-      "1M": 13.5,
-      "YTD": -19.9,
-      "6M": -22.7,
-      "1Y": -20.1
+      "1W": 6.32,
+      "1M": 14.6,
+      "YTD": -19,
+      "6M": -21.9,
+      "1Y": -19.6
     },
     "history": {
       "1W": [
@@ -2749,7 +2749,7 @@ export const MARKET_TILES: MarketTile[] = [
         69.51,
         71.53,
         72.04,
-        73.25
+        74
       ],
       "1M": [
         67.36,
@@ -2771,7 +2771,7 @@ export const MARKET_TILES: MarketTile[] = [
         69.51,
         71.53,
         72.04,
-        73.25
+        74
       ],
       "YTD": [
         91.41,
@@ -2799,7 +2799,7 @@ export const MARKET_TILES: MarketTile[] = [
         75.31,
         64.56,
         68.65,
-        73.25
+        74
       ],
       "6M": [
         94.74,
@@ -2827,48 +2827,48 @@ export const MARKET_TILES: MarketTile[] = [
         71.06,
         68.65,
         68.8,
-        73.25
+        74
       ],
       "1Y": [
-        91.66,
-        91.46,
-        91.75,
-        92.32,
-        97.17,
+        92.03,
+        91.41,
+        94.02,
+        91.45,
+        97.6,
         101.47,
-        95.35,
-        95.61,
-        94.21,
-        91.1,
-        86.86,
-        86.67,
-        87.98,
+        91.5,
+        91.29,
+        95.5,
+        89.76,
+        86.54,
+        85.51,
+        85.55,
         87.86,
         93.89,
         94.23,
-        94.17,
-        91.49,
-        91.11,
-        92.52,
-        89.48,
-        92.06,
+        93.76,
+        91.68,
+        89.66,
+        89.49,
+        86.87,
+        90.4,
         97.7,
         91.59,
         97.91,
         94.74,
-        91.3,
-        93.99,
-        94.48,
-        92.85,
+        91.52,
+        92.81,
+        94.74,
+        94.43,
         93.63,
         95.16,
         93.43,
         91.33,
         94.86,
         94.55,
-        96.41,
-        95.45,
-        92.39,
+        95.96,
+        94.5,
+        92.88,
         86.48,
         89.53,
         89.2,
@@ -2876,21 +2876,21 @@ export const MARKET_TILES: MarketTile[] = [
         82.77,
         78.17,
         75.31,
-        73.75,
+        70.55,
         64.56,
         71.06,
         68.65,
         68.8,
-        73.25
+        74
       ]
     },
     "flow1W": {
-      "usd": -20045155,
-      "pct": -3.6
+      "usd": -34435456,
+      "pct": -6.16
     },
     "flow1M": {
-      "usd": -162006952,
-      "pct": -23.19
+      "usd": -181732012,
+      "pct": -25.75
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -2901,15 +2901,15 @@ export const MARKET_TILES: MarketTile[] = [
     "region": "Latin America",
     "kind": "country",
     "name": "iShares MSCI Chile ETF",
-    "price": 34.695,
+    "price": 34.16,
     "aum": 702080320,
     "thin": false,
     "returns": {
-      "1W": -0.67,
-      "1M": 3.6,
-      "YTD": -14.1,
-      "6M": -15,
-      "1Y": -12.8
+      "1W": -2.2,
+      "1M": 2,
+      "YTD": -15.4,
+      "6M": -16.3,
+      "1Y": -14.4
     },
     "history": {
       "1W": [
@@ -2917,7 +2917,7 @@ export const MARKET_TILES: MarketTile[] = [
         34.79,
         34.96,
         34.6,
-        34.7
+        34.16
       ],
       "1M": [
         34.25,
@@ -2939,7 +2939,7 @@ export const MARKET_TILES: MarketTile[] = [
         34.79,
         34.96,
         34.6,
-        34.7
+        34.16
       ],
       "YTD": [
         40.4,
@@ -2967,7 +2967,7 @@ export const MARKET_TILES: MarketTile[] = [
         36.48,
         33.48,
         34.89,
-        34.7
+        34.16
       ],
       "6M": [
         40.82,
@@ -2995,48 +2995,48 @@ export const MARKET_TILES: MarketTile[] = [
         35.05,
         34.89,
         34.84,
-        34.7
+        34.16
       ],
       "1Y": [
-        39.79,
-        40.54,
-        42.39,
-        44.51,
-        46.18,
+        39.92,
+        40.4,
+        42.75,
+        44.15,
+        46.4,
         46.88,
-        45.66,
-        45.35,
-        43.52,
-        44.34,
-        38.97,
-        39.28,
-        39.76,
+        45.19,
+        44.25,
+        43.58,
+        43.5,
+        38.99,
+        38.85,
+        38.06,
         38.4,
         40.04,
         42.45,
-        44.32,
-        42.09,
-        41.76,
-        41.92,
-        40.14,
-        40.75,
+        44.97,
+        42.81,
+        41.52,
+        41.64,
+        39.24,
+        40.29,
         41.98,
         38.62,
         41.5,
         40.82,
-        39.53,
-        39.66,
-        39.38,
-        38.8,
+        39.8,
+        39.89,
+        40.01,
+        39.43,
         39.24,
         39.81,
         40.87,
         40.52,
         42.27,
         40.5,
-        40.84,
-        39.18,
-        39.96,
+        41.08,
+        39.13,
+        40.25,
         38.32,
         38,
         37.78,
@@ -3044,20 +3044,20 @@ export const MARKET_TILES: MarketTile[] = [
         35.56,
         35.46,
         36.48,
-        35.55,
+        35.06,
         33.48,
         35.05,
         34.89,
         34.84,
-        34.7
+        34.16
       ]
     },
     "flow1W": {
-      "usd": 58981500,
-      "pct": 8.85
+      "usd": 1708000,
+      "pct": 0.24
     },
     "flow1M": {
-      "usd": 26021250,
+      "usd": 25620000,
       "pct": 3.72
     },
     "note": "Chile is effectively a copper call with a banking system attached: the lithium story adds a second commodity leg. Small market, big sensitivity to Chinese demand."
@@ -3071,19 +3071,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares Core MSCI Total International Stock ETF",
     "aum": 56662736896,
     "flow1W": {
-      "usd": 938818000,
+      "usd": 936785000,
       "pct": 1.67
     },
     "flow1M": {
-      "usd": 2351432000,
+      "usd": 2346340000,
       "pct": 4.29
     },
     "returns": {
-      "1W": 3.55,
-      "1M": 4,
-      "YTD": 3.7,
-      "6M": -9.7,
-      "1Y": 4.1
+      "1W": 3.33,
+      "1M": 3.8,
+      "YTD": 3.4,
+      "6M": -9.9,
+      "1Y": 3.2
     },
     "history": {
       "1W": [
@@ -3091,7 +3091,7 @@ export const LENS_FUNDS: LensFund[] = [
         85.15,
         86.99,
         86.94,
-        87.74
+        87.55
       ],
       "1M": [
         87.63,
@@ -3113,7 +3113,7 @@ export const LENS_FUNDS: LensFund[] = [
         85.15,
         86.99,
         86.94,
-        87.74
+        87.55
       ],
       "YTD": [
         84.64,
@@ -3141,7 +3141,7 @@ export const LENS_FUNDS: LensFund[] = [
         93.19,
         84.34,
         89.65,
-        87.74
+        87.55
       ],
       "6M": [
         97.19,
@@ -3169,48 +3169,48 @@ export const LENS_FUNDS: LensFund[] = [
         89.61,
         89.65,
         86.62,
-        87.74
+        87.55
       ],
       "1Y": [
-        84.28,
-        84.97,
+        84.8,
+        84.64,
         86.72,
-        88.03,
-        88.65,
+        88.14,
+        89.24,
         90.89,
-        89.99,
-        93.17,
-        92.55,
-        94.24,
-        88.29,
-        86.85,
-        86.34,
+        88.88,
+        92.24,
+        93.62,
+        94.04,
+        87.61,
+        86.05,
+        83.8,
         84.41,
         87.09,
         91.33,
-        92.89,
-        91.76,
-        93.18,
-        94.77,
-        95.56,
-        95.13,
+        94.25,
+        92.67,
+        93.22,
+        96.02,
+        93.39,
+        94.99,
         96.74,
         93.31,
         96.37,
         97.19,
-        94.26,
-        96.2,
-        93.57,
-        92.75,
+        94.79,
+        94.55,
+        94.56,
+        94.45,
         93.6,
         94.98,
         96.93,
         98.14,
         97.4,
         97.42,
-        98.71,
-        95.95,
-        97.49,
+        98.32,
+        95.56,
+        97.9,
         95.95,
         96.1,
         94.57,
@@ -3218,43 +3218,43 @@ export const LENS_FUNDS: LensFund[] = [
         92.49,
         92.56,
         93.19,
-        92.57,
+        90.68,
         84.34,
         89.61,
         89.65,
         86.62,
-        87.74
+        87.55
       ]
     },
     "corrSPY6M": 0.89,
     "countries": [
       {
         "c": "Japan",
-        "w": 15.3
+        "w": 15.31
       },
       {
         "c": "United Kingdom",
-        "w": 8.65
+        "w": 8.72
       },
       {
         "c": "Canada",
-        "w": 8.46
+        "w": 8.5
       },
       {
         "c": "Taiwan",
-        "w": 7.89
+        "w": 7.65
       },
       {
         "c": "Switzerland",
-        "w": 5.56
-      },
-      {
-        "c": "Korea (South)",
-        "w": 5.51
+        "w": 5.61
       },
       {
         "c": "France",
-        "w": 5.34
+        "w": 5.37
+      },
+      {
+        "c": "Korea (South)",
+        "w": 5.32
       },
       {
         "c": "China",
@@ -3262,59 +3262,59 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Germany",
-        "w": 4.79
+        "w": 4.83
       },
       {
         "c": "India",
-        "w": 4.58
+        "w": 4.53
       },
       {
         "c": "Australia",
-        "w": 4.17
+        "w": 4.2
       },
       {
         "c": "Netherlands",
-        "w": 2.88
+        "w": 2.86
       },
       {
         "c": "Sweden",
-        "w": 2.27
+        "w": 2.31
       },
       {
         "c": "Spain",
-        "w": 2.07
+        "w": 2.1
       },
       {
         "c": "Italy",
-        "w": 1.88
-      },
-      {
-        "c": "Brazil",
-        "w": 1.14
+        "w": 1.89
       },
       {
         "c": "Denmark",
+        "w": 1.14
+      },
+      {
+        "c": "Brazil",
         "w": 1.13
       },
       {
         "c": "Hong Kong",
-        "w": 1.02
+        "w": 1.04
       },
       {
         "c": "Singapore",
-        "w": 0.97
+        "w": 0.98
       },
       {
         "c": "Israel",
-        "w": 0.97
+        "w": 0.95
       },
       {
         "c": "South Africa",
-        "w": 0.94
+        "w": 0.93
       },
       {
         "c": "Belgium",
-        "w": 0.77
+        "w": 0.76
       },
       {
         "c": "Saudi Arabia",
@@ -3322,15 +3322,19 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Finland",
-        "w": 0.66
+        "w": 0.67
       },
       {
         "c": "Norway",
-        "w": 0.57
+        "w": 0.58
       },
       {
         "c": "Mexico",
-        "w": 0.53
+        "w": 0.54
+      },
+      {
+        "c": "United Arab Emirates",
+        "w": 0.5
       }
     ]
   },
@@ -3340,19 +3344,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares MSCI EAFE ETF",
     "aum": 75071995904,
     "flow1W": {
-      "usd": 1361094000,
-      "pct": 1.83
+      "usd": 891900000,
+      "pct": 1.19
     },
     "flow1M": {
-      "usd": 2367120000,
+      "usd": 2378400000,
       "pct": 3.23
     },
     "returns": {
-      "1W": 2.93,
-      "1M": 2.6,
-      "YTD": 2.7,
-      "6M": -5.7,
-      "1Y": 3.1
+      "1W": 3.42,
+      "1M": 3.1,
+      "YTD": 3.2,
+      "6M": -5.2,
+      "1Y": 2.9
     },
     "history": {
       "1W": [
@@ -3360,7 +3364,7 @@ export const LENS_FUNDS: LensFund[] = [
         95.67,
         97.34,
         97.66,
-        98.63
+        99.1
       ],
       "1M": [
         98.76,
@@ -3382,7 +3386,7 @@ export const LENS_FUNDS: LensFund[] = [
         95.67,
         97.34,
         97.66,
-        98.63
+        99.1
       ],
       "YTD": [
         96.03,
@@ -3410,7 +3414,7 @@ export const LENS_FUNDS: LensFund[] = [
         104.96,
         96.14,
         101.52,
-        98.63
+        99.1
       ],
       "6M": [
         104.58,
@@ -3438,48 +3442,48 @@ export const LENS_FUNDS: LensFund[] = [
         100.43,
         101.52,
         97.53,
-        98.63
+        99.1
       ],
       "1Y": [
-        95.7,
-        96.44,
-        97.93,
-        99.3,
-        99.42,
+        96.29,
+        96.03,
+        97.94,
+        99.26,
+        99.97,
         101.69,
-        101.78,
-        104.94,
-        104.05,
-        105.57,
-        99.16,
-        97.46,
-        96.52,
+        100.33,
+        104.15,
+        104.9,
+        105.38,
+        98.28,
+        96.3,
+        93.59,
         94.66,
         98,
         102.18,
-        103.01,
-        101.24,
-        102.32,
-        102.89,
-        103.46,
-        104.19,
+        104.32,
+        101.77,
+        102.1,
+        103.96,
+        101.72,
+        103.98,
         104.8,
         102.26,
         105.02,
         104.58,
-        102.54,
-        105.46,
-        103.24,
-        102.57,
+        103.45,
+        104.16,
+        103.96,
+        104.06,
         103.91,
         106.02,
         108.01,
         108.45,
         108.03,
         107.45,
-        108.35,
-        105.85,
-        106.13,
+        107.76,
+        105.4,
+        106.5,
         105.04,
         104.03,
         103.05,
@@ -3487,63 +3491,63 @@ export const LENS_FUNDS: LensFund[] = [
         102.91,
         103.7,
         104.96,
-        104.17,
+        102.64,
         96.14,
         100.43,
         101.52,
         97.53,
-        98.63
+        99.1
       ]
     },
     "corrSPY6M": 0.83,
     "countries": [
       {
         "c": "Japan",
-        "w": 24.04
+        "w": 23.95
       },
       {
         "c": "United Kingdom",
-        "w": 14.78
+        "w": 14.81
       },
       {
         "c": "Switzerland",
-        "w": 9.93
+        "w": 9.97
       },
       {
         "c": "France",
-        "w": 9.7
+        "w": 9.73
       },
       {
         "c": "Germany",
-        "w": 8.74
+        "w": 8.76
       },
       {
         "c": "Australia",
-        "w": 6.4
+        "w": 6.39
       },
       {
         "c": "Netherlands",
-        "w": 5.32
+        "w": 5.21
       },
       {
         "c": "Spain",
-        "w": 3.85
+        "w": 3.87
       },
       {
         "c": "Sweden",
-        "w": 3.57
+        "w": 3.58
       },
       {
         "c": "Italy",
-        "w": 3.21
+        "w": 3.2
       },
       {
         "c": "Hong Kong",
-        "w": 1.83
+        "w": 1.86
       },
       {
         "c": "Denmark",
-        "w": 1.72
+        "w": 1.74
       },
       {
         "c": "Singapore",
@@ -3559,11 +3563,11 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Finland",
-        "w": 1.1
+        "w": 1.09
       },
       {
         "c": "Norway",
-        "w": 0.65
+        "w": 0.66
       }
     ]
   },
@@ -3573,19 +3577,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares MSCI Emerging Markets ETF",
     "aum": 27821395968,
     "flow1W": {
-      "usd": 233037000,
+      "usd": 229594500,
       "pct": 0.87
     },
     "flow1M": {
-      "usd": 284823000,
+      "usd": 280615500,
       "pct": 1.07
     },
     "returns": {
-      "1W": 5.02,
-      "1M": 6.9,
-      "YTD": 5.2,
-      "6M": -19.2,
-      "1Y": 6.5
+      "1W": 3.47,
+      "1M": 5.3,
+      "YTD": 3.6,
+      "6M": -20.4,
+      "1Y": 4.4
     },
     "history": {
       "1W": [
@@ -3593,7 +3597,7 @@ export const LENS_FUNDS: LensFund[] = [
         55.85,
         57.53,
         57.05,
-        57.54
+        56.69
       ],
       "1M": [
         57.83,
@@ -3615,7 +3619,7 @@ export const LENS_FUNDS: LensFund[] = [
         55.85,
         57.53,
         57.05,
-        57.54
+        56.69
       ],
       "YTD": [
         54.71,
@@ -3643,7 +3647,7 @@ export const LENS_FUNDS: LensFund[] = [
         61.03,
         53.84,
         58.03,
-        57.54
+        56.69
       ],
       "6M": [
         71.21,
@@ -3671,48 +3675,48 @@ export const LENS_FUNDS: LensFund[] = [
         59.76,
         58.03,
         56.46,
-        57.54
+        56.69
       ],
       "1Y": [
-        54.01,
-        54.88,
-        56.85,
-        57.75,
-        58.7,
+        54.31,
+        54.71,
+        56.87,
+        58.09,
+        59.07,
         60.44,
-        58.8,
-        61.56,
-        61.04,
-        62.71,
-        57.63,
-        56.95,
-        57.62,
+        58.53,
+        60.86,
+        62.34,
+        62.58,
+        57.32,
+        56.8,
+        55.64,
         55.47,
         56.59,
         60.56,
-        62.45,
-        62.35,
-        63.99,
-        66.59,
-        67.38,
-        66.03,
+        63.64,
+        63.74,
+        64.13,
+        67.94,
+        65.07,
+        65.88,
         68.6,
         64.59,
         67.88,
         71.21,
-        67.19,
-        67.57,
-        64.5,
-        63.56,
+        67.43,
+        65.72,
+        65.67,
+        65.34,
         63.62,
         64.32,
         65.17,
         67.32,
         66.11,
         67.02,
-        68.7,
-        65.99,
         68.83,
+        65.76,
+        69.1,
         67.2,
         68.73,
         66.15,
@@ -3720,71 +3724,71 @@ export const LENS_FUNDS: LensFund[] = [
         61.82,
         61.11,
         61.03,
-        60.92,
+        58.89,
         53.84,
         59.76,
         58.03,
         56.46,
-        57.54
+        56.69
       ]
     },
     "corrSPY6M": 0.83,
     "countries": [
       {
         "c": "Taiwan",
-        "w": 26.62
+        "w": 26.32
       },
       {
         "c": "China",
-        "w": 20.13
+        "w": 20.32
       },
       {
         "c": "Korea (South)",
-        "w": 18.77
+        "w": 18.44
       },
       {
         "c": "India",
-        "w": 14.1
+        "w": 14.26
       },
       {
         "c": "Brazil",
-        "w": 3.89
+        "w": 3.92
       },
       {
         "c": "South Africa",
-        "w": 3.05
+        "w": 3.08
       },
       {
         "c": "Saudi Arabia",
-        "w": 2.53
+        "w": 2.58
       },
       {
         "c": "Mexico",
-        "w": 1.76
+        "w": 1.81
       },
       {
         "c": "United Arab Emirates",
-        "w": 1.66
+        "w": 1.67
       },
       {
         "c": "Poland",
-        "w": 1.19
+        "w": 1.21
       },
       {
         "c": "Thailand",
-        "w": 0.96
+        "w": 0.98
       },
       {
         "c": "Malaysia",
-        "w": 0.9
+        "w": 0.93
       },
       {
         "c": "Greece",
-        "w": 0.6
+        "w": 0.61
       },
       {
         "c": "Kuwait",
-        "w": 0.59
+        "w": 0.6
       },
       {
         "c": "Qatar",
@@ -3798,19 +3802,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares MSCI Emerging Markets ex China ETF",
     "aum": 25131286528,
     "flow1W": {
-      "usd": 345425000,
+      "usd": 338660000,
       "pct": 1.44
     },
     "flow1M": {
-      "usd": 353850000,
+      "usd": 346920000,
       "pct": 1.47
     },
     "returns": {
-      "1W": 5.83,
-      "1M": 8.3,
-      "YTD": 15.9,
-      "6M": -20.9,
-      "1Y": 18.6
+      "1W": 3.76,
+      "1M": 6.2,
+      "YTD": 13.6,
+      "6M": -22.4,
+      "1Y": 15.2
     },
     "history": {
       "1W": [
@@ -3818,7 +3822,7 @@ export const LENS_FUNDS: LensFund[] = [
         81.57,
         84.5,
         83.54,
-        84.25
+        82.6
       ],
       "1M": [
         84.4,
@@ -3840,7 +3844,7 @@ export const LENS_FUNDS: LensFund[] = [
         81.57,
         84.5,
         83.54,
-        84.25
+        82.6
       ],
       "YTD": [
         72.68,
@@ -3868,7 +3872,7 @@ export const LENS_FUNDS: LensFund[] = [
         88.58,
         77.77,
         85.19,
-        84.25
+        82.6
       ],
       "6M": [
         106.49,
@@ -3896,48 +3900,48 @@ export const LENS_FUNDS: LensFund[] = [
         88.09,
         85.19,
         82.23,
-        84.25
+        82.6
       ],
       "1Y": [
-        71.01,
-        72.74,
-        75.78,
-        76.63,
-        78.76,
+        71.69,
+        72.68,
+        75.65,
+        77.25,
+        79.46,
         81.43,
-        80.13,
-        84.42,
-        84.08,
-        87.91,
-        80.22,
-        78.25,
-        80.19,
+        79.68,
+        83.77,
+        86.3,
+        87.68,
+        79.43,
+        77.99,
+        77.3,
         76.98,
         78.43,
         85.08,
-        87.84,
-        88.29,
-        91.05,
-        95.57,
-        97.22,
-        95.59,
+        89.66,
+        90.45,
+        91.27,
+        98.02,
+        93.6,
+        95.6,
         101.04,
         93.9,
         99.75,
         106.49,
-        100.05,
-        100.19,
-        94.26,
-        91.67,
+        100.46,
+        96.8,
+        95.95,
+        95,
         91.7,
         92.57,
         93.76,
         98.3,
         96.36,
         98.24,
-        101.12,
-        97.16,
-        102.09,
+        101.85,
+        96.96,
+        102.5,
         99.73,
         102.75,
         98.05,
@@ -3945,75 +3949,75 @@ export const LENS_FUNDS: LensFund[] = [
         91.23,
         89.7,
         88.58,
-        89.32,
+        85.86,
         77.77,
         88.09,
         85.19,
         82.23,
-        84.25
+        82.6
       ]
     },
     "corrSPY6M": 0.82,
     "countries": [
       {
         "c": "Taiwan",
-        "w": 33.35
+        "w": 33.04
       },
       {
         "c": "Korea (South)",
-        "w": 23.55
+        "w": 23.16
       },
       {
         "c": "India",
-        "w": 17.66
+        "w": 17.82
       },
       {
         "c": "Brazil",
-        "w": 4.88
+        "w": 5.01
       },
       {
         "c": "South Africa",
-        "w": 3.8
+        "w": 3.87
       },
       {
         "c": "Saudi Arabia",
-        "w": 3.16
+        "w": 3.22
       },
       {
         "c": "Mexico",
-        "w": 2.17
+        "w": 2.28
       },
       {
         "c": "United Arab Emirates",
-        "w": 2.08
+        "w": 2.1
       },
       {
         "c": "Poland",
-        "w": 1.49
+        "w": 1.5
       },
       {
         "c": "Thailand",
-        "w": 1.2
+        "w": 1.22
       },
       {
         "c": "Malaysia",
-        "w": 1.16
+        "w": 1.18
       },
       {
         "c": "Kuwait",
-        "w": 0.75
+        "w": 0.77
       },
       {
         "c": "Greece",
-        "w": 0.75
+        "w": 0.76
       },
       {
         "c": "Qatar",
-        "w": 0.66
+        "w": 0.68
       },
       {
         "c": "Indonesia",
-        "w": 0.57
+        "w": 0.58
       },
       {
         "c": "Chile",
@@ -4027,19 +4031,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares Core MSCI Europe ETF",
     "aum": 10233275392,
     "flow1W": {
-      "usd": 228032000,
-      "pct": 2.22
+      "usd": 57344000,
+      "pct": 0.55
     },
     "flow1M": {
-      "usd": 876498000,
+      "usd": 881664000,
       "pct": 9.12
     },
     "returns": {
-      "1W": 2.28,
-      "1M": 1.6,
-      "YTD": 0.4,
-      "6M": -4.6,
-      "1Y": 0.9
+      "1W": 2.89,
+      "1M": 2.2,
+      "YTD": 1,
+      "6M": -4,
+      "1Y": 1.1
     },
     "history": {
       "1W": [
@@ -4047,7 +4051,7 @@ export const LENS_FUNDS: LensFund[] = [
         69.32,
         70.28,
         70.47,
-        71.26
+        71.68
       ],
       "1M": [
         71.75,
@@ -4069,7 +4073,7 @@ export const LENS_FUNDS: LensFund[] = [
         69.32,
         70.28,
         70.47,
-        71.26
+        71.68
       ],
       "YTD": [
         70.98,
@@ -4097,7 +4101,7 @@ export const LENS_FUNDS: LensFund[] = [
         76.38,
         70.14,
         73.6,
-        71.26
+        71.68
       ],
       "6M": [
         74.68,
@@ -4125,48 +4129,48 @@ export const LENS_FUNDS: LensFund[] = [
         72.56,
         73.6,
         70.87,
-        71.26
+        71.68
       ],
       "1Y": [
-        70.64,
-        71.25,
-        72.24,
-        73.11,
-        73.23,
+        70.9,
+        70.98,
+        72.32,
+        72.96,
+        73.71,
         74.91,
-        74.62,
-        75.74,
-        75.57,
-        76.7,
-        72.19,
-        70.82,
-        69.64,
+        73.59,
+        75.12,
+        76.32,
+        76.51,
+        71.65,
+        69.87,
+        67.51,
         68.36,
         70.96,
         74.19,
-        74.86,
-        73.8,
-        74.4,
-        74.45,
-        74.62,
-        75.7,
+        76,
+        74.3,
+        74.33,
+        75.17,
+        73.23,
+        75.49,
         75.94,
         74.36,
         76.41,
         74.68,
-        73.99,
-        76.37,
-        74.54,
-        74.31,
+        74.78,
+        75.56,
+        74.88,
+        75.24,
         75.28,
         77.01,
         78.1,
         78.05,
         78.31,
         77.5,
-        77.58,
-        75.41,
-        75.79,
+        77.11,
+        75.22,
+        75.95,
         75.07,
         73.31,
         72.84,
@@ -4174,12 +4178,12 @@ export const LENS_FUNDS: LensFund[] = [
         73.49,
         74.79,
         76.38,
-        75.63,
+        74.73,
         70.14,
         72.56,
         73.6,
         70.87,
-        71.26
+        71.68
       ]
     },
     "corrSPY6M": 0.73,
@@ -4190,11 +4194,11 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Switzerland",
-        "w": 14.76
+        "w": 14.84
       },
       {
         "c": "France",
-        "w": 14.24
+        "w": 14.22
       },
       {
         "c": "Germany",
@@ -4202,15 +4206,15 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Netherlands",
-        "w": 7.73
+        "w": 7.58
       },
       {
         "c": "Sweden",
-        "w": 6.06
+        "w": 6.04
       },
       {
         "c": "Spain",
-        "w": 5.63
+        "w": 5.66
       },
       {
         "c": "Italy",
@@ -4218,15 +4222,15 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Denmark",
-        "w": 2.86
+        "w": 2.87
       },
       {
         "c": "Belgium",
-        "w": 2.1
+        "w": 2.09
       },
       {
         "c": "Finland",
-        "w": 1.78
+        "w": 1.76
       },
       {
         "c": "Norway",
@@ -4234,7 +4238,7 @@ export const LENS_FUNDS: LensFund[] = [
       },
       {
         "c": "Austria",
-        "w": 0.67
+        "w": 0.66
       },
       {
         "c": "Ireland",
@@ -4256,11 +4260,11 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": 0
     },
     "returns": {
-      "1W": 2.92,
-      "1M": 2.6,
-      "YTD": -1.1,
-      "6M": -8.6,
-      "1Y": -0.9
+      "1W": 3.31,
+      "1M": 3,
+      "YTD": -0.7,
+      "6M": -8.2,
+      "1Y": -0.7
     },
     "history": {
       "1W": [
@@ -4268,7 +4272,7 @@ export const LENS_FUNDS: LensFund[] = [
         61.5,
         62.44,
         62.59,
-        63.39
+        63.63
       ],
       "1M": [
         63.41,
@@ -4290,7 +4294,7 @@ export const LENS_FUNDS: LensFund[] = [
         61.5,
         62.44,
         62.59,
-        63.39
+        63.63
       ],
       "YTD": [
         64.1,
@@ -4318,7 +4322,7 @@ export const LENS_FUNDS: LensFund[] = [
         67.82,
         61.76,
         64.74,
-        63.39
+        63.63
       ],
       "6M": [
         69.35,
@@ -4346,48 +4350,48 @@ export const LENS_FUNDS: LensFund[] = [
         63.75,
         64.74,
         62.16,
-        63.39
+        63.63
       ],
       "1Y": [
-        63.97,
-        64.42,
-        65.47,
-        66.08,
-        66.04,
+        64.1,
+        64.1,
+        65.46,
+        65.92,
+        66.47,
         67.21,
-        66.88,
-        68.26,
-        67.81,
-        69.06,
-        63.96,
-        62.99,
-        62.41,
+        66.16,
+        67.63,
+        68.68,
+        68.58,
+        63.31,
+        62.17,
+        60.19,
         60.99,
         63.11,
         66.6,
-        67.04,
-        65.96,
-        66.62,
-        67.2,
-        67.29,
-        68.27,
+        68.22,
+        66.51,
+        66.69,
+        67.86,
+        65.94,
+        68.01,
         68.78,
         67.63,
         69.93,
         69.35,
-        67.74,
-        69.88,
-        67.9,
-        67.48,
+        68.6,
+        68.84,
+        68.33,
+        68.54,
         68.26,
         70.23,
         71.3,
         71.88,
         71.36,
         70.46,
-        70.46,
-        68.52,
-        68.99,
+        70.37,
+        68.33,
+        69.16,
         68.52,
         66.79,
         65.61,
@@ -4395,55 +4399,55 @@ export const LENS_FUNDS: LensFund[] = [
         64.93,
         65.71,
         67.82,
-        67.29,
+        66.24,
         61.76,
         63.75,
         64.74,
         62.16,
-        63.39
+        63.63
       ]
     },
     "corrSPY6M": 0.77,
     "countries": [
       {
         "c": "France",
-        "w": 28.32
+        "w": 28.42
       },
       {
         "c": "Germany",
-        "w": 25.53
+        "w": 25.61
       },
       {
         "c": "Netherlands",
-        "w": 15.55
+        "w": 15.28
       },
       {
         "c": "Spain",
-        "w": 11.22
+        "w": 11.36
       },
       {
         "c": "Italy",
-        "w": 9.42
+        "w": 9.48
       },
       {
         "c": "Belgium",
-        "w": 3.67
+        "w": 3.68
       },
       {
         "c": "Finland",
-        "w": 3.21
+        "w": 3.2
       },
       {
         "c": "Ireland",
-        "w": 1.24
+        "w": 1.26
       },
       {
         "c": "Austria",
-        "w": 1
+        "w": 1.01
       },
       {
         "c": "Portugal",
-        "w": 0.63
+        "w": 0.62
       }
     ]
   },
@@ -4453,19 +4457,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares MSCI Emerging Markets Asia ETF",
     "aum": 762425920,
     "flow1W": {
-      "usd": 25605000,
+      "usd": 25242000,
       "pct": 4.11
     },
     "flow1M": {
-      "usd": 25605000,
+      "usd": 25242000,
       "pct": 4.11
     },
     "returns": {
-      "1W": 4.9,
-      "1M": -8.7,
-      "YTD": -9.2,
-      "6M": -29.8,
-      "1Y": -7.6
+      "1W": 3.42,
+      "1M": -10,
+      "YTD": -10.5,
+      "6M": -30.8,
+      "1Y": -9.4
     },
     "history": {
       "1W": [
@@ -4473,7 +4477,7 @@ export const LENS_FUNDS: LensFund[] = [
         83.11,
         85.46,
         84.79,
-        85.35
+        84.14
       ],
       "1M": [
         100.32,
@@ -4495,7 +4499,7 @@ export const LENS_FUNDS: LensFund[] = [
         83.11,
         85.46,
         84.79,
-        85.35
+        84.14
       ],
       "YTD": [
         94.02,
@@ -4523,7 +4527,7 @@ export const LENS_FUNDS: LensFund[] = [
         106.02,
         93.5,
         100.67,
-        85.35
+        84.14
       ],
       "6M": [
         121.51,
@@ -4551,48 +4555,48 @@ export const LENS_FUNDS: LensFund[] = [
         104.02,
         100.67,
         98.41,
-        85.35
+        84.14
       ],
       "1Y": [
-        92.41,
-        94.21,
-        97.67,
-        98.77,
-        99.98,
+        92.92,
+        94.02,
+        97.62,
+        99.56,
+        100.26,
         102.47,
-        99.59,
-        104.91,
-        103.68,
-        106.71,
-        97.89,
-        97.18,
-        98.37,
+        99.35,
+        103.7,
+        106.14,
+        106.51,
+        97.63,
+        97.22,
+        95.08,
         94,
         95.17,
         101.8,
-        105.83,
-        106.23,
-        109.86,
-        114.54,
-        115.8,
-        112.91,
+        107.88,
+        108.74,
+        110.05,
+        116.3,
+        111.88,
+        113.01,
         117.87,
         111.71,
         116.3,
         121.51,
-        114.27,
-        116.29,
-        111.54,
-        110.23,
+        115.49,
+        113.17,
+        113.09,
+        112.84,
         110.61,
         112.02,
         114.23,
         117.06,
         114.51,
         116.91,
-        119.48,
-        114.85,
-        119.27,
+        119.26,
+        114.51,
+        120.17,
         117.13,
         118.57,
         114.05,
@@ -4600,43 +4604,43 @@ export const LENS_FUNDS: LensFund[] = [
         107.17,
         106.55,
         106.02,
-        105.68,
+        102.33,
         93.5,
         104.02,
         100.67,
         98.41,
-        85.35
+        84.14
       ]
     },
     "corrSPY6M": 0.71,
     "countries": [
       {
         "c": "Taiwan",
-        "w": 30.24
+        "w": 29.88
       },
       {
         "c": "China",
-        "w": 29.2
-      },
-      {
-        "c": "Korea (South)",
-        "w": 18.54
+        "w": 29.49
       },
       {
         "c": "India",
-        "w": 18.25
+        "w": 18.35
+      },
+      {
+        "c": "Korea (South)",
+        "w": 18.28
       },
       {
         "c": "Thailand",
-        "w": 1.35
+        "w": 1.37
       },
       {
         "c": "Malaysia",
-        "w": 1.31
+        "w": 1.33
       },
       {
         "c": "Indonesia",
-        "w": 0.62
+        "w": 0.63
       }
     ]
   },
@@ -4646,19 +4650,19 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares Latin America 40 ETF",
     "aum": 3258676480,
     "flow1W": {
-      "usd": -73975000,
+      "usd": -74025000,
       "pct": -2.54
     },
     "flow1M": {
-      "usd": -236720000,
+      "usd": -236880000,
       "pct": -7.69
     },
     "returns": {
-      "1W": 4.04,
-      "1M": 2.1,
+      "1W": 4.11,
+      "1M": 2.2,
       "YTD": -2.8,
       "6M": -12.9,
-      "1Y": -2.4
+      "1Y": -3.8
     },
     "history": {
       "1W": [
@@ -4666,7 +4670,7 @@ export const LENS_FUNDS: LensFund[] = [
         28.44,
         29.03,
         29.21,
-        29.59
+        29.61
       ],
       "1M": [
         29.58,
@@ -4688,7 +4692,7 @@ export const LENS_FUNDS: LensFund[] = [
         28.44,
         29.03,
         29.21,
-        29.59
+        29.61
       ],
       "YTD": [
         30.45,
@@ -4716,7 +4720,7 @@ export const LENS_FUNDS: LensFund[] = [
         32.71,
         28.98,
         30.36,
-        29.59
+        29.61
       ],
       "6M": [
         33.99,
@@ -4744,48 +4748,48 @@ export const LENS_FUNDS: LensFund[] = [
         31.75,
         30.36,
         29.37,
-        29.59
+        29.61
       ],
       "1Y": [
-        30.32,
-        30.65,
-        31.46,
-        32.42,
-        34.48,
+        30.79,
+        30.45,
+        31.67,
+        32.46,
+        34.99,
         36.67,
-        35.55,
-        37.1,
-        36.45,
-        36.8,
-        34.15,
-        33.69,
-        33.85,
+        35.22,
+        36.46,
+        37.08,
+        36.48,
+        33.81,
+        33.15,
+        32.59,
         34.1,
         35.62,
         37.82,
-        37.94,
-        36.81,
-        36.44,
-        36.14,
-        35.39,
-        35.23,
+        37.84,
+        36.82,
+        36.2,
+        36.43,
+        34.45,
+        34.93,
         34.94,
         33.14,
         34.85,
         33.99,
-        33.81,
-        34.13,
-        34.11,
-        34.24,
+        33.84,
+        33.72,
+        34.71,
+        34.69,
         34.81,
         35.16,
         34.52,
         33.64,
         34.77,
         34.9,
-        36.07,
-        35.55,
-        35.49,
+        36.52,
+        35.51,
+        35.81,
         34.18,
         37.86,
         38.21,
@@ -4793,41 +4797,45 @@ export const LENS_FUNDS: LensFund[] = [
         33.48,
         32.25,
         32.71,
-        32.32,
+        31.28,
         28.98,
         31.75,
         30.36,
         29.37,
-        29.59
+        29.61
       ]
     },
     "corrSPY6M": 0.41,
     "countries": [
       {
         "c": "Brazil",
-        "w": 54.38
+        "w": 53.25
       },
       {
         "c": "Mexico",
-        "w": 27.52
+        "w": 27.84
       },
       {
         "c": "Chile",
-        "w": 7.91
+        "w": 7.58
       },
       {
         "c": "Peru",
-        "w": 6.42
+        "w": 6.38
       },
       {
         "c": "Colombia",
-        "w": 4.06
+        "w": 4.05
+      },
+      {
+        "c": "United States",
+        "w": 0.76
       }
     ]
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 22, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 23, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
