@@ -371,8 +371,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": 265221000,
-      "pct": 7.4
+      "usd": 246609000,
+      "pct": 6.85
     },
     "note": "The UK trades apart from the continent: heavy in energy, miners and global banks, light in tech. It behaves more like a value-and-dividends block than a growth market, which is exactly why it earns its own tile next to Europe."
   },
@@ -874,8 +874,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": 10531500,
-      "pct": 7
+      "usd": 6018000,
+      "pct": 3.88
     },
     "flow1M": {
       "usd": 10531500,
@@ -1047,8 +1047,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 1.49
     },
     "flow1M": {
-      "usd": 61438500,
-      "pct": 4.74
+      "usd": 39852000,
+      "pct": 3.02
     },
     "note": "Hong Kong is not a China duplicate: property, insurance and the exchange itself, priced in a USD-pegged currency. It is the rate-sensitive, capital-markets face of the region."
   },
@@ -1212,8 +1212,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": 158445000,
-      "pct": 2.26
+      "usd": 150900000,
+      "pct": 2.15
     },
     "flow1M": {
       "usd": -173535000,
@@ -1385,8 +1385,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0.17
     },
     "flow1M": {
-      "usd": 405408000,
-      "pct": 2.21
+      "usd": 278718000,
+      "pct": 1.51
     },
     "note": "South Korea is memory chips, batteries and autos, with Samsung towering over the index. Cheap on paper for years (the Korea discount), it re-rates in bursts whenever governance reform or a chip upcycle gets credible."
   },
@@ -1550,8 +1550,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": 70119000,
-      "pct": 0.92
+      "usd": 62328000,
+      "pct": 0.82
     },
     "flow1M": {
       "usd": 355789000,
@@ -1723,8 +1723,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -0.54
     },
     "flow1M": {
-      "usd": -58286500,
-      "pct": -7.19
+      "usd": -59642000,
+      "pct": -7.35
     },
     "note": "Singapore is the safe harbor of Asia: banks and REITs in a AAA-run city state. It rarely leads a rally, but money parks here when the region gets rough."
   },
@@ -2057,8 +2057,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -5595750,
-      "pct": -2.27
+      "usd": 0,
+      "pct": 0
     },
     "flow1M": {
       "usd": -11191500,
@@ -2230,8 +2230,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 4.72
     },
     "flow1M": {
-      "usd": 62415000,
-      "pct": 20.65
+      "usd": 68985000,
+      "pct": 23.33
     },
     "note": "Thailand leans on tourism, banks and energy. It has spent years out of favor, which makes any sustained inflow here a genuine change-of-mind signal rather than momentum chasing."
   },
@@ -2564,8 +2564,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -124312000,
-      "pct": -1.62
+      "usd": -93992000,
+      "pct": -1.23
     },
     "flow1M": {
       "usd": -773160000,
@@ -2733,8 +2733,8 @@ export const MARKET_TILES: MarketTile[] = [
       ]
     },
     "flow1W": {
-      "usd": -14244000,
-      "pct": -1.01
+      "usd": -35610000,
+      "pct": -2.49
     },
     "flow1M": {
       "usd": -71220000,
@@ -2906,8 +2906,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -3.18
     },
     "flow1M": {
-      "usd": -164717361,
-      "pct": -23.91
+      "usd": -155620246,
+      "pct": -22.89
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -3089,12 +3089,12 @@ export const LENS_FUNDS: LensFund[] = [
     "name": "iShares Core MSCI Total International Stock ETF",
     "aum": 56662736896,
     "flow1W": {
-      "usd": 434581000,
-      "pct": 0.76
+      "usd": 177380000,
+      "pct": 0.31
     },
     "flow1M": {
-      "usd": 2554272000,
-      "pct": 4.61
+      "usd": 2341416000,
+      "pct": 4.21
     },
     "returns": {
       "1W": 2.01,
@@ -3363,8 +3363,8 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": 0.71
     },
     "flow1M": {
-      "usd": 2414880000,
-      "pct": 3.23
+      "usd": 1811160000,
+      "pct": 2.41
     },
     "returns": {
       "1W": 3.03,
@@ -4675,8 +4675,8 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": -1.29
     },
     "flow1M": {
-      "usd": -246427500,
-      "pct": -7.93
+      "usd": -201622500,
+      "pct": -6.59
     },
     "returns": {
       "1W": 2.26,
@@ -4857,7 +4857,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 25, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 26, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
