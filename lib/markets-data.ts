@@ -4481,15 +4481,15 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": 25408560,
+      "usd": 25353000,
       "pct": 4.11
     },
     "returns": {
-      "1W": -0.11,
-      "1M": -14.1,
-      "YTD": -9.9,
-      "6M": -26.5,
-      "1Y": -9.8
+      "1W": -0.33,
+      "1M": -14.3,
+      "YTD": -10.1,
+      "6M": -26.7,
+      "1Y": -10
     },
     "history": {
       "1W": [
@@ -4497,7 +4497,7 @@ export const LENS_FUNDS: LensFund[] = [
         85.35,
         84.14,
         84.4,
-        84.7
+        84.51
       ],
       "1M": [
         98.64,
@@ -4520,7 +4520,7 @@ export const LENS_FUNDS: LensFund[] = [
         85.35,
         84.14,
         84.4,
-        84.7
+        84.51
       ],
       "YTD": [
         94.02,
@@ -4548,7 +4548,7 @@ export const LENS_FUNDS: LensFund[] = [
         108.01,
         98.18,
         99.28,
-        84.7
+        84.51
       ],
       "6M": [
         115.91,
@@ -4576,7 +4576,7 @@ export const LENS_FUNDS: LensFund[] = [
         105.2,
         99.28,
         85.46,
-        84.7
+        84.51
       ],
       "1Y": [
         93.94,
@@ -4630,7 +4630,7 @@ export const LENS_FUNDS: LensFund[] = [
         105.2,
         99.28,
         85.46,
-        84.7
+        84.51
       ]
     },
     "corrSPY6M": 0.71,
@@ -4857,7 +4857,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 26, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 27, 2026, 8:41 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
