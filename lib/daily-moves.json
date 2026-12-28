@@ -1,29 +1,64 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "status": "ok",
-  "generatedAt": "2026-12-24T13:41:45.780Z",
-  "baselineFrom": "2026-12-23",
+  "generatedAt": "2026-12-28T13:42:09.944Z",
+  "baselineFrom": "2026-12-24",
   "fundsTracked": 52,
   "fundsWithShares": 49,
-  "fundsCompared": 47,
+  "fundsCompared": 46,
   "fundsStale": 0,
   "coverageFloor": 42,
   "maxDailyFlowPct": 10,
-  "fundsExcluded": [],
-  "minMoveValue": 1000000,
-  "movesConsidered": 6,
-  "movesBelowFloor": 24,
-  "notListed": [
+  "fundsExcluded": [
     {
-      "etf": "BILT",
-      "ticker": "HTWS",
-      "name": "HELIOS TOWERS PLC",
-      "reason": "no US listing"
+      "etf": "MEME",
+      "flow": -10.78,
+      "moves": 18
     }
   ],
+  "minMoveValue": 1000000,
+  "movesConsidered": 29,
+  "movesBelowFloor": 27,
+  "notListed": [],
   "top": [
     {
       "rank": 1,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "kind": "trimmed",
+      "netShares": -334687,
+      "sharesBefore": 374115,
+      "sharesAfter": 52211,
+      "positionChangePct": -86.5,
+      "weightMoved": -6.41,
+      "weightAfter": 1,
+      "price": 157.05,
+      "value": -52562593
+    },
+    {
+      "rank": 2,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "PWR",
+      "name": "Quanta Services, Inc.",
+      "kind": "trimmed",
+      "netShares": -24779,
+      "sharesBefore": 115786,
+      "sharesAfter": 94963,
+      "positionChangePct": -20.7,
+      "weightMoved": -2.01,
+      "weightAfter": 7.7,
+      "price": 667.85,
+      "value": -16548655
+    },
+    {
+      "rank": 3,
       "etf": "BAI",
       "themes": [
         "AI & ML"
@@ -31,157 +66,394 @@
       "ticker": "ESTC",
       "name": "ELASTIC",
       "kind": "trimmed",
-      "netShares": -484092,
-      "sharesBefore": 1216398,
-      "sharesAfter": 731688,
-      "positionChangePct": -39.8,
-      "weightMoved": -0.32,
-      "weightAfter": 0.48,
-      "price": 77.41,
-      "value": -37473562
-    },
-    {
-      "rank": 2,
-      "etf": "ARKK",
-      "themes": [
-        "Broad Tech"
-      ],
-      "ticker": "SHOP",
-      "name": "SHOPIFY INC - CLASS A",
-      "kind": "trimmed",
-      "netShares": -48322,
-      "sharesBefore": 1013249,
-      "sharesAfter": 952771,
-      "positionChangePct": -4.8,
-      "weightMoved": -0.15,
-      "weightAfter": 2.99,
-      "price": 178.48,
-      "value": -8624511
-    },
-    {
-      "rank": 3,
-      "etf": "ANTW",
-      "themes": [
-        "AI & ML"
-      ],
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "kind": "trimmed",
-      "netShares": -50526,
-      "sharesBefore": 163217,
-      "sharesAfter": 111143,
-      "positionChangePct": -31.3,
-      "weightMoved": -9.58,
-      "weightAfter": 21.08,
-      "price": 152.91,
-      "value": -7725931
+      "netShares": -194051,
+      "sharesBefore": 731688,
+      "sharesAfter": 537015,
+      "positionChangePct": -26.5,
+      "weightMoved": -0.13,
+      "weightAfter": 0.35,
+      "price": 78.16,
+      "value": -15167026
     },
     {
       "rank": 4,
-      "etf": "CHAT",
-      "themes": [
-        "AI & ML"
-      ],
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "kind": "added",
-      "netShares": 41198,
-      "sharesBefore": 672804,
-      "sharesAfter": 714002,
-      "positionChangePct": 6.1,
-      "weightMoved": 0.38,
-      "weightAfter": 6.5,
-      "price": 152.91,
-      "value": 6299586
-    },
-    {
-      "rank": 5,
-      "etf": "ARKK",
+      "etf": "FWD",
       "themes": [
         "Broad Tech"
       ],
-      "ticker": "TSM",
-      "name": "TAIWAN SEMICONDUCTOR-SP ADR",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
       "kind": "added",
-      "netShares": 16563,
-      "sharesBefore": 182063,
-      "sharesAfter": 196442,
-      "positionChangePct": 9.2,
-      "weightMoved": 0.1,
-      "weightAfter": 1.21,
-      "price": 349.85,
-      "value": 5794566
+      "netShares": 106366,
+      "sharesBefore": 578863,
+      "sharesAfter": 683341,
+      "positionChangePct": 18.4,
+      "weightMoved": 0.47,
+      "weightAfter": 3.01,
+      "price": 141.83,
+      "value": 15085890
+    },
+    {
+      "rank": 5,
+      "etf": "FWD",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "kind": "trimmed",
+      "netShares": -70645,
+      "sharesBefore": 397362,
+      "sharesAfter": 325421,
+      "positionChangePct": -17.8,
+      "weightMoved": -0.34,
+      "weightAfter": 1.56,
+      "price": 157.05,
+      "value": -11094797
     },
     {
       "rank": 6,
-      "etf": "ANTW",
+      "etf": "CLSE",
       "themes": [
-        "AI & ML"
+        "Broad Tech"
       ],
-      "ticker": "WULF",
-      "name": "TeraWulf Inc.",
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "kind": "trimmed",
+      "netShares": -49160,
+      "sharesBefore": 107803,
+      "sharesAfter": 57111,
+      "positionChangePct": -46.3,
+      "weightMoved": -1.14,
+      "weightAfter": 1.33,
+      "price": 202.14,
+      "value": -9937202
+    },
+    {
+      "rank": 7,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "kind": "trimmed",
+      "netShares": -12714,
+      "sharesBefore": 32363,
+      "sharesAfter": 19189,
+      "positionChangePct": -39.9,
+      "weightMoved": -1.07,
+      "weightAfter": 1.62,
+      "price": 736.89,
+      "value": -9368819
+    },
+    {
+      "rank": 8,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
       "kind": "added",
-      "netShares": 125129,
-      "sharesBefore": 488776,
-      "sharesAfter": 609269,
-      "positionChangePct": 25.8,
-      "weightMoved": 1.66,
-      "weightAfter": 8.08,
-      "price": 10.48,
-      "value": 1311352
+      "netShares": 61692,
+      "sharesBefore": 161731,
+      "sharesAfter": 228949,
+      "positionChangePct": 36.9,
+      "weightMoved": 1.06,
+      "weightAfter": 3.94,
+      "price": 141.83,
+      "value": 8749776
+    },
+    {
+      "rank": 9,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "CEG",
+      "name": "Constellation Energy Corporation",
+      "kind": "trimmed",
+      "netShares": -14844,
+      "sharesBefore": 105768,
+      "sharesAfter": 94538,
+      "positionChangePct": -13.6,
+      "weightMoved": -0.51,
+      "weightAfter": 3.22,
+      "price": 280.65,
+      "value": -4165969
+    },
+    {
+      "rank": 10,
+      "etf": "CNEQ",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "NVDA",
+      "name": "NVIDIA CORP USD 0.001",
+      "kind": "added",
+      "netShares": 24366,
+      "sharesBefore": 535919,
+      "sharesAfter": 560919,
+      "positionChangePct": 4.5,
+      "weightMoved": 0.3,
+      "weightAfter": 6.91,
+      "price": 141.83,
+      "value": 3455830
+    },
+    {
+      "rank": 11,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "kind": "trimmed",
+      "netShares": -8403,
+      "sharesBefore": 46699,
+      "sharesAfter": 37632,
+      "positionChangePct": -18.3,
+      "weightMoved": -0.36,
+      "weightAfter": 1.6,
+      "price": 369.71,
+      "value": -3106673
+    },
+    {
+      "rank": 12,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "kind": "added",
+      "netShares": 13639,
+      "sharesBefore": 171313,
+      "sharesAfter": 190806,
+      "positionChangePct": 7.7,
+      "weightMoved": 0.35,
+      "weightAfter": 4.92,
+      "price": 212.42,
+      "value": 2897196
+    },
+    {
+      "rank": 13,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Company",
+      "kind": "trimmed",
+      "netShares": -55172,
+      "sharesBefore": 336305,
+      "sharesAfter": 276353,
+      "positionChangePct": -16.6,
+      "weightMoved": -0.32,
+      "weightAfter": 1.62,
+      "price": 50.92,
+      "value": -2809358
+    },
+    {
+      "rank": 14,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "kind": "trimmed",
+      "netShares": -18726,
+      "sharesBefore": 103131,
+      "sharesAfter": 87929,
+      "positionChangePct": -17.6,
+      "weightMoved": -0.34,
+      "weightAfter": 1.59,
+      "price": 148.74,
+      "value": -2785305
+    },
+    {
+      "rank": 15,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "kind": "trimmed",
+      "netShares": -6808,
+      "sharesBefore": 99512,
+      "sharesAfter": 96104,
+      "positionChangePct": -6.6,
+      "weightMoved": -0.33,
+      "weightAfter": 4.65,
+      "price": 398.38,
+      "value": -2712171
+    },
+    {
+      "rank": 16,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "VRT",
+      "name": "Vertiv Holdings Co",
+      "kind": "added",
+      "netShares": 14268,
+      "sharesBefore": 235119,
+      "sharesAfter": 257421,
+      "positionChangePct": 5.9,
+      "weightMoved": 0.32,
+      "weightAfter": 5.8,
+      "price": 185.55,
+      "value": 2647427
+    },
+    {
+      "rank": 17,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "kind": "added",
+      "netShares": 3060,
+      "sharesBefore": 76347,
+      "sharesAfter": 82016,
+      "positionChangePct": 3.9,
+      "weightMoved": 0.3,
+      "weightAfter": 8.1,
+      "price": 813.74,
+      "value": 2490044
+    },
+    {
+      "rank": 18,
+      "etf": "CLSE",
+      "themes": [
+        "Broad Tech"
+      ],
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "kind": "trimmed",
+      "netShares": -8805,
+      "sharesBefore": 60061,
+      "sharesAfter": 50402,
+      "positionChangePct": -14.9,
+      "weightMoved": -0.24,
+      "weightAfter": 1.36,
+      "price": 234.54,
+      "value": -2065125
+    },
+    {
+      "rank": 19,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "kind": "added",
+      "netShares": 3719,
+      "sharesBefore": 40399,
+      "sharesAfter": 45498,
+      "positionChangePct": 8.9,
+      "weightMoved": 0.22,
+      "weightAfter": 2.66,
+      "price": 481.1,
+      "value": 1789211
+    },
+    {
+      "rank": 20,
+      "etf": "AIPO",
+      "themes": [
+        "Electrification"
+      ],
+      "ticker": "PCG",
+      "name": "PG&E Corporation",
+      "kind": "trimmed",
+      "netShares": -116648,
+      "sharesBefore": 623459,
+      "sharesAfter": 528114,
+      "positionChangePct": -18.1,
+      "weightMoved": -0.21,
+      "weightAfter": 0.96,
+      "price": 15.01,
+      "value": -1750886
     }
   ],
   "consensus": {
-    "buys": [],
-    "sells": []
+    "buys": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "funds": [
+          "FWD",
+          "AIPO",
+          "CNEQ"
+        ],
+        "value": 27291496
+      }
+    ],
+    "sells": [
+      {
+        "ticker": "ANT",
+        "name": "Anthropic, PBC",
+        "funds": [
+          "AIPO",
+          "FWD"
+        ],
+        "value": -63657390
+      }
+    ]
   },
   "flows": {
-    "BAI": -0.05,
+    "BAI": -0.08,
     "ALAI": 0,
     "AIFD": 0,
-    "SPRX": 0,
-    "AOTG": 0,
-    "TCAI": 0,
+    "SPRX": -1.47,
+    "AOTG": -0.91,
+    "TCAI": 0.64,
     "LRNZ": 0,
     "EPAI": 0,
     "IQM": 0,
-    "ANTW": -0.95,
-    "AIHY": 0,
-    "NCLD": -2.36,
-    "DISK": 0,
+    "ANTW": -3.02,
+    "AIHY": 9.99,
+    "NCLD": 0,
+    "DISK": -4.64,
     "GTEK": 0,
-    "ARKK": -1.2,
-    "FRWD": 1.97,
-    "BCTK": 0,
-    "FWD": 0,
+    "ARKK": -0.47,
+    "FRWD": 0.71,
+    "BCTK": 0.56,
+    "FWD": -0.33,
     "CBSE": 0,
-    "FCUS": 0,
-    "CNEQ": 0.92,
-    "SGRT": 0,
+    "FCUS": -2.55,
+    "CNEQ": 0.12,
+    "SGRT": -1.37,
     "TEK": 0,
-    "AIUP": 0,
+    "AIUP": 0.58,
     "TCV": 0,
-    "LOUP": -6,
+    "LOUP": 0,
     "MNVT": 0,
-    "GRNY": 0,
-    "GARY": -4.7,
-    "CLSE": 0,
+    "GRNY": -0.5,
+    "GARY": 0,
+    "CLSE": -1.42,
     "NXTE": 0,
     "LUMA": 0,
-    "EUV": 0,
+    "EUV": -0.88,
     "XDAT": 0,
-    "VOLT": -1.45,
-    "AIPO": -0.89,
+    "VOLT": 0,
+    "AIPO": 3.42,
     "RSHO": 0,
     "IDEF": 0,
-    "BILT": 0.92,
-    "WGMI": 1.27,
+    "BILT": 0,
+    "WGMI": -2.93,
     "DECO": 0,
     "TEKX": 0,
-    "WAR": 0,
-    "MEME": 0,
+    "WAR": -9.99,
+    "MEME": -10.78,
     "CHAT": 0,
-    "FDTX": 0,
+    "FDTX": -0.46,
     "MARS": 0
   },
   "scope": "active",

@@ -202,8 +202,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": 511350000,
-      "pct": 4.99
+      "usd": 423690000,
+      "pct": 4.1
     },
     "note": "One tile for the whole continent. IEUR spans developed Europe end to end, from UK banks to French luxury to German industrials. Watch it against the single-market tiles below: when Europe rises but a member market lags, that divergence is the story."
   },
@@ -1216,8 +1216,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 2.15
     },
     "flow1M": {
-      "usd": -173535000,
-      "pct": -2.37
+      "usd": 15090000,
+      "pct": 0.21
     },
     "note": "Taiwan is the semiconductor supply chain wearing a flag. TSMC dominates this fund outright, so the tile doubles as a read on global chip demand, with geopolitical risk permanently in the price."
   },
@@ -1385,8 +1385,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": 0.17
     },
     "flow1M": {
-      "usd": 278718000,
-      "pct": 1.51
+      "usd": 285052500,
+      "pct": 1.54
     },
     "note": "South Korea is memory chips, batteries and autos, with Samsung towering over the index. Cheap on paper for years (the Korea discount), it re-rates in bursts whenever governance reform or a chip upcycle gets credible."
   },
@@ -2906,8 +2906,8 @@ export const MARKET_TILES: MarketTile[] = [
       "pct": -3.18
     },
     "flow1M": {
-      "usd": -155620246,
-      "pct": -22.89
+      "usd": -132244923,
+      "pct": -20.15
     },
     "note": "The reform trade. Argentina's market rerated hard on fiscal shock therapy, and ARGT (a Global X fund, the only pure vehicle) is driven as much by policy credibility as by earnings. Expect outsized swings in both directions."
   },
@@ -3597,8 +3597,8 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": 256995000,
-      "pct": 0.97
+      "usd": 231295500,
+      "pct": 0.87
     },
     "returns": {
       "1W": 0.11,
@@ -4053,8 +4053,8 @@ export const LENS_FUNDS: LensFund[] = [
       "pct": 0
     },
     "flow1M": {
-      "usd": 511350000,
-      "pct": 4.99
+      "usd": 423690000,
+      "pct": 4.1
     },
     "returns": {
       "1W": 3.66,
@@ -4857,7 +4857,7 @@ export const LENS_FUNDS: LensFund[] = [
   }
 ];
 
-export const MARKETS_TIMESTAMP_NY = "Dec 27, 2026, 8:41 AM ET";
+export const MARKETS_TIMESTAMP_NY = "Dec 28, 2026, 8:42 AM ET";
 
 // First date in markets-history.json: flow windows are meaningful only once
 // history spans them (1W needs a week, 1M a month).
