@@ -632,8 +632,8 @@ export const THEMES: Theme[] = ['AI & ML', 'Semiconductors', 'Broad Tech', 'Soft
 
 // Last scan timestamp — patched by build-data-ts.js after each run
 // @@GENERATED:SCAN_TIMESTAMP@@
-export const SCAN_TIMESTAMP    = '2026-12-29T00:53:12.573Z';
-export const SCAN_TIMESTAMP_NY = 'December 28, 2026 at 7:53 PM ET';
+export const SCAN_TIMESTAMP    = '2026-12-29T02:58:49.480Z';
+export const SCAN_TIMESTAMP_NY = 'December 28, 2026 at 9:58 PM ET';
 // @@END_GENERATED:SCAN_TIMESTAMP@@
 
 // Number of ETFs per theme — denominator for Coverage Score display (x/n badge)
